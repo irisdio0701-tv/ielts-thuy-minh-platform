@@ -1,0 +1,3 @@
+import { EngineVersionTable } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function EvaluationsPage() { return <><PageHero kicker="Evaluation harness" title="Score difference, feedback completeness, and drift monitoring." description="Evaluation tracks writing and speaking score differences, criterion-level drift, answer-key exactness, and feedback completeness." aside={<p>New scoring engines require evaluation before activation.</p>} /><EngineVersionTable /></>; }

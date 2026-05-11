@@ -1,0 +1,3 @@
+import { MlopsDatasetTable } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function DatasetsPage() { return <><PageHero kicker="Datasets" title="Training, calibration, weak-label, and gold-label registry." description="Each dataset stores version, source, label type, record count, export path, anonymisation status, filters, and notes." aside={<p>Synthetic data is never treated as verified ground truth.</p>} /><MlopsDatasetTable /></>; }

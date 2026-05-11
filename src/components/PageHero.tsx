@@ -1,0 +1,2 @@
+type PageHeroProps = { kicker: string; title: string; description: string; children?: React.ReactNode; aside?: React.ReactNode };
+export function PageHero({ kicker, title, description, children, aside }: PageHeroProps) { return <section className="page-header"><div className="hero-card"><p className="kicker">{kicker}</p><h1>{title}</h1><p>{description}</p>{children}</div><div className="panel">{aside}</div></section>; }

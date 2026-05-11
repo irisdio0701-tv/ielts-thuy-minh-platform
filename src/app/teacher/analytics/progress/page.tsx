@@ -1,0 +1,3 @@
+import { PageHero } from "@/components/PageHero";
+import { SkillTrendCards, WeaknessCards, StudyPlanAnalyticsPanel } from "@/components/AnalyticsCards";
+export default function TeacherProgressAnalyticsPage() { return <><PageHero kicker="Progress analytics" title="Progress, adherence, and repeated weakness tags." description="Teacher progress analytics highlight learner momentum, whether the plan is being followed, and what should be assigned next." aside={<p>Useful before class or before releasing homework.</p>} /><SkillTrendCards /><StudyPlanAnalyticsPanel /><WeaknessCards /></>; }

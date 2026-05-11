@@ -1,0 +1,3 @@
+import { PageHero } from "@/components/PageHero";
+import { SpeakingAnalyticsPanel } from "@/components/AnalyticsCards";
+export default function SpeakingAnalyticsPage() { return <><PageHero kicker="Speaking analytics" title="Fluency, delivery, and criterion trends." description="Speaking analytics show fluency, lexical range, grammar, pronunciation, speech rate, pauses, fillers, teacher trend, and calibration difference." aside={<p>Designed for teacher review release, not official scoring claims.</p>} /><SpeakingAnalyticsPanel /></>; }

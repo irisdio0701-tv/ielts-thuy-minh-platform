@@ -1,0 +1,2823 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id             String            @id @default(cuid())
+  authProviderId String?           @unique
+  image          String?
+  status         String            @default("active")
+  lastLoginAt    DateTime?
+  email          String            @unique
+  name           String?
+  passwordHash   String?
+  role           String            @default("student")
+  createdAt      DateTime          @default(now())
+  updatedAt      DateTime          @updatedAt
+  studentProfile StudentProfile?
+  teacherProfile TeacherProfile?
+  attempts       StudentAttempt[]
+  auditLogs      ContentAuditLog[] @relation("AuditActor")
+
+  @@index([role])
+  @@index([authProviderId])
+  @@index([status])
+  @@index([createdAt])
+}
+
+model StudentProfile {
+  id                   String    @id @default(cuid())
+  userId               String    @unique
+  user                 User      @relation(fields: [userId], references: [id])
+  targetBand           Float     @default(7.0)
+  currentEstimatedBand Float?
+  deadline             DateTime?
+  moduleType           String    @default("Academic")
+  weeklyStudyHours     Int       @default(7)
+  onboardingStatus     String    @default("not_started")
+  createdAt            DateTime  @default(now())
+  updatedAt            DateTime  @updatedAt
+}
+
+model TeacherProfile {
+  id        String   @id @default(cuid())
+  userId    String   @unique
+  user      User     @relation(fields: [userId], references: [id])
+  bio       String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model ContentItem {
+  id                    String             @id @default(cuid())
+  contentType           String
+  skill                 String
+  title                 String
+  topic                 String?
+  difficulty            String?
+  questionType          String?
+  publicationStatus     String             @default("draft_for_human_review")
+  reviewStatus          String             @default("draft_for_human_review")
+  sourceType            String             @default("synthetic")
+  sourceStatus          String?
+  sourceAssetId         String?
+  generationMethod      String             @default("imported_or_generated")
+  teacherReviewRequired Boolean            @default(true)
+  humanReviewRequired   Boolean            @default(true)
+  autoQaStatus          String?
+  autoQaScore           Int?
+  riskScore             Int?
+  riskLevel             String?
+  autoPublishEligible   Boolean            @default(false)
+  publishBlocked        Boolean            @default(true)
+  publishBlockReason    String?
+  evidenceJson          String?
+  similarityScore       Float?
+  copyrightRiskScore    Float?
+  fakeContentFlag       Boolean            @default(false)
+  approvedByAutoQaAt    DateTime?
+  batchApprovedBy       String?
+  batchApprovedAt       DateTime?
+  payloadJson           String
+  validationJson        String?
+  version               Int                @default(1)
+  publishedAt           DateTime?
+  publishedBy           String?
+  archivedAt            DateTime?
+  archivedBy            String?
+  createdAt             DateTime           @default(now())
+  updatedAt             DateTime           @updatedAt
+  versions              ContentVersion[]
+  auditLogs             ContentAuditLog[]
+  reviewLogs            ContentReviewLog[]
+
+  @@index([skill, publicationStatus, difficulty])
+  @@index([skill, publicationStatus, topic])
+  @@index([reviewStatus])
+  @@index([autoQaStatus])
+  @@index([riskLevel])
+  @@index([autoPublishEligible, publishBlocked])
+  @@index([batchApprovedAt])
+}
+
+model ContentVersion {
+  id          String      @id @default(cuid())
+  contentId   String
+  content     ContentItem @relation(fields: [contentId], references: [id])
+  version     Int
+  payloadJson String
+  createdBy   String?
+  createdAt   DateTime    @default(now())
+}
+
+model ContentReviewLog {
+  id         String      @id @default(cuid())
+  contentId  String
+  content    ContentItem @relation(fields: [contentId], references: [id])
+  reviewerId String?
+  action     String
+  note       String?
+  createdAt  DateTime    @default(now())
+}
+
+model ContentAuditLog {
+  id          String       @id @default(cuid())
+  contentId   String?
+  content     ContentItem? @relation(fields: [contentId], references: [id])
+  actorId     String?
+  actor       User?        @relation("AuditActor", fields: [actorId], references: [id])
+  actionType  String
+  oldStatus   String?
+  newStatus   String?
+  note        String?
+  payloadJson String?
+  createdAt   DateTime     @default(now())
+}
+
+model ReadingPassage {
+  id                   String            @id
+  module               String            @default("Academic")
+  title                String
+  topic                String?
+  field                String?
+  difficultyBandTarget Float?
+  passageText          String
+  paragraphsJson       String
+  paragraphMapJson     String?
+  sourceStatus         String            @default("original_generated_not_official_ielts")
+  publicationStatus    String            @default("draft_for_human_review")
+  questions            ReadingQuestion[]
+  createdAt            DateTime          @default(now())
+  updatedAt            DateTime          @updatedAt
+}
+
+model ReadingQuestion {
+  id                    String          @id
+  passageId             String?
+  passage               ReadingPassage? @relation(fields: [passageId], references: [id])
+  questionType          String
+  instruction           String?
+  questionText          String
+  optionsJson           String?
+  correctAnswer         String
+  acceptableAnswersJson String
+  wordLimitMin          Int?
+  wordLimitMax          Int?
+  evidenceSpansJson     String?
+  paraphraseMapJson     String?
+  explanationJson       String?
+  publicationStatus     String          @default("draft_for_human_review")
+
+  @@index([publicationStatus, questionType])
+}
+
+model ListeningSection {
+  id                String              @id
+  title             String
+  topic             String?
+  audioPath         String?
+  transcript        String?
+  publicationStatus String              @default("draft_for_human_review")
+  questions         ListeningQuestion[]
+}
+
+model ListeningQuestion {
+  id                    String            @id
+  sectionId             String?
+  section               ListeningSection? @relation(fields: [sectionId], references: [id])
+  questionType          String
+  questionText          String
+  correctAnswer         String
+  acceptableAnswersJson String
+  timestampStart        Float?
+  timestampEnd          Float?
+  explanationJson       String?
+  publicationStatus     String            @default("draft_for_human_review")
+
+  @@index([publicationStatus, questionType])
+}
+
+model WritingPrompt {
+  id                String   @id
+  taskType          String
+  moduleType        String
+  topic             String?
+  prompt            String
+  rubricJson        String
+  sampleAnswerJson  String?
+  publicationStatus String   @default("draft_for_human_review")
+  createdAt         DateTime @default(now())
+}
+
+model WritingSubmission {
+  id           String   @id @default(cuid())
+  studentId    String
+  promptId     String?
+  taskType     String
+  text         String
+  wordCount    Int
+  scoreJson    String?
+  feedbackJson String?
+  createdAt    DateTime @default(now())
+}
+
+model SpeakingTopicSet {
+  id                String   @id
+  topic             String
+  part1Json         String
+  part2Json         String
+  part3Json         String
+  rubricJson        String?
+  publicationStatus String   @default("draft_for_human_review")
+  createdAt         DateTime @default(now())
+}
+
+model SpeakingRecording {
+  id              String   @id @default(cuid())
+  studentId       String
+  topicSetId      String?
+  part            String
+  audioPath       String?
+  transcript      String?
+  durationSeconds Int?
+  scoreJson       String?
+  createdAt       DateTime @default(now())
+}
+
+model VocabEntry {
+  id                 String  @id
+  term               String
+  partOfSpeech       String
+  topic              String?
+  ieltsBandRange     String?
+  cefrRange          String?
+  englishDefinition  String
+  vietnameseMeaning  String
+  exampleSentence    String
+  collocationsJson   String?
+  synonymsJson       String?
+  antonymsJson       String?
+  ipa                String?
+  wordStress         String?
+  pronunciationNotes String?
+  publicationStatus  String  @default("draft_for_human_review")
+
+  @@index([publicationStatus, topic, partOfSpeech])
+}
+
+model StudentAttempt {
+  id             String          @id @default(cuid())
+  studentId      String
+  student        User            @relation(fields: [studentId], references: [id])
+  skill          String
+  mode           String
+  startedAt      DateTime        @default(now())
+  submittedAt    DateTime?
+  rawScore       Int?
+  maxScore       Int?
+  estimatedBand  Float?
+  analyticsJson  String?
+  answers        AttemptAnswer[]
+  scoringResults ScoringResult[]
+
+  @@index([studentId, skill])
+}
+
+model AttemptAnswer {
+  id                      String         @id @default(cuid())
+  attemptId               String
+  attempt                 StudentAttempt @relation(fields: [attemptId], references: [id])
+  questionId              String
+  studentAnswer           String?
+  normalizedStudentAnswer String?
+  isCorrect               Boolean?
+  scoreAwarded            Int?
+  reasonCode              String?
+  timeSpentSeconds        Int?
+  reviewPayloadJson       String?
+  mistakeTagsJson         String?
+}
+
+model ScoringResult {
+  id               String           @id @default(cuid())
+  attemptId        String
+  attempt          StudentAttempt   @relation(fields: [attemptId], references: [id])
+  skill            String
+  rawScore         Float?
+  estimatedBand    Float?
+  confidence       String           @default("medium")
+  engineVersion    String
+  reasoningSummary String?
+  flagsJson        String?
+  criteria         CriterionScore[]
+  createdAt        DateTime         @default(now())
+}
+
+model CriterionScore {
+  id              String        @id @default(cuid())
+  scoringResultId String
+  scoringResult   ScoringResult @relation(fields: [scoringResultId], references: [id])
+  criterion       String
+  score           Float
+  rationale       String?
+}
+
+model FeedbackReport {
+  id         String   @id @default(cuid())
+  studentId  String
+  skill      String
+  reportJson String
+  createdAt  DateTime @default(now())
+}
+
+model StudyPlan {
+  id          String          @id @default(cuid())
+  studentId   String
+  targetBand  Float
+  currentBand Float
+  deadline    DateTime?
+  status      String          @default("active")
+  planJson    String
+  createdAt   DateTime        @default(now())
+  updatedAt   DateTime        @updatedAt
+  tasks       StudyPlanTask[]
+}
+
+model StudyPlanTask {
+  id               String    @id @default(cuid())
+  studyPlanId      String
+  studyPlan        StudyPlan @relation(fields: [studyPlanId], references: [id])
+  skill            String
+  taskType         String
+  estimatedMinutes Int
+  difficulty       String
+  reason           String
+  status           String    @default("todo")
+  dueDate          DateTime?
+}
+
+model PlacementSession {
+  id          String    @id @default(cuid())
+  studentId   String
+  mode        String
+  status      String    @default("in_progress")
+  targetBand  Float
+  resultJson  String?
+  createdAt   DateTime  @default(now())
+  submittedAt DateTime?
+}
+
+model PlacementSkillResult {
+  id                 String @id @default(cuid())
+  placementSessionId String
+  skill              String
+  estimatedBand      Float?
+  confidence         String
+  weaknessTagsJson   String
+  strengthsJson      String
+}
+
+model PracticeQueueTask {
+  id                String   @id @default(cuid())
+  studentId         String
+  skill             String
+  taskType          String
+  estimatedMinutes  Int
+  difficulty        String
+  reason            String
+  linkedContentJson String?
+  status            String   @default("todo")
+  scheduledFor      DateTime @default(now())
+}
+
+model VocabGameSession {
+  id          String   @id @default(cuid())
+  studentId   String
+  gameId      String
+  score       Int
+  payloadJson String?
+  createdAt   DateTime @default(now())
+}
+
+model VocabSrsReview {
+  id           String   @id @default(cuid())
+  studentId    String
+  vocabEntryId String
+  stage        String   @default("new")
+  dueAt        DateTime @default(now())
+  lastScore    Int?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model BookChapter {
+  id                   String  @id
+  title                String
+  skill                String
+  topic                String?
+  targetBand           Float?
+  estimatedReadingTime Int
+  content              String
+  publicationStatus    String  @default("draft_for_human_review")
+}
+
+model BookProgress {
+  id        String   @id @default(cuid())
+  studentId String
+  chapterId String
+  status    String   @default("not_started")
+  updatedAt DateTime @updatedAt
+}
+
+model TeacherReviewTask {
+  id                String    @id @default(cuid())
+  submissionId      String
+  submissionType    String
+  studentId         String
+  assignedTeacherId String?
+  priority          String    @default("normal")
+  status            String    @default("teacher_review_pending")
+  reason            String?
+  dueAt             DateTime?
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
+  @@index([status])
+  @@index([priority])
+  @@index([assignedTeacherId])
+  @@index([studentId])
+  @@index([submissionType])
+}
+
+model WritingTeacherReview {
+  id                             String   @id @default(cuid())
+  submissionId                   String
+  teacherId                      String
+  studentId                      String
+  aiOverallBand                  Float?
+  teacherOverallBand             Float
+  taskResponseOrAchievementScore Float
+  coherenceCohesionScore         Float
+  lexicalResourceScore           Float
+  grammarScore                   Float
+  overallComment                 String?
+  criterionFeedbackJson          String?
+  teacherCorrectionsJson         String?
+  sendToStudent                  Boolean  @default(false)
+  reviewStatus                   String   @default("teacher_review_pending")
+  createdAt                      DateTime @default(now())
+  updatedAt                      DateTime @updatedAt
+}
+
+model SpeakingTeacherReview {
+  id                     String   @id @default(cuid())
+  recordingId            String
+  teacherId              String
+  studentId              String
+  aiOverallBand          Float?
+  teacherOverallBand     Float
+  fluencyCoherenceScore  Float
+  lexicalResourceScore   Float
+  grammarScore           Float
+  pronunciationScore     Float
+  overallComment         String?
+  criterionFeedbackJson  String?
+  pronunciationNotesJson String?
+  sendToStudent          Boolean  @default(false)
+  reviewStatus           String   @default("teacher_review_pending")
+  createdAt              DateTime @default(now())
+  updatedAt              DateTime @updatedAt
+}
+
+model ScoreCalibrationRecord {
+  id                      String   @id @default(cuid())
+  submissionId            String
+  submissionType          String
+  studentId               String?
+  teacherId               String?
+  aiOverallBand           Float
+  teacherOverallBand      Float
+  overallDifference       Float
+  meanCriterionDifference Float
+  calibrationStatus       String
+  mismatchReasons         String?
+  qualityFlags            String?
+  engineVersionId         String?
+  usedForCalibration      Boolean  @default(false)
+  createdAt               DateTime @default(now())
+
+  @@index([submissionType])
+  @@index([calibrationStatus])
+  @@index([engineVersionId])
+  @@index([teacherId])
+  @@index([createdAt])
+}
+
+model ScoreCalibrationCriterionDifference {
+  id                  String   @id @default(cuid())
+  calibrationRecordId String
+  criterionName       String
+  aiScore             Float
+  teacherScore        Float
+  difference          Float
+  mismatchReason      String?
+  createdAt           DateTime @default(now())
+}
+
+model ScoringEngineVersion {
+  id            String   @id @default(cuid())
+  engineName    String
+  engineVersion String
+  skill         String
+  rubricVersion String?
+  promptVersion String?
+  modelVersion  String?
+  configHash    String?
+  releaseNotes  String?
+  active        Boolean  @default(false)
+  createdAt     DateTime @default(now())
+}
+
+model SubmissionQualityFlag {
+  id                     String   @id @default(cuid())
+  submissionId           String
+  submissionType         String
+  flag                   String
+  severity               String
+  evidence               String?
+  studentFriendlyMessage String?
+  createdAt              DateTime @default(now())
+
+  @@index([submissionId])
+  @@index([flag])
+  @@index([severity])
+}
+
+model TeacherReviewComment {
+  id               String   @id @default(cuid())
+  reviewTaskId     String
+  teacherId        String
+  commentType      String
+  commentText      String
+  visibleToStudent Boolean  @default(false)
+  createdAt        DateTime @default(now())
+}
+
+model ReviewReleaseLog {
+  id           String   @id @default(cuid())
+  reviewTaskId String
+  studentId    String
+  releasedBy   String
+  releasedAt   DateTime @default(now())
+  releaseNote  String?
+}
+
+model CalibrationExport {
+  id          String   @id @default(cuid())
+  exportType  String
+  filters     String?
+  filePath    String
+  recordCount Int
+  anonymised  Boolean  @default(true)
+  createdBy   String
+  createdAt   DateTime @default(now())
+}
+
+model Book {
+  id                String    @id
+  title             String
+  subtitle          String?
+  slug              String    @unique
+  description       String?
+  coverImageUrl     String?
+  authorId          String?
+  skillFocus        String
+  targetBandMin     Float?
+  targetBandMax     Float?
+  moduleType        String    @default("both")
+  level             String
+  publicationStatus String    @default("draft_for_human_review")
+  version           Int       @default(1)
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+  publishedAt       DateTime?
+  publishedBy       String?
+
+  @@index([publicationStatus])
+  @@index([skillFocus])
+  @@index([slug])
+}
+
+model Lesson {
+  id                String    @id
+  chapterId         String?
+  bookId            String?
+  title             String
+  slug              String    @unique
+  lessonType        String
+  skillFocus        String
+  weaknessTagsJson  String
+  targetBandMin     Float?
+  targetBandMax     Float?
+  estimatedMinutes  Int
+  difficultyLevel   String
+  publicationStatus String    @default("draft_for_human_review")
+  version           Int       @default(1)
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+  publishedAt       DateTime?
+  publishedBy       String?
+
+  @@index([chapterId])
+  @@index([skillFocus])
+  @@index([publicationStatus])
+  @@index([difficultyLevel])
+}
+
+model LessonContentBlock {
+  id          String   @id @default(cuid())
+  lessonId    String?
+  chapterId   String?
+  blockOrder  Int
+  blockType   String
+  contentJson String
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model LessonPracticeLink {
+  id              String   @id @default(cuid())
+  lessonId        String
+  skill           String
+  questionType    String?
+  difficultyLevel String?
+  topic           String?
+  linkedContentId String?
+  linkReason      String?
+  createdAt       DateTime @default(now())
+
+  @@index([skill])
+  @@index([questionType])
+}
+
+model LessonWeaknessLink {
+  id          String   @id @default(cuid())
+  lessonId    String
+  weaknessTag String
+  priority    Int      @default(1)
+  reason      String?
+  createdAt   DateTime @default(now())
+
+  @@index([weaknessTag])
+}
+
+model StudentBookProgress {
+  id                 String    @id @default(cuid())
+  studentId          String
+  bookId             String
+  status             String    @default("not_started")
+  progressPercentage Int       @default(0)
+  startedAt          DateTime?
+  completedAt        DateTime?
+  lastReadAt         DateTime?
+}
+
+model StudentChapterProgress {
+  id                 String    @id @default(cuid())
+  studentId          String
+  chapterId          String
+  status             String    @default("not_started")
+  progressPercentage Int       @default(0)
+  startedAt          DateTime?
+  completedAt        DateTime?
+  lastReadAt         DateTime?
+}
+
+model StudentLessonProgress {
+  id                 String    @id @default(cuid())
+  studentId          String
+  lessonId           String
+  status             String    @default("not_started")
+  progressPercentage Int       @default(0)
+  quizScore          Int?
+  startedAt          DateTime?
+  completedAt        DateTime?
+  lastReadAt         DateTime?
+
+  @@index([studentId])
+  @@index([lessonId])
+}
+
+model StudentLessonBookmark {
+  id        String   @id @default(cuid())
+  studentId String
+  lessonId  String
+  note      String?
+  createdAt DateTime @default(now())
+}
+
+model LessonQuiz {
+  id           String   @id @default(cuid())
+  lessonId     String
+  title        String
+  instructions String?
+  passingScore Int      @default(80)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model LessonQuizQuestion {
+  id            String   @id @default(cuid())
+  quizId        String
+  questionOrder Int
+  questionType  String
+  questionText  String
+  optionsJson   String?
+  correctAnswer String
+  explanation   String?
+  createdAt     DateTime @default(now())
+}
+
+model LessonQuizAttempt {
+  id          String    @id @default(cuid())
+  studentId   String
+  quizId      String
+  score       Int
+  answersJson String?
+  completedAt DateTime?
+  createdAt   DateTime  @default(now())
+}
+
+model CmsContentVersion {
+  id            String   @id @default(cuid())
+  contentType   String
+  contentId     String
+  versionNumber Int
+  snapshotJson  String
+  changeNote    String?
+  changedBy     String?
+  createdAt     DateTime @default(now())
+}
+
+model AnalyticsEvent {
+  id           String   @id @default(cuid())
+  studentId    String?
+  userId       String?
+  eventType    String
+  skill        String?
+  contentId    String?
+  attemptId    String?
+  metadataJson String?
+  createdAt    DateTime @default(now())
+
+  @@index([studentId])
+  @@index([eventType])
+  @@index([createdAt])
+}
+
+model StudentDailyMetric {
+  id                     String   @id @default(cuid())
+  studentId              String
+  date                   DateTime
+  practiceMinutes        Int      @default(0)
+  questionsCompleted     Int      @default(0)
+  correctAnswers         Int      @default(0)
+  writingSubmissions     Int      @default(0)
+  speakingRecordings     Int      @default(0)
+  vocabReviews           Int      @default(0)
+  tasksCompleted         Int      @default(0)
+  studyPlanAdherenceRate Float?
+  createdAt              DateTime @default(now())
+  updatedAt              DateTime @updatedAt
+
+  @@index([studentId, date])
+}
+
+model StudentSkillMetric {
+  id                  String   @id @default(cuid())
+  studentId           String
+  skill               String
+  date                DateTime
+  estimatedBand       Float?
+  accuracy            Float?
+  attemptCount        Int      @default(0)
+  practiceMinutes     Int      @default(0)
+  weaknessTagsJson    String?
+  criterionScoresJson String?
+  createdAt           DateTime @default(now())
+  updatedAt           DateTime @updatedAt
+
+  @@index([studentId, skill, date])
+}
+
+model StudentWeaknessMetric {
+  id             String   @id @default(cuid())
+  studentId      String
+  skill          String
+  weaknessTag    String
+  date           DateTime
+  severity       Float
+  frequency      Int
+  trendDirection String
+  resolved       Boolean  @default(false)
+  evidenceJson   String?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  @@index([studentId, skill, weaknessTag])
+}
+
+model QuestionAnalytics {
+  id                 String   @id @default(cuid())
+  contentId          String
+  skill              String
+  questionId         String
+  attemptCount       Int      @default(0)
+  correctCount       Int      @default(0)
+  incorrectCount     Int      @default(0)
+  skipCount          Int      @default(0)
+  errorRate          Float    @default(0)
+  averageTimeSeconds Float?
+  difficultyLevel    String?
+  topic              String?
+  questionType       String?
+  flagCount          Int      @default(0)
+  suspectedIssue     Boolean  @default(false)
+  updatedAt          DateTime @updatedAt
+
+  @@index([contentId])
+  @@index([skill])
+  @@index([errorRate])
+}
+
+model AnalyticsContentQualityFlag {
+  id           String    @id @default(cuid())
+  contentId    String
+  skill        String
+  flagType     String
+  severity     String
+  evidenceJson String?
+  createdBy    String?
+  status       String    @default("open")
+  createdAt    DateTime  @default(now())
+  resolvedAt   DateTime?
+}
+
+model AnalyticsSnapshot {
+  id             String    @id @default(cuid())
+  snapshotType   String
+  scope          String
+  scopeId        String?
+  dateRangeStart DateTime?
+  dateRangeEnd   DateTime?
+  metricsJson    String
+  createdAt      DateTime  @default(now())
+}
+
+model StudentInsightCard {
+  id                String    @id @default(cuid())
+  studentId         String
+  insightType       String
+  skill             String?
+  title             String
+  message           String
+  severity          String
+  recommendedAction String
+  linkedTaskId      String?
+  linkedContentId   String?
+  status            String    @default("active")
+  createdAt         DateTime  @default(now())
+  dismissedAt       DateTime?
+  completedAt       DateTime?
+
+  @@index([studentId, status])
+}
+
+model AnalyticsReportExport {
+  id          String   @id @default(cuid())
+  reportType  String
+  scope       String
+  scopeId     String?
+  format      String
+  filePath    String
+  filtersJson String?
+  createdBy   String?
+  createdAt   DateTime @default(now())
+
+  @@index([reportType, createdAt])
+}
+
+model TeacherAnalyticsSnapshot {
+  id                         String   @id @default(cuid())
+  teacherId                  String
+  date                       DateTime
+  pendingReviews             Int      @default(0)
+  completedReviews           Int      @default(0)
+  averageReviewTime          Float?
+  averageAiTeacherDifference Float?
+  studentCount               Int      @default(0)
+  metricsJson                String?
+  createdAt                  DateTime @default(now())
+}
+
+model AdminAnalyticsSnapshot {
+  id                    String   @id @default(cuid())
+  date                  DateTime
+  dailyActiveStudents   Int      @default(0)
+  weeklyActiveStudents  Int      @default(0)
+  monthlyActiveStudents Int      @default(0)
+  practiceSessions      Int      @default(0)
+  writingSubmissions    Int      @default(0)
+  speakingRecordings    Int      @default(0)
+  contentPendingReview  Int      @default(0)
+  metricsJson           String?
+  createdAt             DateTime @default(now())
+}
+
+// Stage 11 Payment, subscription, entitlement, credit, webhook, and coupon models
+model BillingCustomer {
+  id                 String   @id @default(cuid())
+  studentId          String
+  provider           String
+  providerCustomerId String
+  email              String
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+
+  @@index([studentId])
+  @@index([providerCustomerId])
+}
+
+model BillingProduct {
+  id                String   @id @default(cuid())
+  provider          String
+  providerProductId String
+  name              String
+  description       String?
+  active            Boolean  @default(true)
+  metadataJson      String   @default("{}")
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+}
+
+model BillingPrice {
+  id              String   @id @default(cuid())
+  productId       String
+  provider        String
+  providerPriceId String
+  planCode        String
+  currency        String
+  amount          Int
+  billingInterval String
+  active          Boolean  @default(true)
+  metadataJson    String   @default("{}")
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+model SubscriptionPlan {
+  id               String   @id @default(cuid())
+  planCode         String   @unique
+  name             String
+  description      String?
+  currency         String
+  amount           Int
+  billingInterval  String
+  active           Boolean  @default(true)
+  displayOrder     Int      @default(0)
+  entitlementsJson String   @default("{}")
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+}
+
+model StudentSubscription {
+  id                     String    @id @default(cuid())
+  studentId              String
+  billingCustomerId      String?
+  planId                 String?
+  provider               String
+  providerSubscriptionId String?
+  status                 String
+  currentPeriodStart     DateTime?
+  currentPeriodEnd       DateTime?
+  cancelAtPeriodEnd      Boolean   @default(false)
+  trialStart             DateTime?
+  trialEnd               DateTime?
+  metadataJson           String    @default("{}")
+  createdAt              DateTime  @default(now())
+  updatedAt              DateTime  @updatedAt
+
+  @@index([studentId])
+  @@index([providerSubscriptionId])
+  @@index([status])
+}
+
+model EntitlementDefinition {
+  id             String   @id @default(cuid())
+  entitlementKey String   @unique
+  name           String
+  description    String?
+  valueType      String
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+}
+
+model StudentEntitlement {
+  id             String    @id @default(cuid())
+  studentId      String
+  entitlementKey String
+  valueJson      String
+  sourceType     String
+  sourceId       String?
+  startsAt       DateTime?
+  endsAt         DateTime?
+  active         Boolean   @default(true)
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+
+  @@index([studentId])
+  @@index([entitlementKey])
+}
+
+model CreditAccount {
+  id         String    @id @default(cuid())
+  studentId  String
+  creditType String
+  balance    Int       @default(0)
+  expiresAt  DateTime?
+  createdAt  DateTime  @default(now())
+  updatedAt  DateTime  @updatedAt
+
+  @@unique([studentId, creditType])
+}
+
+model CreditLedgerEntry {
+  id             String   @id @default(cuid())
+  studentId      String
+  creditType     String
+  entryType      String
+  amount         Int
+  balanceAfter   Int
+  sourceType     String?
+  sourceId       String?
+  idempotencyKey String   @unique
+  note           String?
+  metadataJson   String   @default("{}")
+  createdAt      DateTime @default(now())
+
+  @@index([studentId])
+  @@index([creditType])
+}
+
+model CreditReservation {
+  id                 String   @id @default(cuid())
+  studentId          String
+  creditType         String
+  amount             Int
+  status             String
+  reason             String?
+  linkedSubmissionId String?
+  linkedTaskId       String?
+  expiresAt          DateTime
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+}
+
+model BillingTransaction {
+  id                        String   @id @default(cuid())
+  studentId                 String
+  provider                  String
+  providerEventId           String?
+  providerPaymentIntentId   String?
+  providerInvoiceId         String?
+  providerCheckoutSessionId String?
+  amount                    Int
+  currency                  String
+  status                    String
+  transactionType           String
+  metadataJson              String   @default("{}")
+  createdAt                 DateTime @default(now())
+  updatedAt                 DateTime @updatedAt
+
+  @@index([studentId])
+}
+
+model BillingWebhookEvent {
+  id           String    @id @default(cuid())
+  provider     String
+  eventId      String    @unique
+  eventType    String
+  payloadJson  String
+  processed    Boolean   @default(false)
+  processedAt  DateTime?
+  errorMessage String?
+  createdAt    DateTime  @default(now())
+}
+
+model Coupon {
+  id             String    @id @default(cuid())
+  code           String    @unique
+  description    String?
+  discountType   String
+  discountValue  Int
+  maxRedemptions Int?
+  redeemedCount  Int       @default(0)
+  startsAt       DateTime?
+  endsAt         DateTime?
+  active         Boolean   @default(true)
+  metadataJson   String    @default("{}")
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+}
+
+model CouponRedemption {
+  id               String   @id @default(cuid())
+  couponId         String
+  studentId        String
+  providerCouponId String?
+  redeemedAt       DateTime @default(now())
+  metadataJson     String   @default("{}")
+}
+
+model AdminBillingAction {
+  id           String   @id @default(cuid())
+  adminId      String
+  studentId    String
+  actionType   String
+  oldValueJson String   @default("{}")
+  newValueJson String   @default("{}")
+  reason       String
+  createdAt    DateTime @default(now())
+}
+
+// Stage 12-20 production, QA, compliance, MLOps, support, PWA, AI readiness, and orchestration models
+model SystemHealthEvent {
+  id           String   @id @default(cuid())
+  service      String
+  status       String
+  environment  String
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+}
+
+model DeploymentChecklistItem {
+  id           String   @id @default(cuid())
+  stage        Int
+  itemKey      String
+  label        String
+  status       String
+  owner        String?
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model ProductionBackupRun {
+  id           String    @id @default(cuid())
+  environment  String
+  backupType   String
+  status       String
+  storagePath  String?
+  startedAt    DateTime  @default(now())
+  completedAt  DateTime?
+  metadataJson String    @default("{}")
+}
+
+model PlatformFeatureFlag {
+  id           String   @id @default(cuid())
+  flagKey      String   @unique
+  enabled      Boolean  @default(false)
+  owner        String?
+  note         String?
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model QaTestSuite {
+  id           String   @id @default(cuid())
+  suiteKey     String   @unique
+  area         String
+  status       String
+  command      String?
+  riskLevel    String
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model UatScript {
+  id           String   @id @default(cuid())
+  scriptKey    String   @unique
+  title        String
+  owner        String?
+  status       String
+  filePath     String?
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model BugTriageTicket {
+  id           String   @id @default(cuid())
+  title        String
+  severity     String
+  status       String
+  owner        String?
+  source       String?
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model ContentQaReview {
+  id               String   @id @default(cuid())
+  contentId        String
+  skill            String
+  lifecycleStatus  String
+  reviewerId       String?
+  complianceStatus String
+  qualityScore     Int      @default(0)
+  metadataJson     String   @default("{}")
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  @@index([contentId])
+  @@index([lifecycleStatus])
+}
+
+model ContentQaFlag {
+  id           String   @id @default(cuid())
+  contentId    String
+  reason       String
+  priority     String
+  status       String
+  createdBy    String?
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([contentId])
+  @@index([status])
+}
+
+model ComplianceAuditLog {
+  id           String   @id @default(cuid())
+  entityType   String
+  entityId     String
+  action       String
+  actorId      String?
+  oldValueJson String   @default("{}")
+  newValueJson String   @default("{}")
+  reason       String?
+  createdAt    DateTime @default(now())
+}
+
+model MlopsDatasetRegistry {
+  id           String   @id @default(cuid())
+  datasetId    String
+  name         String
+  version      String
+  source       String
+  labelType    String
+  recordCount  Int      @default(0)
+  exportPath   String?
+  anonymised   Boolean  @default(true)
+  status       String
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@unique([datasetId, version])
+}
+
+model MlopsEvaluationRun {
+  id            String    @id @default(cuid())
+  engineName    String
+  engineVersion String
+  datasetId     String
+  status        String
+  metricsJson   String    @default("{}")
+  startedAt     DateTime  @default(now())
+  completedAt   DateTime?
+  metadataJson  String    @default("{}")
+}
+
+model MlopsEngineVersion {
+  id            String   @id @default(cuid())
+  engineName    String
+  engineVersion String
+  modelName     String
+  promptVersion String?
+  rubricVersion String?
+  configHash    String?
+  active        Boolean  @default(false)
+  releaseNotes  String?
+  metricsJson   String   @default("{}")
+  rollbackTo    String?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  @@unique([engineName, engineVersion])
+}
+
+model NotificationMessage {
+  id           String    @id @default(cuid())
+  userId       String
+  type         String
+  channel      String
+  title        String
+  body         String
+  actionHref   String?
+  readAt       DateTime?
+  metadataJson String    @default("{}")
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@index([userId])
+  @@index([type])
+}
+
+model EmailTemplate {
+  id           String   @id @default(cuid())
+  templateKey  String   @unique
+  subject      String
+  bodyText     String
+  status       String
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model SupportTicket {
+  id           String   @id @default(cuid())
+  studentId    String
+  category     String
+  subject      String
+  status       String
+  priority     String
+  assignedTo   String?
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([studentId])
+  @@index([status])
+}
+
+model SupportTicketMessage {
+  id           String   @id @default(cuid())
+  ticketId     String
+  senderId     String
+  senderRole   String
+  body         String
+  internalOnly Boolean  @default(false)
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+
+  @@index([ticketId])
+}
+
+model StudentCrmNote {
+  id           String   @id @default(cuid())
+  studentId    String
+  authorId     String
+  visibility   String
+  note         String
+  aiVisible    Boolean  @default(false)
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([studentId])
+}
+
+model CommunicationAuditLog {
+  id           String   @id @default(cuid())
+  userId       String
+  channel      String
+  action       String
+  status       String
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+}
+
+model PwaInstallEvent {
+  id           String   @id @default(cuid())
+  userId       String?
+  platform     String?
+  status       String
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+}
+
+model PerformanceMetric {
+  id           String   @id @default(cuid())
+  route        String
+  metricKey    String
+  metricValue  Float
+  deviceType   String?
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+
+  @@index([route])
+  @@index([metricKey])
+}
+
+model AccessibilityAudit {
+  id           String   @id @default(cuid())
+  route        String
+  status       String
+  score        Int      @default(0)
+  issuesJson   String   @default("[]")
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model AiTeacherKnowledgeItem {
+  id                String    @id @default(cuid())
+  sourceId          String
+  sourceType        String
+  publicationStatus String
+  reviewStatus      String
+  aiAllowed         Boolean   @default(false)
+  referenceTitle    String
+  lastReviewedAt    DateTime?
+  metadataJson      String    @default("{}")
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
+  @@index([sourceId])
+  @@index([aiAllowed])
+}
+
+model AiTeacherPromptTemplate {
+  id           String   @id @default(cuid())
+  templateKey  String
+  version      String
+  status       String
+  body         String
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@unique([templateKey, version])
+}
+
+model AiTeacherGuardrail {
+  id           String   @id @default(cuid())
+  ruleKey      String   @unique
+  description  String
+  severity     String
+  active       Boolean  @default(true)
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model AiTeacherContextAccessLog {
+  id            String   @id @default(cuid())
+  studentId     String
+  requesterId   String?
+  requesterRole String
+  allowed       Boolean
+  reason        String?
+  metadataJson  String   @default("{}")
+  createdAt     DateTime @default(now())
+
+  @@index([studentId])
+}
+
+model OrchestrationStage {
+  id           String   @id @default(cuid())
+  stageNumber  Int      @unique
+  name         String
+  status       String
+  dependsOn    String?
+  riskLevel    String
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model ReleaseMilestone {
+  id           String   @id @default(cuid())
+  name         String
+  targetDate   String?
+  status       String
+  gate         String
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model RiskRegisterItem {
+  id           String   @id @default(cuid())
+  risk         String
+  severity     String
+  likelihood   String
+  mitigation   String
+  owner        String
+  status       String
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+// Advanced Expansion Stages 21-50 models
+model AdvancedExpansionStage {
+  id           String   @id @default(cuid())
+  stageNumber  Int      @unique
+  title        String
+  priority     String
+  status       String
+  riskLevel    String
+  category     String
+  route        String
+  modulesJson  String   @default("[]")
+  guardrail    String
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model AdvancedFeatureFlag {
+  id           String   @id @default(cuid())
+  flagKey      String   @unique
+  stageNumber  Int
+  enabled      Boolean  @default(false)
+  note         String?
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model AcademyOrganisation {
+  id            String   @id @default(cuid())
+  name          String
+  defaultTenant Boolean  @default(false)
+  status        String
+  metadataJson  String   @default("{}")
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
+
+model AcademyBranch {
+  id             String   @id @default(cuid())
+  organisationId String
+  name           String
+  timezone       String
+  status         String
+  metadataJson   String   @default("{}")
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  @@index([organisationId])
+}
+
+model AcademyCourse {
+  id             String   @id @default(cuid())
+  organisationId String?
+  title          String
+  status         String
+  weeks          Int      @default(0)
+  syllabusJson   String   @default("[]")
+  metadataJson   String   @default("{}")
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+}
+
+model AcademyCohort {
+  id           String   @id @default(cuid())
+  courseId     String
+  name         String
+  teacherId    String?
+  status       String
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([courseId])
+}
+
+model TeacherBooking {
+  id           String    @id @default(cuid())
+  teacherId    String
+  studentId    String
+  sessionType  String
+  status       String
+  startsAt     DateTime
+  endsAt       DateTime?
+  timezone     String
+  notes        String?
+  metadataJson String    @default("{}")
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@index([teacherId])
+  @@index([studentId])
+}
+
+model LiveClassEvent {
+  id            String    @id @default(cuid())
+  title         String
+  hostTeacherId String?
+  status        String
+  startsAt      DateTime?
+  replayUrl     String?
+  resourcesJson String    @default("[]")
+  metadataJson  String    @default("{}")
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
+model HomeworkAssignment {
+  id           String    @id @default(cuid())
+  title        String
+  assignedById String
+  cohortId     String?
+  studentId    String?
+  dueAt        DateTime?
+  status       String
+  tasksJson    String    @default("[]")
+  metadataJson String    @default("{}")
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@index([studentId])
+  @@index([cohortId])
+}
+
+model LearningLabActivity {
+  id           String   @id @default(cuid())
+  labType      String
+  title        String
+  status       String
+  skill        String?
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model PortfolioArtifact {
+  id           String   @id @default(cuid())
+  studentId    String
+  artifactType String
+  title        String
+  privacy      String
+  storagePath  String?
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([studentId])
+}
+
+model CompletionCertificate {
+  id              String    @id @default(cuid())
+  studentId       String
+  certificateKey  String    @unique
+  title           String
+  status          String
+  claimType       String
+  verificationUrl String?
+  issuedAt        DateTime?
+  revokedAt       DateTime?
+  metadataJson    String    @default("{}")
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+
+  @@index([studentId])
+}
+
+model CommunityPost {
+  id               String   @id @default(cuid())
+  authorId         String
+  boardKey         String
+  title            String
+  status           String
+  moderationStatus String
+  metadataJson     String   @default("{}")
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+}
+
+model GamificationProfile {
+  id           String   @id @default(cuid())
+  studentId    String   @unique
+  xp           Int      @default(0)
+  level        Int      @default(1)
+  streakDays   Int      @default(0)
+  badgesJson   String   @default("[]")
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model AcademicIntegrityFlag {
+  id           String   @id @default(cuid())
+  studentId    String?
+  submissionId String?
+  flagType     String
+  severity     String
+  status       String
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model PrivacyConsentRecord {
+  id           String   @id @default(cuid())
+  studentId    String
+  consentKey   String
+  consentValue Boolean  @default(false)
+  source       String
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([studentId])
+}
+
+model ExternalIntegrationKey {
+  id            String   @id @default(cuid())
+  partnerName   String
+  keyHash       String
+  status        String
+  scopesJson    String   @default("[]")
+  rateLimitJson String   @default("{}")
+  metadataJson  String   @default("{}")
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
+
+model LocalisationEntry {
+  id           String   @id @default(cuid())
+  locale       String
+  namespace    String
+  messageKey   String
+  messageValue String
+  status       String
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@unique([locale, namespace, messageKey])
+}
+
+model EnterprisePolicy {
+  id           String   @id @default(cuid())
+  policyKey    String   @unique
+  title        String
+  status       String
+  owner        String?
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+// IELTS MINH ANH Stages 51-220 UI/UX, scoring/audio, and question audit models
+model MinhAnhUiStage {
+  id               String   @id @default(cuid())
+  stageNumber      Int      @unique
+  title            String
+  category         String
+  status           String
+  route            String?
+  deliverablesJson String   @default("[]")
+  guardrail        String
+  metadataJson     String   @default("{}")
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+}
+
+model MinhAnhDesignToken {
+  id           String   @id @default(cuid())
+  tokenKey     String   @unique
+  tokenValue   String
+  tokenType    String
+  usageNote    String?
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model MinhAnhVisualAssetPrompt {
+  id           String   @id @default(cuid())
+  assetKey     String   @unique
+  prompt       String
+  status       String
+  reviewerId   String?
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model MinhAnhDesignQaCheck {
+  id           String   @id @default(cuid())
+  route        String
+  checkKey     String
+  status       String
+  severity     String
+  note         String?
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([route])
+  @@index([status])
+}
+
+model AdvancedScoringGovernanceStage {
+  id           String   @id @default(cuid())
+  stageNumber  Int      @unique
+  title        String
+  category     String
+  status       String
+  guardrail    String
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model ScoringConstitutionRule {
+  id            String   @id @default(cuid())
+  ruleKey       String   @unique
+  skill         String?
+  rubricVersion String?
+  ruleText      String
+  active        Boolean  @default(true)
+  metadataJson  String   @default("{}")
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
+
+model ScoringResultAuditRecord {
+  id                    String   @id @default(cuid())
+  submissionId          String
+  skill                 String
+  rawScore              Float?
+  estimatedBand         Float?
+  criteriaScoresJson    String?
+  confidenceLevel       String
+  engineName            String
+  engineVersion         String
+  rubricVersion         String
+  promptVersion         String?
+  explanationJson       String
+  evidenceJson          String?
+  teacherReviewRequired Boolean  @default(true)
+  auditStatus           String
+  createdAt             DateTime @default(now())
+  updatedAt             DateTime @updatedAt
+
+  @@index([submissionId])
+  @@index([skill])
+  @@index([auditStatus])
+}
+
+model AudioAnswerKeyItem {
+  id                    String   @id @default(cuid())
+  audioId               String
+  questionId            String
+  skill                 String
+  audioType             String
+  filePath              String
+  storageVisibility     String
+  voiceProfile          String
+  accent                String
+  speed                 String
+  transcript            String
+  correctAnswer         String
+  acceptableAnswersJson String   @default("[]")
+  answerExplanation     String
+  pronunciationFocus    String?
+  qaStatus              String
+  version               Int      @default(1)
+  metadataJson          String   @default("{}")
+  createdAt             DateTime @default(now())
+  updatedAt             DateTime @updatedAt
+
+  @@index([audioId])
+  @@index([questionId])
+  @@index([qaStatus])
+}
+
+model AudioTimestampMapEntry {
+  id               String   @id @default(cuid())
+  audioAnswerKeyId String
+  startSeconds     Float
+  endSeconds       Float
+  text             String
+  mapType          String
+  confidence       Float?
+  metadataJson     String   @default("{}")
+  createdAt        DateTime @default(now())
+
+  @@index([audioAnswerKeyId])
+}
+
+model AudioQaRun {
+  id           String    @id @default(cuid())
+  runKey       String    @unique
+  status       String
+  reviewerId   String?
+  issueCount   Int       @default(0)
+  startedAt    DateTime  @default(now())
+  completedAt  DateTime?
+  metadataJson String    @default("{}")
+}
+
+model QuestionAuditStage {
+  id           String   @id @default(cuid())
+  stageNumber  Int      @unique
+  title        String
+  category     String
+  status       String
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model QuestionAuditRun {
+  id           String    @id @default(cuid())
+  runKey       String    @unique
+  status       String
+  scope        String
+  issueCount   Int       @default(0)
+  startedAt    DateTime  @default(now())
+  completedAt  DateTime?
+  metadataJson String    @default("{}")
+}
+
+model QuestionAuditIssue {
+  id           String    @id @default(cuid())
+  auditRunId   String
+  contentId    String
+  skill        String
+  questionId   String?
+  fieldPath    String
+  issueType    String
+  severity     String
+  message      String
+  suggestedFix String?
+  status       String
+  createdAt    DateTime  @default(now())
+  resolvedAt   DateTime?
+  metadataJson String    @default("{}")
+
+  @@index([auditRunId])
+  @@index([contentId])
+  @@index([severity])
+  @@index([status])
+}
+
+model WordLevelAuditResult {
+  id                String   @id @default(cuid())
+  questionId        String
+  field             String
+  tokensJson        String   @default("[]")
+  flaggedTokensJson String   @default("[]")
+  status            String
+  metadataJson      String   @default("{}")
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  @@index([questionId])
+  @@index([status])
+}
+
+model AnswerKeyConfidenceRecord {
+  id               String   @id @default(cuid())
+  questionId       String
+  skill            String
+  confidenceScore  Int
+  evidenceScore    Int
+  explanationScore Int
+  ambiguityRisk    String
+  publishReady     Boolean  @default(false)
+  metadataJson     String   @default("{}")
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  @@index([questionId])
+  @@index([publishReady])
+}
+
+model QuestionPublishGateCertification {
+  id           String    @id @default(cuid())
+  contentId    String
+  certifiedBy  String?
+  status       String
+  criticalOpen Int       @default(0)
+  certifiedAt  DateTime?
+  notes        String?
+  metadataJson String    @default("{}")
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@index([contentId])
+  @@index([status])
+}
+
+// IELTS MINH ANH Mega 500-stage completion plan models
+model MegaCompletionDomain {
+  id           String   @id @default(cuid())
+  domainIndex  Int      @unique
+  name         String
+  stageStart   Int
+  stageEnd     Int
+  stageCount   Int      @default(20)
+  status       String
+  priorityJson String   @default("{}")
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model MegaCompletionStage {
+  id                     String   @id @default(cuid())
+  stageNumber            Int      @unique
+  domainIndex            Int
+  domainName             String
+  title                  String
+  priority               String
+  status                 String
+  purpose                String?
+  deliverablesJson       String   @default("[]")
+  acceptanceCriteriaJson String   @default("[]")
+  metadataJson           String   @default("{}")
+  createdAt              DateTime @default(now())
+  updatedAt              DateTime @updatedAt
+
+  @@index([domainIndex])
+  @@index([priority])
+  @@index([status])
+}
+
+model MegaCompletionRun {
+  id                 String    @id @default(cuid())
+  runKey             String    @unique
+  status             String
+  currentDomainIndex Int       @default(1)
+  currentStageStart  Int       @default(221)
+  currentStageEnd    Int       @default(240)
+  p0Open             Int       @default(0)
+  p1Open             Int       @default(0)
+  p2Open             Int       @default(0)
+  startedAt          DateTime  @default(now())
+  completedAt        DateTime?
+  metadataJson       String    @default("{}")
+}
+
+model MegaCompletionGate {
+  id            String   @id @default(cuid())
+  gateKey       String   @unique
+  title         String
+  severity      String
+  status        String
+  stopCondition Boolean  @default(false)
+  metadataJson  String   @default("{}")
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
+
+model MegaStageAcceptanceLog {
+  id           String   @id @default(cuid())
+  stageNumber  Int
+  gateKey      String
+  status       String
+  reviewerId   String?
+  note         String?
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+
+  @@index([stageNumber])
+  @@index([gateKey])
+  @@index([status])
+}
+
+// IELTS MINH ANH remaining 280 stage progress audit models
+model RemainingStageAuditRun {
+  id           String    @id @default(cuid())
+  runKey       String    @unique
+  stageStart   Int       @default(441)
+  stageEnd     Int       @default(720)
+  totalStages  Int       @default(280)
+  status       String
+  summaryJson  String    @default("{}")
+  startedAt    DateTime  @default(now())
+  completedAt  DateTime?
+  metadataJson String    @default("{}")
+}
+
+model RemainingStageAuditRecord {
+  id                String   @id @default(cuid())
+  auditRunId        String
+  stageNumber       Int
+  domain            String
+  priority          String
+  title             String
+  auditStatus       String
+  completionPercent Int      @default(0)
+  evidenceJson      String   @default("[]")
+  testsJson         String   @default("[]")
+  blockers          String?
+  riskLevel         String
+  nextAction        String
+  auditNotes        String?
+  metadataJson      String   @default("{}")
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  @@index([stageNumber])
+  @@index([auditStatus])
+  @@index([priority])
+  @@index([domain])
+}
+
+model RemainingStageAuditEvidence {
+  id           String   @id @default(cuid())
+  stageNumber  Int
+  evidenceType String
+  evidencePath String
+  strength     String
+  note         String?
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+
+  @@index([stageNumber])
+}
+
+// IELTS MINH ANH 1000 detailed Codex prompt library models
+model CodexPromptLibraryPack {
+  id             String   @id @default(cuid())
+  packName       String   @unique
+  promptCount    Int
+  totalWordCount Int
+  sourceRoot     String
+  status         String
+  metadataJson   String   @default("{}")
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+}
+
+model CodexPromptIndexRecord {
+  id           String   @id @default(cuid())
+  promptId     String   @unique
+  promptNumber Int      @unique
+  domain       String
+  mode         String
+  task         String
+  title        String
+  wordCount    Int
+  chunkFile    String
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([domain])
+  @@index([mode])
+}
+
+model CodexPromptRunLog {
+  id               String   @id @default(cuid())
+  promptNumber     Int
+  runMode          String
+  status           String
+  resultNote       String?
+  filesChangedJson String   @default("[]")
+  metadataJson     String   @default("{}")
+  createdAt        DateTime @default(now())
+
+  @@index([promptNumber])
+  @@index([status])
+}
+
+// IELTS TRANG ANH production foundation models added by Codex.
+// These models are intentionally separate from legacy/demo tables so migration can be reviewed safely.
+model ProdRole {
+  id          String   @id @default(cuid())
+  key         String   @unique
+  name        String
+  description String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model ProdPermission {
+  id          String   @id @default(cuid())
+  key         String   @unique
+  description String?
+  createdAt   DateTime @default(now())
+}
+
+model ProdRolePermission {
+  id            String   @id @default(cuid())
+  roleKey       String
+  permissionKey String
+  createdAt     DateTime @default(now())
+
+  @@unique([roleKey, permissionKey])
+  @@index([roleKey])
+  @@index([permissionKey])
+}
+
+model ProdUserRole {
+  id        String   @id @default(cuid())
+  userId    String
+  roleKey   String
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId])
+  @@index([roleKey])
+}
+
+model ProdCourse {
+  id           String    @id @default(cuid())
+  title        String
+  module       String
+  targetBand   Float?
+  status       String    @default("draft")
+  teacherId    String?
+  startsAt     DateTime?
+  endsAt       DateTime?
+  metadataJson String    @default("{}")
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@index([status])
+  @@index([teacherId])
+  @@index([module])
+}
+
+model ProdCourseEnrollment {
+  id        String   @id @default(cuid())
+  courseId  String
+  studentId String
+  status    String   @default("active")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([courseId, studentId])
+  @@index([studentId])
+  @@index([status])
+}
+
+model ProdQuestionBankItem {
+  id                 String    @id
+  skill              String
+  questionType       String
+  module             String?
+  prompt             String
+  blanksJson         String    @default("[]")
+  passageId          String?
+  audioId            String?
+  writingTaskId      String?
+  speakingQuestionId String?
+  explanation        String?
+  difficulty         String
+  targetBand         Float?
+  reviewStatus       String    @default("draft")
+  publishStatus      String    @default("draft")
+  version            Int       @default(1)
+  sourceType         String    @default("original")
+  createdBy          String?
+  reviewedBy         String?
+  publishedAt        DateTime?
+  createdAt          DateTime  @default(now())
+  updatedAt          DateTime  @updatedAt
+
+  @@index([skill])
+  @@index([questionType])
+  @@index([reviewStatus])
+  @@index([publishStatus])
+  @@index([difficulty])
+  @@index([targetBand])
+  @@index([createdAt])
+  @@index([publishedAt])
+}
+
+model ProdQuestionOption {
+  id         String   @id @default(cuid())
+  questionId String
+  optionKey  String
+  optionText String
+  sortOrder  Int      @default(0)
+  createdAt  DateTime @default(now())
+
+  @@unique([questionId, optionKey])
+  @@index([questionId])
+}
+
+model ProdAnswerKey {
+  id                   String    @id @default(cuid())
+  questionId           String
+  correctAnswer        String
+  acceptedAnswersJson  String    @default("[]")
+  caseSensitive        Boolean   @default(false)
+  punctuationSensitive Boolean   @default(false)
+  spellingTolerance    String    @default("strict")
+  explanation          String
+  answerSource         String    @default("generated_logic")
+  verifiedBy           String?
+  verificationStatus   String    @default("auto_generated")
+  lastVerifiedAt       DateTime?
+  internalReviewerNote String?
+  createdAt            DateTime  @default(now())
+  updatedAt            DateTime  @updatedAt
+
+  @@index([questionId])
+  @@index([verificationStatus])
+  @@index([lastVerifiedAt])
+}
+
+model ProdReadingPassage {
+  id                  String   @id
+  title               String
+  passageText         String
+  module              String
+  section             String
+  wordCount           Int
+  readabilityScore    Int
+  topic               String?
+  subtopic            String?
+  targetBand          Float?
+  difficulty          String
+  sourceType          String
+  reviewStatus        String   @default("draft")
+  createdBy           String?
+  reviewedBy          String?
+  version             Int      @default(1)
+  linkedQuestionsJson String   @default("[]")
+  copyrightStatus     String   @default("original")
+  reviewerNotes       String?
+  createdAt           DateTime @default(now())
+  updatedAt           DateTime @updatedAt
+
+  @@index([module])
+  @@index([section])
+  @@index([difficulty])
+  @@index([targetBand])
+  @@index([reviewStatus])
+}
+
+model ProdReadingEvidenceMap {
+  id                String   @id @default(cuid())
+  passageId         String
+  questionId        String
+  paragraphNumber   Int
+  sentenceReference String
+  explanation       String
+  createdAt         DateTime @default(now())
+
+  @@index([passageId])
+  @@index([questionId])
+}
+
+model ProdListeningAudio {
+  id                  String   @id
+  title               String
+  audioUrl            String?
+  audioDuration       Int?
+  speakerCount        Int      @default(1)
+  accentType          String
+  section             String
+  module              String   @default("IELTS Listening")
+  difficulty          String
+  targetBand          Float?
+  sourceType          String
+  reviewStatus        String   @default("draft")
+  createdBy           String?
+  reviewedBy          String?
+  linkedQuestionsJson String   @default("[]")
+  copyrightStatus     String   @default("needs_review")
+  version             Int      @default(1)
+  createdAt           DateTime @default(now())
+  updatedAt           DateTime @updatedAt
+
+  @@index([section])
+  @@index([accentType])
+  @@index([reviewStatus])
+  @@index([difficulty])
+}
+
+model ProdListeningTranscript {
+  id           String   @id @default(cuid())
+  audioId      String
+  transcript   String
+  evidenceJson String   @default("[]")
+  editedBy     String?
+  version      Int      @default(1)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([audioId])
+}
+
+model ProdSpeakingQuestion {
+  id              String   @id
+  part            String
+  questionPrompt  String
+  preparationTime Int      @default(0)
+  speakingTime    Int
+  difficulty      String
+  targetBand      Float?
+  reviewStatus    String   @default("draft")
+  sourceType      String   @default("original")
+  createdBy       String?
+  reviewedBy      String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@index([part])
+  @@index([difficulty])
+  @@index([reviewStatus])
+}
+
+model ProdWritingTask {
+  id                   String   @id
+  taskType             String
+  module               String
+  prompt               String
+  visualUrl            String?
+  targetBand           Float?
+  difficulty           String
+  timeLimit            Int
+  minimumWordCount     Int
+  recommendedWordCount Int
+  reviewStatus         String   @default("draft")
+  sourceType           String   @default("original")
+  createdBy            String?
+  reviewedBy           String?
+  createdAt            DateTime @default(now())
+  updatedAt            DateTime @updatedAt
+
+  @@index([taskType])
+  @@index([module])
+  @@index([reviewStatus])
+  @@index([difficulty])
+}
+
+model ProdMockTest {
+  id           String    @id @default(cuid())
+  title        String
+  testType     String
+  status       String    @default("draft")
+  createdBy    String?
+  publishedAt  DateTime?
+  metadataJson String    @default("{}")
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@index([testType])
+  @@index([status])
+  @@index([publishedAt])
+}
+
+model ProdMockTestSection {
+  id               String @id @default(cuid())
+  mockTestId       String
+  skill            String
+  title            String
+  timeLimitMinutes Int
+  sortOrder        Int
+  settingsJson     String @default("{}")
+
+  @@index([mockTestId])
+  @@index([skill])
+}
+
+model ProdMockTestQuestion {
+  id         String @id @default(cuid())
+  mockTestId String
+  sectionId  String
+  questionId String
+  sortOrder  Int
+
+  @@unique([mockTestId, sectionId, questionId])
+  @@index([questionId])
+}
+
+model ProdTestSession {
+  id             String    @id @default(cuid())
+  studentId      String
+  mockTestId     String
+  startedAt      DateTime  @default(now())
+  submittedAt    DateTime?
+  status         String    @default("not_started")
+  currentSection String?
+  timeRemaining  Int?
+  scoreReportId  String?
+  metadataJson   String    @default("{}")
+  updatedAt      DateTime  @updatedAt
+
+  @@index([studentId])
+  @@index([mockTestId])
+  @@index([status])
+}
+
+model ProdStudentAnswer {
+  id               String   @id @default(cuid())
+  sessionId        String
+  studentId        String
+  questionId       String
+  answerText       String?
+  isCorrect        Boolean?
+  scoreAwarded     Float?
+  flagged          Boolean  @default(false)
+  timeSpentSeconds Int?
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  @@unique([sessionId, questionId])
+  @@index([studentId])
+  @@index([questionId])
+}
+
+model ProdSpeakingSubmission {
+  id                  String   @id @default(cuid())
+  sessionId           String?
+  studentId           String
+  questionId          String
+  audioUrl            String?
+  transcript          String?
+  duration            Int
+  fluencyScore        Float?
+  lexicalScore        Float?
+  grammarScore        Float?
+  pronunciationScore  Float?
+  estimatedBand       Float?
+  feedbackSummary     String?
+  strengthsJson       String   @default("[]")
+  weaknessesJson      String   @default("[]")
+  improvementPlanJson String   @default("[]")
+  scoredBy            String   @default("ai")
+  reviewStatus        String   @default("pending_ai")
+  createdAt           DateTime @default(now())
+  updatedAt           DateTime @updatedAt
+
+  @@index([studentId])
+  @@index([questionId])
+  @@index([reviewStatus])
+}
+
+model ProdWritingSubmission {
+  id                     String   @id @default(cuid())
+  studentId              String
+  taskId                 String
+  responseText           String
+  wordCount              Int
+  submittedAt            DateTime @default(now())
+  timeSpent              Int?
+  taskScore              Float?
+  coherenceCohesionScore Float?
+  lexicalResourceScore   Float?
+  grammarScore           Float?
+  estimatedBand          Float?
+  feedbackSummary        String?
+  detailedFeedbackJson   String   @default("[]")
+  sentenceFeedbackJson   String   @default("[]")
+  improvementPlanJson    String   @default("[]")
+  scoredBy               String   @default("ai")
+  teacherReviewStatus    String   @default("not_reviewed")
+  createdAt              DateTime @default(now())
+  updatedAt              DateTime @updatedAt
+
+  @@index([studentId])
+  @@index([taskId])
+  @@index([teacherReviewStatus])
+}
+
+model ProdTeacherFeedback {
+  id                String   @id @default(cuid())
+  teacherId         String
+  studentId         String
+  submissionId      String?
+  submissionType    String
+  feedbackText      String
+  scoreOverrideJson String   @default("{}")
+  visibleToStudent  Boolean  @default(false)
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  @@index([teacherId])
+  @@index([studentId])
+  @@index([submissionType])
+}
+
+model ProdContentReview {
+  id                   String   @id @default(cuid())
+  contentId            String
+  contentType          String
+  status               String   @default("draft")
+  academicQuality      Int?
+  ieltsRelevance       Int?
+  difficultyAccuracy   Int?
+  answerKeyCorrectness Int?
+  explanationQuality   Int?
+  passageQuality       Int?
+  audioQuality         Int?
+  copyrightSafety      Int?
+  grammarQuality       Int?
+  formattingQuality    Int?
+  studentUsability     Int?
+  autoQualityScore     Int      @default(0)
+  finalQualityScore    Int?
+  issueFlagsJson       String   @default("[]")
+  reviewerId           String?
+  reviewerComments     String?
+  createdAt            DateTime @default(now())
+  updatedAt            DateTime @updatedAt
+
+  @@index([contentId])
+  @@index([contentType])
+  @@index([status])
+  @@index([reviewerId])
+}
+
+model ProdImportBatch {
+  id             String   @id @default(cuid())
+  batchName      String
+  uploadedBy     String
+  uploadedAt     DateTime @default(now())
+  format         String
+  totalRows      Int      @default(0)
+  successfulRows Int      @default(0)
+  failedRows     Int      @default(0)
+  status         String   @default("uploaded")
+  errorReport    String?
+  metadataJson   String   @default("{}")
+
+  @@index([uploadedBy])
+  @@index([status])
+  @@index([uploadedAt])
+}
+
+model ProdAuditLog {
+  id               String   @id @default(cuid())
+  actorId          String?
+  action           String
+  entityType       String
+  entityId         String?
+  previousStatus   String?
+  newStatus        String?
+  reviewerComments String?
+  payloadJson      String   @default("{}")
+  createdAt        DateTime @default(now())
+
+  @@index([actorId])
+  @@index([action])
+  @@index([entityType])
+  @@index([createdAt])
+}
+
+model ProdFileAsset {
+  id           String   @id @default(cuid())
+  assetType    String
+  storagePath  String
+  publicUrl    String?
+  mimeType     String
+  sizeBytes    Int
+  checksum     String?
+  uploadedBy   String?
+  visibility   String   @default("private")
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+
+  @@index([assetType])
+  @@index([uploadedBy])
+  @@index([visibility])
+}
+
+model ProdTag {
+  id        String   @id @default(cuid())
+  tag       String   @unique
+  category  String?
+  createdAt DateTime @default(now())
+}
+
+model ProdQuestionTag {
+  id         String   @id @default(cuid())
+  questionId String
+  tagId      String
+  createdAt  DateTime @default(now())
+
+  @@unique([questionId, tagId])
+  @@index([questionId])
+  @@index([tagId])
+}
+
+// OpenAI production integration models added by Codex. These are additive only and do not remove existing platform data.
+model AIUsageLog {
+  id            String   @id @default(cuid())
+  userId        String?
+  feature       String
+  provider      String   @default("openai")
+  model         String?
+  inputTokens   Int?
+  outputTokens  Int?
+  totalTokens   Int?
+  estimatedCost Float?
+  status        String
+  latencyMs     Int?
+  errorMessage  String?
+  createdAt     DateTime @default(now())
+
+  @@index([userId])
+  @@index([feature])
+  @@index([provider])
+  @@index([status])
+  @@index([createdAt])
+}
+
+model AIScoringResult {
+  id              String   @id @default(cuid())
+  userId          String?
+  attemptId       String?
+  questionId      String?
+  skillType       String
+  provider        String
+  model           String
+  rawScore        Float?
+  normalizedScore Float?
+  subScoresJson   String   @default("{}")
+  feedbackJson    String   @default("{}")
+  transcript      String?
+  confidence      Float?
+  status          String   @default("completed")
+  errorMessage    String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@index([userId])
+  @@index([attemptId])
+  @@index([questionId])
+  @@index([skillType])
+  @@index([status])
+  @@index([createdAt])
+}
+
+model AIConversation {
+  id          String      @id @default(cuid())
+  userId      String?
+  title       String
+  contextType String
+  createdAt   DateTime    @default(now())
+  updatedAt   DateTime    @updatedAt
+  messages    AIMessage[]
+
+  @@index([userId])
+  @@index([contextType])
+  @@index([createdAt])
+}
+
+model AIMessage {
+  id             String         @id @default(cuid())
+  conversationId String
+  conversation   AIConversation @relation(fields: [conversationId], references: [id])
+  role           String
+  content        String
+  metadataJson   String         @default("{}")
+  createdAt      DateTime       @default(now())
+
+  @@index([conversationId])
+  @@index([role])
+  @@index([createdAt])
+}
+
+model AudioAsset {
+  id              String    @id @default(cuid())
+  questionId      String?
+  provider        String
+  providerVoice   String?
+  accent          String?
+  objectKey       String?
+  cdnUrl          String?
+  mimeType        String
+  durationSeconds Int?
+  sizeBytes       Int?
+  checksum        String?
+  transcript      String?
+  scriptJson      String    @default("{}")
+  status          String    @default("NEEDS_REVIEW")
+  version         Int       @default(1)
+  verifiedById    String?
+  verifiedAt      DateTime?
+  rejectionReason String?
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+
+  @@unique([questionId, version])
+  @@index([questionId])
+  @@index([status])
+  @@index([createdAt])
+}

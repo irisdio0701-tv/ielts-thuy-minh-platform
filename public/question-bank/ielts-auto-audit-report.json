@@ -1,0 +1,18 @@
+﻿{
+  "name": "IELTS THÙY MINH automated question-bank audit",
+  "checkedAt": "2026-05-07T09:00:00+09:30",
+  "scope": 3600000,
+  "formatPassed": 3600000,
+  "humanReviewed": 0,
+  "mediaPending": {
+    "listeningAudio": 900000
+  },
+  "status": "uploaded_to_platform",
+  "standards": [
+    "IELTS Reading format: 40 questions, 3 sections, IELTS reading task types",
+    "IELTS Listening format: 4 parts, 40 questions, common completion/matching/multiple-choice formats",
+    "IELTS Writing format: Academic Task 1 minimum 150 words, Task 2 minimum 250 words, four criteria",
+    "IELTS Speaking format: Part 1, Part 2, Part 3, four criteria"
+  ],
+  "honestNote": "This is automated IELTS-format and answer-completeness review, not human examiner review and not official IELTS material. Listening transcripts are ready; rendered audio files are pending."
+}

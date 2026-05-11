@@ -1,0 +1,3 @@
+import { PageHero } from "@/components/PageHero";
+import { TeacherAnalyticsPanel, WritingAnalyticsPanel, SpeakingAnalyticsPanel } from "@/components/AnalyticsCards";
+export default function TeacherReviewAnalyticsPage() { return <><PageHero kicker="Review analytics" title="Teacher review throughput and calibration." description="Monitor review backlog, released feedback, average review time, and score differences between AI estimates and teacher-confirmed scores." aside={<p>This connects directly to Stage 8 teacher review and calibration.</p>} /><TeacherAnalyticsPanel /><WritingAnalyticsPanel /><SpeakingAnalyticsPanel /></>; }

@@ -1,0 +1,3 @@
+import { MobileReadinessPanel } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function MobileReadinessPage() { return <><PageHero kicker="Stage 17 mobile/PWA" title="PWA, mobile UX, accessibility, and performance readiness." description="This tracks installability, offline-safe mode, bottom navigation, focus states, semantic regions, performance metrics, and upload retry readiness." aside={<p>Do not cache private student audio or sensitive reports.</p>} /><MobileReadinessPanel /></>; }

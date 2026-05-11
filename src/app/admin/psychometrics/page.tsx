@@ -1,0 +1,3 @@
+import { AdvancedFeatureFlagsTable } from "@/components/AdvancedExpansionCards";
+import { PageHero } from "@/components/PageHero";
+export default function PsychometricsPage() { return <><PageHero kicker="Stage 28" title="Psychometric item calibration readiness." description="Estimate real difficulty, discrimination, distractor quality, difficulty drift, and suspicious answer keys after enough student volume." aside={<p>Create admin flags only; do not auto-change labels.</p>} /><AdvancedFeatureFlagsTable /></>; }

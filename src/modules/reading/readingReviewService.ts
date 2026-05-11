@@ -1,0 +1,6 @@
+import { validateReadingAnswer } from "./answerValidator";
+import { locateEvidence } from "./evidenceLocator";
+import { buildParaphraseMap, buildReadingExplanation } from "./explanationBuilder";
+import { tagReadingMistake } from "./mistakeTagger";
+import type { ReadingPassage, ReadingQuestion } from "./types";
+export function buildReadingReview(question: ReadingQuestion, passage: ReadingPassage, studentAnswer: string) { const validation = validateReadingAnswer(question, studentAnswer); const evidence = locateEvidence(question, passage); const explanation = buildReadingExplanation(question, validation); const mistakeTags = tagReadingMistake(question, validation); return { questionHeader: { questionId: question.questionId, questionType: question.questionType, difficulty: "teacher_reviewed_or_imported" }, result: validation, studentAnswer, correctAnswer: question.correctAnswer, passageHighlights: evidence, paraphraseMap: buildParaphraseMap(question), explanationTabs: { quick: explanation.quick, deep: explanation.deep, trap: explanation.trapAnalysis, skillLesson: explanation.miniLesson }, mistakeTags, visualAidPrompt: "Create a simple IELTS evidence diagram showing question claim, passage evidence, and why the selected answer is correct.", retryRecommendations: [question.questionType] }; }

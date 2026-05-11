@@ -1,0 +1,2 @@
+const intervalsByRating: Record<string, number> = { again: 1, hard: 2, good: 7, easy: 21 };
+export function scheduleNextVocabReview(rating: "again" | "hard" | "good" | "easy", now = new Date()) { const due = new Date(now); due.setDate(due.getDate() + intervalsByRating[rating]); return { rating, nextDueAt: due.toISOString(), stage: rating === "easy" ? "mastered" : rating === "again" ? "forgotten" : "review" }; }

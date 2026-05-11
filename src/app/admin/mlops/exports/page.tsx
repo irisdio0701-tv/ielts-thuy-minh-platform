@@ -1,0 +1,3 @@
+import { MlopsDatasetTable } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function MlopsExportsPage() { return <><PageHero kicker="Anonymised exports" title="Privacy-safe JSONL export readiness." description="Exports remove names, emails, phones, addresses, direct student identifiers, and private notes not intended for training." aside={<p>Use hashed student ids only when needed.</p>} /><MlopsDatasetTable /></>; }

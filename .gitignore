@@ -1,0 +1,53 @@
+.env
+.env.local
+.env.*.local
+
+# Dependencies and build outputs
+node_modules/
+.next/
+.next-docker/
+dist/
+build/
+coverage/
+tsconfig.tsbuildinfo
+
+# Google Cloud credentials must never be committed.
+application_default_credentials.json
+google-credentials.json
+service-account.json
+*service-account*.json
+secrets/
+
+# Local databases, backups, logs, and temporary outputs
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+backups/
+logs/
+tmp/
+temp/
+test-results/
+playwright-report/
+
+# Large imported/generated content packs and audio artifacts
+*.zip
+data/imports/
+data/question-bank/generated-900k-per-skill/
+data/question-bank/*.before-*.json
+public/generated/
+public/imported/
+public/uploads/
+public/generated-audio/ielts-listening/*.mp3
+
+# Generated audit/report artifacts. Keep the small release summaries tracked.
+reports/**
+!reports/
+!reports/release/
+!reports/release/final-release-report.md
+!reports/release/final-release-report.json
+!reports/final-scorecard/
+!reports/final-scorecard/scorecard.md
+!reports/final-scorecard/scorecard.json
+!reports/listening-production/
+!reports/listening-production/wednesday-render-plan.md

@@ -1,0 +1,51 @@
+﻿{
+  "pack_name": "ielts_minh_anh_1000_detailed_codex_prompts_900k_words_v1",
+  "prompt_count": 1000,
+  "total_word_count": 1636778,
+  "average_words_per_prompt": 1636.78,
+  "min_words_per_prompt": 1624,
+  "max_words_per_prompt": 1654,
+  "domains": {
+    "Platform Architecture": 80,
+    "IELTS TRANG ANH Brand and UI": 80,
+    "Authentication and RBAC": 80,
+    "Database and Storage": 80,
+    "Import and Publish Workflow": 80,
+    "Reading Scoring": 80,
+    "Listening Scoring": 80,
+    "Writing Scoring": 80,
+    "Speaking Scoring": 80,
+    "Audio Rendering": 80,
+    "Vocabulary System": 80,
+    "Placement and Study Plan": 80,
+    "Teacher Review and Calibration": 40
+  },
+  "domain_word_counts": {
+    "Platform Architecture": 130620,
+    "IELTS TRANG ANH Brand and UI": 131916,
+    "Authentication and RBAC": 131068,
+    "Database and Storage": 131020,
+    "Import and Publish Workflow": 131300,
+    "Reading Scoring": 130636,
+    "Listening Scoring": 130748,
+    "Writing Scoring": 130796,
+    "Speaking Scoring": 130684,
+    "Audio Rendering": 130732,
+    "Vocabulary System": 130396,
+    "Placement and Study Plan": 131232,
+    "Teacher Review and Calibration": 65630
+  },
+  "modes": {
+    "Build": 250,
+    "Audit": 250,
+    "Optimize": 250,
+    "Test": 250
+  },
+  "files": {
+    "markdown": "prompts/IELTS_MINH_ANH_1000_DETAILED_CODEX_PROMPTS_900K_WORDS.md",
+    "jsonl": "jsonl/ielts_minh_anh_1000_detailed_codex_prompts.jsonl",
+    "csv_index": "csv/ielts_minh_anh_1000_prompt_index.csv",
+    "chunked_markdown_folder": "codex_ready/"
+  }
+}
+

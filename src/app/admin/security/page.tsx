@@ -1,0 +1,3 @@
+import { SecurityControlsPanel, FeatureFlagsTable } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function SecurityPage() { return <><PageHero kicker="Security hardening" title="Headers, visibility rules, private files, and audit logs." description="This page tracks the security controls required before real production traffic: content visibility, signed file access, webhook verification, rate limits, and audit trails." aside={<p>No secrets should be exposed to frontend variables.</p>} /><SecurityControlsPanel /><section className="card"><h2>Feature flags</h2><FeatureFlagsTable /></section></>; }

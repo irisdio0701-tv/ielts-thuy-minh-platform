@@ -1,0 +1,4 @@
+import { PageHero } from "@/components/PageHero";
+import { WeaknessCards, StudyPlanAnalyticsPanel } from "@/components/AnalyticsCards";
+import { InsightCards } from "@/components/InsightCards";
+export default function WeaknessAnalyticsPage() { return <><PageHero kicker="Weakness analytics" title="Repeated mistake patterns become action cards." description="Stage 10 aggregates tags from answers, teacher reviews, and practice history to decide which weaknesses deserve practice first." aside={<p>Priority is based on frequency, recency, target-band relevance, and teacher confirmation.</p>} /><WeaknessCards /><InsightCards /><StudyPlanAnalyticsPanel /></>; }

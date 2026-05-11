@@ -1,0 +1,2150 @@
+{
+  "generatedAt": "2026-05-07T23:33:49.168Z",
+  "auditedConcreteQuestions": 12000,
+  "automatedQaVerifiedConcrete": 11307,
+  "needsReviewConcrete": 693,
+  "virtualUniverseQuestions": 3600000,
+  "automatedQaVerifiedVirtual": 2703000,
+  "blockedVirtual": 897000,
+  "issueCounts": {
+    "not_academic_ielts": 693
+  },
+  "failedQuestionIds": [
+    "WRITING_QA_HIGH_300006",
+    "WRITING_QA_HIGH_300007",
+    "WRITING_QA_HIGH_300008",
+    "WRITING_QA_HIGH_300019",
+    "WRITING_QA_HIGH_300020",
+    "WRITING_QA_HIGH_300021",
+    "WRITING_QA_HIGH_300032",
+    "WRITING_QA_HIGH_300033",
+    "WRITING_QA_HIGH_300034",
+    "WRITING_QA_HIGH_300045",
+    "WRITING_QA_HIGH_300046",
+    "WRITING_QA_HIGH_300047",
+    "WRITING_QA_HIGH_300058",
+    "WRITING_QA_HIGH_300059",
+    "WRITING_QA_HIGH_300060",
+    "WRITING_QA_HIGH_300071",
+    "WRITING_QA_HIGH_300072",
+    "WRITING_QA_HIGH_300073",
+    "WRITING_QA_HIGH_300084",
+    "WRITING_QA_HIGH_300085",
+    "WRITING_QA_HIGH_300086",
+    "WRITING_QA_HIGH_300097",
+    "WRITING_QA_HIGH_300098",
+    "WRITING_QA_HIGH_300099",
+    "WRITING_QA_HIGH_300110",
+    "WRITING_QA_HIGH_300111",
+    "WRITING_QA_HIGH_300112",
+    "WRITING_QA_HIGH_300123",
+    "WRITING_QA_HIGH_300124",
+    "WRITING_QA_HIGH_300125",
+    "WRITING_QA_HIGH_300136",
+    "WRITING_QA_HIGH_300137",
+    "WRITING_QA_HIGH_300138",
+    "WRITING_QA_HIGH_300149",
+    "WRITING_QA_HIGH_300150",
+    "WRITING_QA_HIGH_300151",
+    "WRITING_QA_HIGH_300162",
+    "WRITING_QA_HIGH_300163",
+    "WRITING_QA_HIGH_300164",
+    "WRITING_QA_HIGH_300175",
+    "WRITING_QA_HIGH_300176",
+    "WRITING_QA_HIGH_300177",
+    "WRITING_QA_HIGH_300188",
+    "WRITING_QA_HIGH_300189",
+    "WRITING_QA_HIGH_300190",
+    "WRITING_QA_HIGH_300201",
+    "WRITING_QA_HIGH_300202",
+    "WRITING_QA_HIGH_300203",
+    "WRITING_QA_HIGH_300214",
+    "WRITING_QA_HIGH_300215",
+    "WRITING_QA_HIGH_300216",
+    "WRITING_QA_HIGH_300227",
+    "WRITING_QA_HIGH_300228",
+    "WRITING_QA_HIGH_300229",
+    "WRITING_QA_HIGH_300240",
+    "WRITING_QA_HIGH_300241",
+    "WRITING_QA_HIGH_300242",
+    "WRITING_QA_HIGH_300253",
+    "WRITING_QA_HIGH_300254",
+    "WRITING_QA_HIGH_300255",
+    "WRITING_QA_HIGH_300266",
+    "WRITING_QA_HIGH_300267",
+    "WRITING_QA_HIGH_300268",
+    "WRITING_QA_HIGH_300279",
+    "WRITING_QA_HIGH_300280",
+    "WRITING_QA_HIGH_300281",
+    "WRITING_QA_HIGH_300292",
+    "WRITING_QA_HIGH_300293",
+    "WRITING_QA_HIGH_300294",
+    "WRITING_QA_HIGH_300305",
+    "WRITING_QA_HIGH_300306",
+    "WRITING_QA_HIGH_300307",
+    "WRITING_QA_HIGH_300318",
+    "WRITING_QA_HIGH_300319",
+    "WRITING_QA_HIGH_300320",
+    "WRITING_QA_HIGH_300331",
+    "WRITING_QA_HIGH_300332",
+    "WRITING_QA_HIGH_300333",
+    "WRITING_QA_HIGH_300344",
+    "WRITING_QA_HIGH_300345",
+    "WRITING_QA_HIGH_300346",
+    "WRITING_QA_HIGH_300357",
+    "WRITING_QA_HIGH_300358",
+    "WRITING_QA_HIGH_300359",
+    "WRITING_QA_HIGH_300370",
+    "WRITING_QA_HIGH_300371",
+    "WRITING_QA_HIGH_300372",
+    "WRITING_QA_HIGH_300383",
+    "WRITING_QA_HIGH_300384",
+    "WRITING_QA_HIGH_300385",
+    "WRITING_QA_HIGH_300396",
+    "WRITING_QA_HIGH_300397",
+    "WRITING_QA_HIGH_300398",
+    "WRITING_QA_HIGH_300409",
+    "WRITING_QA_HIGH_300410",
+    "WRITING_QA_HIGH_300411",
+    "WRITING_QA_HIGH_300422",
+    "WRITING_QA_HIGH_300423",
+    "WRITING_QA_HIGH_300424",
+    "WRITING_QA_HIGH_300435",
+    "WRITING_QA_HIGH_300436",
+    "WRITING_QA_HIGH_300437",
+    "WRITING_QA_HIGH_300448",
+    "WRITING_QA_HIGH_300449",
+    "WRITING_QA_HIGH_300450",
+    "WRITING_QA_HIGH_300461",
+    "WRITING_QA_HIGH_300462",
+    "WRITING_QA_HIGH_300463",
+    "WRITING_QA_HIGH_300474",
+    "WRITING_QA_HIGH_300475",
+    "WRITING_QA_HIGH_300476",
+    "WRITING_QA_HIGH_300487",
+    "WRITING_QA_HIGH_300488",
+    "WRITING_QA_HIGH_300489",
+    "WRITING_QA_HIGH_300500",
+    "WRITING_QA_HIGH_300501",
+    "WRITING_QA_HIGH_300502",
+    "WRITING_QA_HIGH_300513",
+    "WRITING_QA_HIGH_300514",
+    "WRITING_QA_HIGH_300515",
+    "WRITING_QA_HIGH_300526",
+    "WRITING_QA_HIGH_300527",
+    "WRITING_QA_HIGH_300528",
+    "WRITING_QA_HIGH_300539",
+    "WRITING_QA_HIGH_300540",
+    "WRITING_QA_HIGH_300541",
+    "WRITING_QA_HIGH_300552",
+    "WRITING_QA_HIGH_300553",
+    "WRITING_QA_HIGH_300554",
+    "WRITING_QA_HIGH_300565",
+    "WRITING_QA_HIGH_300566",
+    "WRITING_QA_HIGH_300567",
+    "WRITING_QA_HIGH_300578",
+    "WRITING_QA_HIGH_300579",
+    "WRITING_QA_HIGH_300580",
+    "WRITING_QA_HIGH_300591",
+    "WRITING_QA_HIGH_300592",
+    "WRITING_QA_HIGH_300593",
+    "WRITING_QA_HIGH_300604",
+    "WRITING_QA_HIGH_300605",
+    "WRITING_QA_HIGH_300606",
+    "WRITING_QA_HIGH_300617",
+    "WRITING_QA_HIGH_300618",
+    "WRITING_QA_HIGH_300619",
+    "WRITING_QA_HIGH_300630",
+    "WRITING_QA_HIGH_300631",
+    "WRITING_QA_HIGH_300632",
+    "WRITING_QA_HIGH_300643",
+    "WRITING_QA_HIGH_300644",
+    "WRITING_QA_HIGH_300645",
+    "WRITING_QA_HIGH_300656",
+    "WRITING_QA_HIGH_300657",
+    "WRITING_QA_HIGH_300658",
+    "WRITING_QA_HIGH_300669",
+    "WRITING_QA_HIGH_300670",
+    "WRITING_QA_HIGH_300671",
+    "WRITING_QA_HIGH_300682",
+    "WRITING_QA_HIGH_300683",
+    "WRITING_QA_HIGH_300684",
+    "WRITING_QA_HIGH_300695",
+    "WRITING_QA_HIGH_300696",
+    "WRITING_QA_HIGH_300697",
+    "WRITING_QA_HIGH_300708",
+    "WRITING_QA_HIGH_300709",
+    "WRITING_QA_HIGH_300710",
+    "WRITING_QA_HIGH_300721",
+    "WRITING_QA_HIGH_300722",
+    "WRITING_QA_HIGH_300723",
+    "WRITING_QA_HIGH_300734",
+    "WRITING_QA_HIGH_300735",
+    "WRITING_QA_HIGH_300736",
+    "WRITING_QA_HIGH_300747",
+    "WRITING_QA_HIGH_300748",
+    "WRITING_QA_HIGH_300749",
+    "WRITING_QA_HIGH_300760",
+    "WRITING_QA_HIGH_300761",
+    "WRITING_QA_HIGH_300762",
+    "WRITING_QA_HIGH_300773",
+    "WRITING_QA_HIGH_300774",
+    "WRITING_QA_HIGH_300775",
+    "WRITING_QA_HIGH_300786",
+    "WRITING_QA_HIGH_300787",
+    "WRITING_QA_HIGH_300788",
+    "WRITING_QA_HIGH_300799",
+    "WRITING_QA_HIGH_300800",
+    "WRITING_QA_HIGH_300801",
+    "WRITING_QA_HIGH_300812",
+    "WRITING_QA_HIGH_300813",
+    "WRITING_QA_HIGH_300814",
+    "WRITING_QA_HIGH_300825",
+    "WRITING_QA_HIGH_300826",
+    "WRITING_QA_HIGH_300827",
+    "WRITING_QA_HIGH_300838",
+    "WRITING_QA_HIGH_300839",
+    "WRITING_QA_HIGH_300840",
+    "WRITING_QA_HIGH_300851",
+    "WRITING_QA_HIGH_300852",
+    "WRITING_QA_HIGH_300853",
+    "WRITING_QA_HIGH_300864",
+    "WRITING_QA_HIGH_300865",
+    "WRITING_QA_HIGH_300866",
+    "WRITING_QA_HIGH_300877",
+    "WRITING_QA_HIGH_300878",
+    "WRITING_QA_HIGH_300879",
+    "WRITING_QA_HIGH_300890",
+    "WRITING_QA_HIGH_300891",
+    "WRITING_QA_HIGH_300892",
+    "WRITING_QA_HIGH_300903",
+    "WRITING_QA_HIGH_300904",
+    "WRITING_QA_HIGH_300905",
+    "WRITING_QA_HIGH_300916",
+    "WRITING_QA_HIGH_300917",
+    "WRITING_QA_HIGH_300918",
+    "WRITING_QA_HIGH_300929",
+    "WRITING_QA_HIGH_300930",
+    "WRITING_QA_HIGH_300931",
+    "WRITING_QA_HIGH_300942",
+    "WRITING_QA_HIGH_300943",
+    "WRITING_QA_HIGH_300944",
+    "WRITING_QA_HIGH_300955",
+    "WRITING_QA_HIGH_300956",
+    "WRITING_QA_HIGH_300957",
+    "WRITING_QA_HIGH_300968",
+    "WRITING_QA_HIGH_300969",
+    "WRITING_QA_HIGH_300970",
+    "WRITING_QA_HIGH_300981",
+    "WRITING_QA_HIGH_300982",
+    "WRITING_QA_HIGH_300983",
+    "WRITING_QA_HIGH_300994",
+    "WRITING_QA_HIGH_300995",
+    "WRITING_QA_HIGH_300996",
+    "WRITING_QA_MEDIUM_000005",
+    "WRITING_QA_MEDIUM_000006",
+    "WRITING_QA_MEDIUM_000007",
+    "WRITING_QA_MEDIUM_000018",
+    "WRITING_QA_MEDIUM_000019",
+    "WRITING_QA_MEDIUM_000020",
+    "WRITING_QA_MEDIUM_000031",
+    "WRITING_QA_MEDIUM_000032",
+    "WRITING_QA_MEDIUM_000033",
+    "WRITING_QA_MEDIUM_000044",
+    "WRITING_QA_MEDIUM_000045",
+    "WRITING_QA_MEDIUM_000046",
+    "WRITING_QA_MEDIUM_000057",
+    "WRITING_QA_MEDIUM_000058",
+    "WRITING_QA_MEDIUM_000059",
+    "WRITING_QA_MEDIUM_000070",
+    "WRITING_QA_MEDIUM_000071",
+    "WRITING_QA_MEDIUM_000072",
+    "WRITING_QA_MEDIUM_000083",
+    "WRITING_QA_MEDIUM_000084",
+    "WRITING_QA_MEDIUM_000085",
+    "WRITING_QA_MEDIUM_000096",
+    "WRITING_QA_MEDIUM_000097",
+    "WRITING_QA_MEDIUM_000098",
+    "WRITING_QA_MEDIUM_000109",
+    "WRITING_QA_MEDIUM_000110",
+    "WRITING_QA_MEDIUM_000111",
+    "WRITING_QA_MEDIUM_000122",
+    "WRITING_QA_MEDIUM_000123",
+    "WRITING_QA_MEDIUM_000124",
+    "WRITING_QA_MEDIUM_000135",
+    "WRITING_QA_MEDIUM_000136",
+    "WRITING_QA_MEDIUM_000137",
+    "WRITING_QA_MEDIUM_000148",
+    "WRITING_QA_MEDIUM_000149",
+    "WRITING_QA_MEDIUM_000150",
+    "WRITING_QA_MEDIUM_000161",
+    "WRITING_QA_MEDIUM_000162",
+    "WRITING_QA_MEDIUM_000163",
+    "WRITING_QA_MEDIUM_000174",
+    "WRITING_QA_MEDIUM_000175",
+    "WRITING_QA_MEDIUM_000176",
+    "WRITING_QA_MEDIUM_000187",
+    "WRITING_QA_MEDIUM_000188",
+    "WRITING_QA_MEDIUM_000189",
+    "WRITING_QA_MEDIUM_000200",
+    "WRITING_QA_MEDIUM_000201",
+    "WRITING_QA_MEDIUM_000202",
+    "WRITING_QA_MEDIUM_000213",
+    "WRITING_QA_MEDIUM_000214",
+    "WRITING_QA_MEDIUM_000215",
+    "WRITING_QA_MEDIUM_000226",
+    "WRITING_QA_MEDIUM_000227",
+    "WRITING_QA_MEDIUM_000228",
+    "WRITING_QA_MEDIUM_000239",
+    "WRITING_QA_MEDIUM_000240",
+    "WRITING_QA_MEDIUM_000241",
+    "WRITING_QA_MEDIUM_000252",
+    "WRITING_QA_MEDIUM_000253",
+    "WRITING_QA_MEDIUM_000254",
+    "WRITING_QA_MEDIUM_000265",
+    "WRITING_QA_MEDIUM_000266",
+    "WRITING_QA_MEDIUM_000267",
+    "WRITING_QA_MEDIUM_000278",
+    "WRITING_QA_MEDIUM_000279",
+    "WRITING_QA_MEDIUM_000280",
+    "WRITING_QA_MEDIUM_000291",
+    "WRITING_QA_MEDIUM_000292",
+    "WRITING_QA_MEDIUM_000293",
+    "WRITING_QA_MEDIUM_000304",
+    "WRITING_QA_MEDIUM_000305",
+    "WRITING_QA_MEDIUM_000306",
+    "WRITING_QA_MEDIUM_000317",
+    "WRITING_QA_MEDIUM_000318",
+    "WRITING_QA_MEDIUM_000319",
+    "WRITING_QA_MEDIUM_000330",
+    "WRITING_QA_MEDIUM_000331",
+    "WRITING_QA_MEDIUM_000332",
+    "WRITING_QA_MEDIUM_000343",
+    "WRITING_QA_MEDIUM_000344",
+    "WRITING_QA_MEDIUM_000345",
+    "WRITING_QA_MEDIUM_000356",
+    "WRITING_QA_MEDIUM_000357",
+    "WRITING_QA_MEDIUM_000358",
+    "WRITING_QA_MEDIUM_000369",
+    "WRITING_QA_MEDIUM_000370",
+    "WRITING_QA_MEDIUM_000371",
+    "WRITING_QA_MEDIUM_000382",
+    "WRITING_QA_MEDIUM_000383",
+    "WRITING_QA_MEDIUM_000384",
+    "WRITING_QA_MEDIUM_000395",
+    "WRITING_QA_MEDIUM_000396",
+    "WRITING_QA_MEDIUM_000397",
+    "WRITING_QA_MEDIUM_000408",
+    "WRITING_QA_MEDIUM_000409",
+    "WRITING_QA_MEDIUM_000410",
+    "WRITING_QA_MEDIUM_000421",
+    "WRITING_QA_MEDIUM_000422",
+    "WRITING_QA_MEDIUM_000423",
+    "WRITING_QA_MEDIUM_000434",
+    "WRITING_QA_MEDIUM_000435",
+    "WRITING_QA_MEDIUM_000436",
+    "WRITING_QA_MEDIUM_000447",
+    "WRITING_QA_MEDIUM_000448",
+    "WRITING_QA_MEDIUM_000449",
+    "WRITING_QA_MEDIUM_000460",
+    "WRITING_QA_MEDIUM_000461",
+    "WRITING_QA_MEDIUM_000462",
+    "WRITING_QA_MEDIUM_000473",
+    "WRITING_QA_MEDIUM_000474",
+    "WRITING_QA_MEDIUM_000475",
+    "WRITING_QA_MEDIUM_000486",
+    "WRITING_QA_MEDIUM_000487",
+    "WRITING_QA_MEDIUM_000488",
+    "WRITING_QA_MEDIUM_000499",
+    "WRITING_QA_MEDIUM_000500",
+    "WRITING_QA_MEDIUM_000501",
+    "WRITING_QA_MEDIUM_000512",
+    "WRITING_QA_MEDIUM_000513",
+    "WRITING_QA_MEDIUM_000514",
+    "WRITING_QA_MEDIUM_000525",
+    "WRITING_QA_MEDIUM_000526",
+    "WRITING_QA_MEDIUM_000527",
+    "WRITING_QA_MEDIUM_000538",
+    "WRITING_QA_MEDIUM_000539",
+    "WRITING_QA_MEDIUM_000540",
+    "WRITING_QA_MEDIUM_000551",
+    "WRITING_QA_MEDIUM_000552",
+    "WRITING_QA_MEDIUM_000553",
+    "WRITING_QA_MEDIUM_000564",
+    "WRITING_QA_MEDIUM_000565",
+    "WRITING_QA_MEDIUM_000566",
+    "WRITING_QA_MEDIUM_000577",
+    "WRITING_QA_MEDIUM_000578",
+    "WRITING_QA_MEDIUM_000579",
+    "WRITING_QA_MEDIUM_000590",
+    "WRITING_QA_MEDIUM_000591",
+    "WRITING_QA_MEDIUM_000592",
+    "WRITING_QA_MEDIUM_000603",
+    "WRITING_QA_MEDIUM_000604",
+    "WRITING_QA_MEDIUM_000605",
+    "WRITING_QA_MEDIUM_000616",
+    "WRITING_QA_MEDIUM_000617",
+    "WRITING_QA_MEDIUM_000618",
+    "WRITING_QA_MEDIUM_000629",
+    "WRITING_QA_MEDIUM_000630",
+    "WRITING_QA_MEDIUM_000631",
+    "WRITING_QA_MEDIUM_000642",
+    "WRITING_QA_MEDIUM_000643",
+    "WRITING_QA_MEDIUM_000644",
+    "WRITING_QA_MEDIUM_000655",
+    "WRITING_QA_MEDIUM_000656",
+    "WRITING_QA_MEDIUM_000657",
+    "WRITING_QA_MEDIUM_000668",
+    "WRITING_QA_MEDIUM_000669",
+    "WRITING_QA_MEDIUM_000670",
+    "WRITING_QA_MEDIUM_000681",
+    "WRITING_QA_MEDIUM_000682",
+    "WRITING_QA_MEDIUM_000683",
+    "WRITING_QA_MEDIUM_000694",
+    "WRITING_QA_MEDIUM_000695",
+    "WRITING_QA_MEDIUM_000696",
+    "WRITING_QA_MEDIUM_000707",
+    "WRITING_QA_MEDIUM_000708",
+    "WRITING_QA_MEDIUM_000709",
+    "WRITING_QA_MEDIUM_000720",
+    "WRITING_QA_MEDIUM_000721",
+    "WRITING_QA_MEDIUM_000722",
+    "WRITING_QA_MEDIUM_000733",
+    "WRITING_QA_MEDIUM_000734",
+    "WRITING_QA_MEDIUM_000735",
+    "WRITING_QA_MEDIUM_000746",
+    "WRITING_QA_MEDIUM_000747",
+    "WRITING_QA_MEDIUM_000748",
+    "WRITING_QA_MEDIUM_000759",
+    "WRITING_QA_MEDIUM_000760",
+    "WRITING_QA_MEDIUM_000761",
+    "WRITING_QA_MEDIUM_000772",
+    "WRITING_QA_MEDIUM_000773",
+    "WRITING_QA_MEDIUM_000774",
+    "WRITING_QA_MEDIUM_000785",
+    "WRITING_QA_MEDIUM_000786",
+    "WRITING_QA_MEDIUM_000787",
+    "WRITING_QA_MEDIUM_000798",
+    "WRITING_QA_MEDIUM_000799",
+    "WRITING_QA_MEDIUM_000800",
+    "WRITING_QA_MEDIUM_000811",
+    "WRITING_QA_MEDIUM_000812",
+    "WRITING_QA_MEDIUM_000813",
+    "WRITING_QA_MEDIUM_000824",
+    "WRITING_QA_MEDIUM_000825",
+    "WRITING_QA_MEDIUM_000826",
+    "WRITING_QA_MEDIUM_000837",
+    "WRITING_QA_MEDIUM_000838",
+    "WRITING_QA_MEDIUM_000839",
+    "WRITING_QA_MEDIUM_000850",
+    "WRITING_QA_MEDIUM_000851",
+    "WRITING_QA_MEDIUM_000852",
+    "WRITING_QA_MEDIUM_000863",
+    "WRITING_QA_MEDIUM_000864",
+    "WRITING_QA_MEDIUM_000865",
+    "WRITING_QA_MEDIUM_000876",
+    "WRITING_QA_MEDIUM_000877",
+    "WRITING_QA_MEDIUM_000878",
+    "WRITING_QA_MEDIUM_000889",
+    "WRITING_QA_MEDIUM_000890",
+    "WRITING_QA_MEDIUM_000891",
+    "WRITING_QA_MEDIUM_000902",
+    "WRITING_QA_MEDIUM_000903",
+    "WRITING_QA_MEDIUM_000904",
+    "WRITING_QA_MEDIUM_000915",
+    "WRITING_QA_MEDIUM_000916",
+    "WRITING_QA_MEDIUM_000917",
+    "WRITING_QA_MEDIUM_000928",
+    "WRITING_QA_MEDIUM_000929",
+    "WRITING_QA_MEDIUM_000930",
+    "WRITING_QA_MEDIUM_000941",
+    "WRITING_QA_MEDIUM_000942",
+    "WRITING_QA_MEDIUM_000943",
+    "WRITING_QA_MEDIUM_000954",
+    "WRITING_QA_MEDIUM_000955",
+    "WRITING_QA_MEDIUM_000956",
+    "WRITING_QA_MEDIUM_000967",
+    "WRITING_QA_MEDIUM_000968",
+    "WRITING_QA_MEDIUM_000969",
+    "WRITING_QA_MEDIUM_000980",
+    "WRITING_QA_MEDIUM_000981",
+    "WRITING_QA_MEDIUM_000982",
+    "WRITING_QA_MEDIUM_000993",
+    "WRITING_QA_MEDIUM_000994",
+    "WRITING_QA_MEDIUM_000995",
+    "WRITING_QA_VERY_HIGH_600007",
+    "WRITING_QA_VERY_HIGH_600008",
+    "WRITING_QA_VERY_HIGH_600009",
+    "WRITING_QA_VERY_HIGH_600020",
+    "WRITING_QA_VERY_HIGH_600021",
+    "WRITING_QA_VERY_HIGH_600022",
+    "WRITING_QA_VERY_HIGH_600033",
+    "WRITING_QA_VERY_HIGH_600034",
+    "WRITING_QA_VERY_HIGH_600035",
+    "WRITING_QA_VERY_HIGH_600046",
+    "WRITING_QA_VERY_HIGH_600047",
+    "WRITING_QA_VERY_HIGH_600048",
+    "WRITING_QA_VERY_HIGH_600059",
+    "WRITING_QA_VERY_HIGH_600060",
+    "WRITING_QA_VERY_HIGH_600061",
+    "WRITING_QA_VERY_HIGH_600072",
+    "WRITING_QA_VERY_HIGH_600073",
+    "WRITING_QA_VERY_HIGH_600074",
+    "WRITING_QA_VERY_HIGH_600085",
+    "WRITING_QA_VERY_HIGH_600086",
+    "WRITING_QA_VERY_HIGH_600087",
+    "WRITING_QA_VERY_HIGH_600098",
+    "WRITING_QA_VERY_HIGH_600099",
+    "WRITING_QA_VERY_HIGH_600100",
+    "WRITING_QA_VERY_HIGH_600111",
+    "WRITING_QA_VERY_HIGH_600112",
+    "WRITING_QA_VERY_HIGH_600113",
+    "WRITING_QA_VERY_HIGH_600124",
+    "WRITING_QA_VERY_HIGH_600125",
+    "WRITING_QA_VERY_HIGH_600126",
+    "WRITING_QA_VERY_HIGH_600137",
+    "WRITING_QA_VERY_HIGH_600138",
+    "WRITING_QA_VERY_HIGH_600139",
+    "WRITING_QA_VERY_HIGH_600150",
+    "WRITING_QA_VERY_HIGH_600151",
+    "WRITING_QA_VERY_HIGH_600152",
+    "WRITING_QA_VERY_HIGH_600163",
+    "WRITING_QA_VERY_HIGH_600164",
+    "WRITING_QA_VERY_HIGH_600165",
+    "WRITING_QA_VERY_HIGH_600176",
+    "WRITING_QA_VERY_HIGH_600177",
+    "WRITING_QA_VERY_HIGH_600178",
+    "WRITING_QA_VERY_HIGH_600189",
+    "WRITING_QA_VERY_HIGH_600190",
+    "WRITING_QA_VERY_HIGH_600191",
+    "WRITING_QA_VERY_HIGH_600202",
+    "WRITING_QA_VERY_HIGH_600203",
+    "WRITING_QA_VERY_HIGH_600204",
+    "WRITING_QA_VERY_HIGH_600215",
+    "WRITING_QA_VERY_HIGH_600216",
+    "WRITING_QA_VERY_HIGH_600217",
+    "WRITING_QA_VERY_HIGH_600228",
+    "WRITING_QA_VERY_HIGH_600229",
+    "WRITING_QA_VERY_HIGH_600230",
+    "WRITING_QA_VERY_HIGH_600241",
+    "WRITING_QA_VERY_HIGH_600242",
+    "WRITING_QA_VERY_HIGH_600243",
+    "WRITING_QA_VERY_HIGH_600254",
+    "WRITING_QA_VERY_HIGH_600255",
+    "WRITING_QA_VERY_HIGH_600256",
+    "WRITING_QA_VERY_HIGH_600267",
+    "WRITING_QA_VERY_HIGH_600268",
+    "WRITING_QA_VERY_HIGH_600269",
+    "WRITING_QA_VERY_HIGH_600280",
+    "WRITING_QA_VERY_HIGH_600281",
+    "WRITING_QA_VERY_HIGH_600282",
+    "WRITING_QA_VERY_HIGH_600293",
+    "WRITING_QA_VERY_HIGH_600294",
+    "WRITING_QA_VERY_HIGH_600295",
+    "WRITING_QA_VERY_HIGH_600306",
+    "WRITING_QA_VERY_HIGH_600307",
+    "WRITING_QA_VERY_HIGH_600308",
+    "WRITING_QA_VERY_HIGH_600319",
+    "WRITING_QA_VERY_HIGH_600320",
+    "WRITING_QA_VERY_HIGH_600321",
+    "WRITING_QA_VERY_HIGH_600332",
+    "WRITING_QA_VERY_HIGH_600333",
+    "WRITING_QA_VERY_HIGH_600334",
+    "WRITING_QA_VERY_HIGH_600345",
+    "WRITING_QA_VERY_HIGH_600346",
+    "WRITING_QA_VERY_HIGH_600347",
+    "WRITING_QA_VERY_HIGH_600358",
+    "WRITING_QA_VERY_HIGH_600359",
+    "WRITING_QA_VERY_HIGH_600360",
+    "WRITING_QA_VERY_HIGH_600371",
+    "WRITING_QA_VERY_HIGH_600372",
+    "WRITING_QA_VERY_HIGH_600373",
+    "WRITING_QA_VERY_HIGH_600384",
+    "WRITING_QA_VERY_HIGH_600385",
+    "WRITING_QA_VERY_HIGH_600386",
+    "WRITING_QA_VERY_HIGH_600397",
+    "WRITING_QA_VERY_HIGH_600398",
+    "WRITING_QA_VERY_HIGH_600399",
+    "WRITING_QA_VERY_HIGH_600410",
+    "WRITING_QA_VERY_HIGH_600411",
+    "WRITING_QA_VERY_HIGH_600412",
+    "WRITING_QA_VERY_HIGH_600423",
+    "WRITING_QA_VERY_HIGH_600424",
+    "WRITING_QA_VERY_HIGH_600425",
+    "WRITING_QA_VERY_HIGH_600436",
+    "WRITING_QA_VERY_HIGH_600437",
+    "WRITING_QA_VERY_HIGH_600438",
+    "WRITING_QA_VERY_HIGH_600449",
+    "WRITING_QA_VERY_HIGH_600450",
+    "WRITING_QA_VERY_HIGH_600451",
+    "WRITING_QA_VERY_HIGH_600462",
+    "WRITING_QA_VERY_HIGH_600463",
+    "WRITING_QA_VERY_HIGH_600464",
+    "WRITING_QA_VERY_HIGH_600475",
+    "WRITING_QA_VERY_HIGH_600476",
+    "WRITING_QA_VERY_HIGH_600477",
+    "WRITING_QA_VERY_HIGH_600488",
+    "WRITING_QA_VERY_HIGH_600489",
+    "WRITING_QA_VERY_HIGH_600490",
+    "WRITING_QA_VERY_HIGH_600501",
+    "WRITING_QA_VERY_HIGH_600502",
+    "WRITING_QA_VERY_HIGH_600503",
+    "WRITING_QA_VERY_HIGH_600514",
+    "WRITING_QA_VERY_HIGH_600515",
+    "WRITING_QA_VERY_HIGH_600516",
+    "WRITING_QA_VERY_HIGH_600527",
+    "WRITING_QA_VERY_HIGH_600528",
+    "WRITING_QA_VERY_HIGH_600529",
+    "WRITING_QA_VERY_HIGH_600540",
+    "WRITING_QA_VERY_HIGH_600541",
+    "WRITING_QA_VERY_HIGH_600542",
+    "WRITING_QA_VERY_HIGH_600553",
+    "WRITING_QA_VERY_HIGH_600554",
+    "WRITING_QA_VERY_HIGH_600555",
+    "WRITING_QA_VERY_HIGH_600566",
+    "WRITING_QA_VERY_HIGH_600567",
+    "WRITING_QA_VERY_HIGH_600568",
+    "WRITING_QA_VERY_HIGH_600579",
+    "WRITING_QA_VERY_HIGH_600580",
+    "WRITING_QA_VERY_HIGH_600581",
+    "WRITING_QA_VERY_HIGH_600592",
+    "WRITING_QA_VERY_HIGH_600593",
+    "WRITING_QA_VERY_HIGH_600594",
+    "WRITING_QA_VERY_HIGH_600605",
+    "WRITING_QA_VERY_HIGH_600606",
+    "WRITING_QA_VERY_HIGH_600607",
+    "WRITING_QA_VERY_HIGH_600618",
+    "WRITING_QA_VERY_HIGH_600619",
+    "WRITING_QA_VERY_HIGH_600620",
+    "WRITING_QA_VERY_HIGH_600631",
+    "WRITING_QA_VERY_HIGH_600632",
+    "WRITING_QA_VERY_HIGH_600633",
+    "WRITING_QA_VERY_HIGH_600644",
+    "WRITING_QA_VERY_HIGH_600645",
+    "WRITING_QA_VERY_HIGH_600646",
+    "WRITING_QA_VERY_HIGH_600657",
+    "WRITING_QA_VERY_HIGH_600658",
+    "WRITING_QA_VERY_HIGH_600659",
+    "WRITING_QA_VERY_HIGH_600670",
+    "WRITING_QA_VERY_HIGH_600671",
+    "WRITING_QA_VERY_HIGH_600672",
+    "WRITING_QA_VERY_HIGH_600683",
+    "WRITING_QA_VERY_HIGH_600684",
+    "WRITING_QA_VERY_HIGH_600685",
+    "WRITING_QA_VERY_HIGH_600696",
+    "WRITING_QA_VERY_HIGH_600697",
+    "WRITING_QA_VERY_HIGH_600698",
+    "WRITING_QA_VERY_HIGH_600709",
+    "WRITING_QA_VERY_HIGH_600710",
+    "WRITING_QA_VERY_HIGH_600711",
+    "WRITING_QA_VERY_HIGH_600722",
+    "WRITING_QA_VERY_HIGH_600723",
+    "WRITING_QA_VERY_HIGH_600724",
+    "WRITING_QA_VERY_HIGH_600735",
+    "WRITING_QA_VERY_HIGH_600736",
+    "WRITING_QA_VERY_HIGH_600737",
+    "WRITING_QA_VERY_HIGH_600748",
+    "WRITING_QA_VERY_HIGH_600749",
+    "WRITING_QA_VERY_HIGH_600750",
+    "WRITING_QA_VERY_HIGH_600761",
+    "WRITING_QA_VERY_HIGH_600762",
+    "WRITING_QA_VERY_HIGH_600763",
+    "WRITING_QA_VERY_HIGH_600774",
+    "WRITING_QA_VERY_HIGH_600775",
+    "WRITING_QA_VERY_HIGH_600776",
+    "WRITING_QA_VERY_HIGH_600787",
+    "WRITING_QA_VERY_HIGH_600788",
+    "WRITING_QA_VERY_HIGH_600789",
+    "WRITING_QA_VERY_HIGH_600800",
+    "WRITING_QA_VERY_HIGH_600801",
+    "WRITING_QA_VERY_HIGH_600802",
+    "WRITING_QA_VERY_HIGH_600813",
+    "WRITING_QA_VERY_HIGH_600814",
+    "WRITING_QA_VERY_HIGH_600815",
+    "WRITING_QA_VERY_HIGH_600826",
+    "WRITING_QA_VERY_HIGH_600827",
+    "WRITING_QA_VERY_HIGH_600828",
+    "WRITING_QA_VERY_HIGH_600839",
+    "WRITING_QA_VERY_HIGH_600840",
+    "WRITING_QA_VERY_HIGH_600841",
+    "WRITING_QA_VERY_HIGH_600852",
+    "WRITING_QA_VERY_HIGH_600853",
+    "WRITING_QA_VERY_HIGH_600854",
+    "WRITING_QA_VERY_HIGH_600865",
+    "WRITING_QA_VERY_HIGH_600866",
+    "WRITING_QA_VERY_HIGH_600867",
+    "WRITING_QA_VERY_HIGH_600878",
+    "WRITING_QA_VERY_HIGH_600879",
+    "WRITING_QA_VERY_HIGH_600880",
+    "WRITING_QA_VERY_HIGH_600891",
+    "WRITING_QA_VERY_HIGH_600892",
+    "WRITING_QA_VERY_HIGH_600893",
+    "WRITING_QA_VERY_HIGH_600904",
+    "WRITING_QA_VERY_HIGH_600905",
+    "WRITING_QA_VERY_HIGH_600906",
+    "WRITING_QA_VERY_HIGH_600917",
+    "WRITING_QA_VERY_HIGH_600918",
+    "WRITING_QA_VERY_HIGH_600919",
+    "WRITING_QA_VERY_HIGH_600930",
+    "WRITING_QA_VERY_HIGH_600931",
+    "WRITING_QA_VERY_HIGH_600932",
+    "WRITING_QA_VERY_HIGH_600943",
+    "WRITING_QA_VERY_HIGH_600944",
+    "WRITING_QA_VERY_HIGH_600945",
+    "WRITING_QA_VERY_HIGH_600956",
+    "WRITING_QA_VERY_HIGH_600957",
+    "WRITING_QA_VERY_HIGH_600958",
+    "WRITING_QA_VERY_HIGH_600969",
+    "WRITING_QA_VERY_HIGH_600970",
+    "WRITING_QA_VERY_HIGH_600971",
+    "WRITING_QA_VERY_HIGH_600982",
+    "WRITING_QA_VERY_HIGH_600983",
+    "WRITING_QA_VERY_HIGH_600984",
+    "WRITING_QA_VERY_HIGH_600995",
+    "WRITING_QA_VERY_HIGH_600996",
+    "WRITING_QA_VERY_HIGH_600997"
+  ],
+  "sampleIssues": [
+    {
+      "questionId": "WRITING_QA_HIGH_300006",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300007",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300008",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300019",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300020",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300021",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300032",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300033",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300034",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300045",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300046",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300047",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300058",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300059",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300060",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300071",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300072",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300073",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300084",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300085",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300086",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300097",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300098",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300099",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300110",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300111",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300112",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300123",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300124",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300125",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300136",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300137",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300138",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300149",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300150",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300151",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300162",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300163",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300164",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300175",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300176",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300177",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300188",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300189",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300190",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300201",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300202",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300203",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300214",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300215",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300216",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300227",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300228",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300229",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300240",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300241",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300242",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300253",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300254",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300255",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300266",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300267",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300268",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300279",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300280",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300281",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300292",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300293",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300294",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300305",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300306",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300307",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300318",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300319",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300320",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300331",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300332",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300333",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300344",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300345",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300346",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300357",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300358",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300359",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300370",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300371",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300372",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300383",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300384",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300385",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300396",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300397",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300398",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300409",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300410",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300411",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300422",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300423",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300424",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300435",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300436",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300437",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300448",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300449",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300450",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300461",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300462",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300463",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300474",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300475",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300476",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300487",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300488",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300489",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300500",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300501",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300502",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300513",
+      "skill": "writing",
+      "type": "gt_task1_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300514",
+      "skill": "writing",
+      "type": "gt_task1_semi_formal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    },
+    {
+      "questionId": "WRITING_QA_HIGH_300515",
+      "skill": "writing",
+      "type": "gt_task1_informal_letter",
+      "issues": [
+        {
+          "code": "not_academic_ielts",
+          "severity": "blocking",
+          "message": "Question is archived by the Academic IELTS-only filter."
+        }
+      ]
+    }
+  ],
+  "policy": "Answer-key QA verifies structure, answer existence, explanation quality, Academic IELTS archive status, and evidence match where passage/transcript evidence exists. It does not delete audio."
+}

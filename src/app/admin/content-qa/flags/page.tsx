@@ -1,0 +1,3 @@
+import { ContentReportsTable } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function ContentFlagsPage() { return <><PageHero kicker="Content flags" title="Student and teacher content issue reports." description="Reports cover wrong answers, unclear explanations, audio problems, typos, duplicates, inappropriate content, copyright concerns, and scoring concerns." aside={<p>Every critical report should create an audit trail.</p>} /><ContentReportsTable /></>; }

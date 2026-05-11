@@ -1,0 +1,3 @@
+import { PageHero } from "@/components/PageHero";
+import { VocabularyAnalyticsPanel } from "@/components/AnalyticsCards";
+export default function VocabularyAnalyticsPage() { return <><PageHero kicker="Vocabulary analytics" title="SRS retention and game accuracy." description="Track mastered words, due reviews, collocations, word families, retention, and game-mode accuracy so vocab turns into usable IELTS language." aside={<p>Connected to the Stage 7 vocabulary games and SRS queue.</p>} /><VocabularyAnalyticsPanel /></>; }

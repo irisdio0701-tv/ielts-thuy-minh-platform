@@ -1,0 +1,3 @@
+import { LaunchChecklistPanel, ReleaseMilestonesPanel, RiskRegisterTable } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function LaunchPage() { return <><PageHero kicker="Launch readiness" title="Backup, monitoring, rollback, and smoke-test gates." description="Stage 12 launch checklist keeps production boring: env, build, database, storage, auth, payment exclusion, content, domain, support, and rollback must be signed off." aside={<p>Stage 18 pack was not provided, so launch growth ops remains planned.</p>} /><ReleaseMilestonesPanel /><section className="card"><h2>Launch gates</h2><LaunchChecklistPanel /></section><section className="card"><h2>Risk register</h2><RiskRegisterTable /></section></>; }

@@ -1,0 +1,3 @@
+import { AcceptanceMatrixTable, ReleaseMilestonesPanel, RiskRegisterTable } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function HandoffPage() { return <><PageHero kicker="Master handoff" title="Commands, QA gates, release notes, and post-launch roadmap." description="Handoff documents where the project lives, what has been built, what must be configured before production, and which commands future Codex runs should use." aside={<p>Primary workspace: D:/IELTS AI PLATFORM.</p>} /><section className="card"><h2>Acceptance matrix</h2><AcceptanceMatrixTable /></section><ReleaseMilestonesPanel /><section className="card"><h2>Risk register</h2><RiskRegisterTable /></section></>; }

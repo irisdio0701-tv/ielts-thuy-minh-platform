@@ -1,0 +1,3 @@
+import { AdvancedOverviewMetrics, AdvancedStageTable } from "@/components/AdvancedExpansionCards";
+import { PageHero } from "@/components/PageHero";
+export default function ArchitectureCleanupPage() { return <><PageHero kicker="Stage 21" title="Architecture consolidation and technical debt cleanup." description="Module boundary audit, shared component cleanup, database relation cleanup, API consistency, feature flag cleanup, and performance baseline." aside={<p>No new product features should be added in architecture cleanup.</p>} /><AdvancedOverviewMetrics /><section className="card"><h2>Roadmap context</h2><AdvancedStageTable /></section></>; }

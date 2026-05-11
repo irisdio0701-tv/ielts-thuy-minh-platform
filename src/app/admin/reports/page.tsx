@@ -1,0 +1,2 @@
+import { PageHero } from "@/components/PageHero";
+export default function AdminReportsPage() { return <PageHero kicker="Reports" title="Analytics for students, content, and platform quality." description="Track publication status, validation failures, skill progress, weakness tags, attempts, teacher review load, and content performance." aside={<p>Use reports to improve the bank before scaling.</p>} />; }

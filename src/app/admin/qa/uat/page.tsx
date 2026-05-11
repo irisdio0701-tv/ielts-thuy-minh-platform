@@ -1,0 +1,3 @@
+import { UatScriptsPanel } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function UatPage() { return <><PageHero kicker="Manual UAT" title="Student, teacher, admin, account access, and production smoke scripts." description="Manual UAT scripts are stored under docs/uat and should be signed off before staging or production launch." aside={<p>Use real test users in staging, never production experiments.</p>} /><UatScriptsPanel /></>; }

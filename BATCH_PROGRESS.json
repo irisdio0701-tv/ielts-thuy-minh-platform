@@ -1,0 +1,17 @@
+﻿{
+    "nextAction":  "Build full mock-test assembly for ALT-0001 through ALT-0075 or resume Reading-first generation.",
+    "counts":  {
+                   "listeningPackQuestions":  3000,
+                   "listeningPackTests":  75,
+                   "strictKeepPublished":  3376,
+                   "listeningTotal":  3320,
+                   "listeningPackAudioFiles":  300,
+                   "listeningReady":  3000,
+                   "listeningPackSections":  300,
+                   "totalScanned":  5191
+               },
+    "currentTask":  "IELTS Academic Listening Pack v1 publish",
+    "lastSource":  "C:\\Users\\Admin\\Downloads\\ielts_academic_listening_pack_v1.zip",
+    "status":  "completed",
+    "updatedAt":  "2026-05-09T13:17:14"
+}

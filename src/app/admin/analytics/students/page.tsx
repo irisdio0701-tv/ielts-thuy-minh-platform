@@ -1,0 +1,3 @@
+import { PageHero } from "@/components/PageHero";
+import { AdminAnalyticsPanel, SkillTrendCards, StudyPlanAnalyticsPanel } from "@/components/AnalyticsCards";
+export default function AdminStudentAnalyticsPage() { return <><PageHero kicker="Student analytics" title="Cohort activity and progress health." description="Admin can inspect aggregate student usage, practice sessions, placement tests, study-plan generation, and progress health without exposing private student-only views." aside={<p>Use snapshots for fast reporting in production.</p>} /><AdminAnalyticsPanel /><SkillTrendCards /><StudyPlanAnalyticsPanel /></>; }

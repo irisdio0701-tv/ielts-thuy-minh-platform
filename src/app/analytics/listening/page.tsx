@@ -1,0 +1,3 @@
+import { PageHero } from "@/components/PageHero";
+import { ListeningAnalyticsPanel } from "@/components/AnalyticsCards";
+export default function ListeningAnalyticsPage() { return <><PageHero kicker="Listening analytics" title="Spelling, distractors, and transcript review." description="Measure the listening errors that IELTS learners usually repeat: spelling, numbers/dates, plural-singular forms, and distractor traps." aside={<p>Transcript review count feeds the next-best-action engine.</p>} /><ListeningAnalyticsPanel /></>; }

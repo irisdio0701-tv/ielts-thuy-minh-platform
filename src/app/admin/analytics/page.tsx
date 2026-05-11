@@ -1,0 +1,3 @@
+import { PageHero } from "@/components/PageHero";
+import { AdminAnalyticsPanel, ContentQualityTable } from "@/components/AnalyticsCards";
+export default function AdminAnalyticsPage() { return <><PageHero kicker="Admin analytics" title="Platform-wide IELTS learning intelligence." description="Admin analytics summarize activity, practice volume, content review pressure, teacher backlog, and high-risk content signals across the platform." aside={<p>Admin-only scope: platform-wide snapshots and exports.</p>} /><AdminAnalyticsPanel /><section className="card"><h2>Content quality watch</h2><ContentQualityTable /></section></>; }

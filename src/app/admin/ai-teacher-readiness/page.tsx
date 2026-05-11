@@ -1,0 +1,3 @@
+import { AiKnowledgeTable, AiTeacherReadinessPanel, PromptTemplateTable } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function AiTeacherReadinessPage() { return <><PageHero kicker="Stage 19 readiness only" title="Future AI Teacher safety, context, guardrails, and knowledge readiness." description="This stage prepares data boundaries, knowledge sources, prompt templates, guardrails, and audit logs. It does not build chat or a tutoring bot." aside={<p>Feature flag is disabled by default.</p>} /><AiTeacherReadinessPanel /><section className="card"><h2>Knowledge readiness</h2><AiKnowledgeTable /></section><section className="card"><h2>Future prompt templates</h2><PromptTemplateTable /></section></>; }

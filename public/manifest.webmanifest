@@ -1,0 +1,29 @@
+﻿{
+  "name": "IELTS THÙY MINH",
+  "short_name": "IELTS TA",
+  "description": "IELTS THÙY MINH practice platform for Reading, Listening, Writing, Speaking, mock tests, and teacher feedback.",
+  "start_url": "/ielts-general-online",
+  "display": "standalone",
+  "background_color": "#f7fbff",
+  "theme_color": "#005bbb",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/brand/ielts-trang-anh-logo-source.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/brand/ielts-trang-anh-logo-source.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+import { PageHero } from "@/components/PageHero";
+import { ContentQualityTable } from "@/components/AnalyticsCards";
+export default function AdminContentAnalyticsPage() { return <><PageHero kicker="Content analytics" title="Find questions that may be too hard, too easy, or wrong." description="Stage 10 flags content by attempt count, error rate, time spent, and user or teacher flags so editors know what to review first." aside={<p>Draft items remain hidden from students until the lifecycle gate is passed.</p>} /><ContentQualityTable /></>; }

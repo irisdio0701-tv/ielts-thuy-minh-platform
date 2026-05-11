@@ -1,0 +1,3 @@
+import { PageHero } from "@/components/PageHero";
+import { WritingAnalyticsPanel } from "@/components/AnalyticsCards";
+export default function WritingAnalyticsPage() { return <><PageHero kicker="Writing analytics" title="Criterion-level writing progress." description="Task Response, Coherence, Lexical Resource, Grammar, teacher review trend, and AI-vs-teacher calibration are kept separate for clean feedback." aside={<p>Stage 10 reuses Stage 8 calibration logic instead of pretending the AI score is final.</p>} /><WritingAnalyticsPanel /></>; }

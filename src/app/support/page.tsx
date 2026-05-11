@@ -1,0 +1,3 @@
+import { SupportTicketsTable } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function SupportPage() { return <><PageHero kicker="Support" title="Create and track support tickets." description="Students can report technical, account access, content, scoring, teacher feedback, and account issues. Admin or teacher support can assign, reply, close, or escalate." aside={<p>Private student data stays role-scoped.</p>} /><SupportTicketsTable /></>; }

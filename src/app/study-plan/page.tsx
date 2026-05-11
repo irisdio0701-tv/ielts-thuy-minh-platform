@@ -1,0 +1,4 @@
+import { PageHero } from "@/components/PageHero";
+import { generateStudyPlan } from "@/modules/study-plan/studyPlanEngine";
+const plan = generateStudyPlan({ targetBand: 7, currentBand: 5.5, weeks: 4, studyMinutesPerDay: 60, weaknessTags: ["writing_weak_task_response", "listening_spelling_error"] });
+export default function StudyPlanPage() { return <><PageHero kicker="Study plan" title="Structured guidance, not AI Teacher chat." description="The plan uses target band, current estimated level, deadline, study availability, weakness tags, practice history, and vocab/grammar level." aside={<p>{plan.intensity}</p>} /><section className="grid grid-2">{plan.weeklyMilestones.map((week) => <article className="card" key={week.week}><p className="kicker">Week {week.week}</p><h3>{week.focus}</h3><ul>{week.tasks.map((task) => <li key={task}>{task}</li>)}</ul></article>)}</section></>; }

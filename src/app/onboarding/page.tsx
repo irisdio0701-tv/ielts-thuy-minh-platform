@@ -1,0 +1,3 @@
+import { PageHero } from "@/components/PageHero";
+const questions = ["Target band", "Deadline", "IELTS module", "Study availability", "Weakest skill", "Preferred practice time"];
+export default function OnboardingPage() { return <><PageHero kicker="Onboarding" title="One calm question per screen." description="New students set target band, deadline, module, availability, and goals before placement." aside={<p>Onboarding completion redirects to placement.</p>} /><section className="grid grid-3">{questions.map((question, index) => <article className="card" key={question}><p className="kicker">Step {index + 1}</p><h3>{question}</h3><p>Large selectable buttons, back/next controls, and save progress.</p></article>)}</section></>; }

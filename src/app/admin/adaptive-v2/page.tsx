@@ -1,0 +1,3 @@
+import { AdvancedFeatureFlagsTable } from "@/components/AdvancedExpansionCards";
+import { PageHero } from "@/components/PageHero";
+export default function AdaptiveV2Page() { return <><PageHero kicker="Stage 27" title="Adaptive Learning Engine V2 readiness." description="Mastery model, weakness severity decay, exposure control, fatigue control, and personalised review intervals are planned after enough real attempt volume." aside={<p>Explainable recommendations only. Not AI Teacher chat.</p>} /><section className="card"><h2>Feature gates</h2><AdvancedFeatureFlagsTable /></section></>; }

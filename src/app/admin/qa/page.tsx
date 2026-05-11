@@ -1,0 +1,3 @@
+import { BugTriagePanel, QaSuiteTable, UatScriptsPanel } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function QaPage() { return <><PageHero kicker="Stage 13 QA" title="Automated testing, regression gates, and UAT scripts." description="QA covers scoring engines, import validation, permissions, student journeys, teacher/admin workflows, access entitlement boundaries, and production smoke tests." aside={<p>Release cannot proceed with blocker or critical bugs open.</p>} /><section className="card"><h2>Automated/regression suites</h2><QaSuiteTable /></section><section className="card"><h2>UAT scripts</h2><UatScriptsPanel /></section><BugTriagePanel /></>; }

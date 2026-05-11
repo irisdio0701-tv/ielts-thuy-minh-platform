@@ -1,0 +1,2 @@
+﻿import { PageHero } from "@/components/PageHero";
+export default function CertificateVerifyPage({ params }: { params: { certificateId: string } }) { return <PageHero kicker="Certificate verification" title={"Verify " + params.certificateId} description="This verifies an IELTS THÙY MINH course completion record only. It is not an official IELTS score certificate." aside={<p>Status: verification reference pending production records.</p>} />; }

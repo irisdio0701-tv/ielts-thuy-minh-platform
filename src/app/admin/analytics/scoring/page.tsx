@@ -1,0 +1,3 @@
+import { PageHero } from "@/components/PageHero";
+import { WritingAnalyticsPanel, SpeakingAnalyticsPanel, TeacherAnalyticsPanel } from "@/components/AnalyticsCards";
+export default function AdminScoringAnalyticsPage() { return <><PageHero kicker="Scoring analytics" title="AI estimate vs teacher calibration watch." description="Use writing and speaking criterion trends plus teacher-confirmed differences to detect scoring drift before learners see misleading feedback." aside={<p>No official IELTS score claim is made here.</p>} /><TeacherAnalyticsPanel /><WritingAnalyticsPanel /><SpeakingAnalyticsPanel /></>; }

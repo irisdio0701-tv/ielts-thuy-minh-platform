@@ -1,0 +1,3 @@
+import { PageHero } from "@/components/PageHero";
+import { TeacherAnalyticsPanel, TeacherAtRiskPanel } from "@/components/AnalyticsCards";
+export default function TeacherAnalyticsPage() { return <><PageHero kicker="Teacher analytics" title="Review workload and assigned-student risk." description="Teachers can monitor only assigned learners, pending reviews, feedback throughput, average review time, and AI-vs-teacher calibration drift." aside={<p>Permission boundary: assigned students only.</p>} /><TeacherAnalyticsPanel /><TeacherAtRiskPanel /></>; }

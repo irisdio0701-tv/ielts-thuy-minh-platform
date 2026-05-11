@@ -1,0 +1,58 @@
+{
+  "generatedAt": "2026-05-06T14:22:22.267Z",
+  "sourceRoot": "D:/IELTS AI PLATFORM STORAGE/source-packs/question-bank-ielts-20260506/ielts_4skills_900k_virtual_pack_v3_ALL/ielts_4skills_900k_virtual_pack_v3/previews",
+  "sourceDirectory": "D:/NGHI?N C?U CHUY?N S?U/QUESTION BANK IELTS",
+  "totalQuestions": 12000,
+  "bySkill": {
+    "reading": 3000,
+    "listening": 3000,
+    "writing": 3000,
+    "speaking": 3000
+  },
+  "byLevel": {
+    "medium": 4000,
+    "high": 4000,
+    "very_high": 4000
+  },
+  "byType": {
+    "true_false_not_given": 300,
+    "yes_no_not_given": 300,
+    "matching_headings": 300,
+    "matching_information": 300,
+    "matching_features": 300,
+    "sentence_completion": 600,
+    "summary_completion": 300,
+    "table_completion": 600,
+    "short_answer": 600,
+    "multiple_choice": 600,
+    "note_completion": 300,
+    "matching": 300,
+    "map_labelling": 300,
+    "plan_labelling": 300,
+    "classification": 300,
+    "form_completion": 300,
+    "academic_task1_bar_chart": 231,
+    "academic_task1_table": 231,
+    "academic_task1_process": 231,
+    "academic_task1_map": 231,
+    "gt_task1_formal_letter": 231,
+    "gt_task1_semi_formal_letter": 231,
+    "gt_task1_informal_letter": 231,
+    "task2_agree_disagree": 231,
+    "task2_discussion": 231,
+    "task2_advantage_disadvantage": 231,
+    "task2_problem_solution": 230,
+    "task2_two_part_question": 230,
+    "academic_task1_line_graph": 230,
+    "part2": 1002,
+    "part3": 999,
+    "part1": 999
+  },
+  "topicCount": 61,
+  "previewPolicy": "Imported all unique JSONL question records available in the supplied QUESTION BANK IELTS pack. Virtual 900k manifests are preserved in storage, while renderable app data uses concrete preview records with answers.",
+  "readingPassages": {
+    "updated": 3000,
+    "generatedAt": "2026-05-06T14:32:24.628Z",
+    "policy": "Every imported Reading question now has a 5-paragraph IELTS-style passage generated from topic, subtopic, answer key, and evidence blueprint."
+  }
+}

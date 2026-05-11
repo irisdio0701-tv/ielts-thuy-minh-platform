@@ -1,0 +1,3 @@
+import { MlopsDatasetTable } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function GoldLabelsPage() { return <><PageHero kicker="Gold labels" title="Teacher-reviewed calibration sets for future scoring improvement." description="Gold data requires teacher-reviewed criterion scores, feedback, engine version, quality flags, consent policy, and anonymisation." aside={<p>Double teacher review is preferred for calibration gold sets.</p>} /><MlopsDatasetTable /></>; }

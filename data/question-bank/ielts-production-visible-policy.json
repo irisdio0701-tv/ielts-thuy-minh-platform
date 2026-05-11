@@ -1,0 +1,7 @@
+{
+  "generatedAt": "2026-05-07T18:49:48.917Z",
+  "visibleRule": "Show only items that are not listed in ielts-suitability-blocklist.json and still pass skill-specific publish gates.",
+  "audioDeletionPolicy": "Do not delete listening audio during IELTS suitability cleanup.",
+  "teacherApprovalRequired": true,
+  "quarantineIds": []
+}

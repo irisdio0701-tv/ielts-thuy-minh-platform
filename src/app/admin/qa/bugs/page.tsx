@@ -1,0 +1,3 @@
+import { BugTriagePanel, RiskRegisterTable } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function BugsPage() { return <><PageHero kicker="Bug triage" title="Release blocking severity rules." description="Blocker and critical issues stop release. Major issues require owner sign-off. Minor/cosmetic issues can ship only with tracked follow-up." aside={<p>Critical safety and account-access bugs always block.</p>} /><BugTriagePanel /><section className="card"><h2>Risk links</h2><RiskRegisterTable /></section></>; }

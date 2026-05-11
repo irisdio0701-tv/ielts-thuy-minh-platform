@@ -1,0 +1,3 @@
+import { EmailTemplatePanel, NotificationCenterPanel } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function AdminNotificationsPage() { return <><PageHero kicker="Notification admin" title="Templates, announcements, reminders, and communication audit." description="Manage email templates, admin announcements, study reminders, review completion notices, account safety notices, and support updates." aside={<p>Avoid spam automation; keep notifications useful and consent-aware.</p>} /><EmailTemplatePanel /><section className="card"><h2>Notification feed reference</h2><NotificationCenterPanel /></section></>; }

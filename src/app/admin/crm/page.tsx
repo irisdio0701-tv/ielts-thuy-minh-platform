@@ -1,0 +1,3 @@
+import { CrmTimelinePanel, SupportTicketsTable } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function CrmPage() { return <><PageHero kicker="CRM-lite" title="Student profile timeline for support and teaching teams." description="CRM-lite combines target band, deadline, recent activity, submissions, support tickets, notes, communication history, and administrator-managed access status." aside={<p>Use role checks before showing access records or private notes.</p>} /><CrmTimelinePanel /><section className="card"><h2>Linked support tickets</h2><SupportTicketsTable /></section></>; }

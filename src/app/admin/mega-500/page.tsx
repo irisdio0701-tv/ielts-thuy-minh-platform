@@ -1,0 +1,8 @@
+﻿import { Mega500Hero, Mega500SummaryCards, Mega500DomainGrid, Mega500GateList, Mega500StageTable, Mega500EmptyState } from "@/components/Mega500Cards";
+import { getPersistedMega500Summary, getPersistedNextMega500Domain } from "@/modules/mega-500/mega500Db";
+
+export default async function Page() {
+  const summary = await getPersistedMega500Summary();
+  const next = await getPersistedNextMega500Domain();
+  return <><Mega500Hero title="IELTS THÙY MINH Mega 500-stage completion plan" description="Database-backed execution view for stages 221-720. Persisted evidence is required before a stage or domain can be treated as complete." /><Mega500SummaryCards summary={summary} />{summary.empty_state ? <Mega500EmptyState message={summary.empty_state} /> : null}<section className="grid grid-2" style={{ marginTop: 18 }}><div className="panel"><p className="kicker">Next recommended domain</p><h2>{next?.domain || "No active domain"}</h2><p>{next ? `Start with stages ${next.stageStart}-${next.stageEnd}.` : "Create or import a MegaCompletionRun record to define the next execution lane."}</p></div><div className="panel"><p className="kicker">Execution policy</p><h2>{summary.policy.buildStrategy}</h2><p>{summary.policy.gate}</p></div></section><div style={{ marginTop: 18 }}><Mega500GateList gates={summary.gates} /></div><section className="panel" style={{ marginTop: 18 }}><h2>Domain queue preview</h2><Mega500DomainGrid domains={summary.domains.slice(0, 6)} /></section><section className="panel" style={{ marginTop: 18 }}><h2>P0 preview</h2><Mega500StageTable stages={summary.stages.filter((stage) => stage.priority === "P0").slice(0, 12)} /></section></>;
+}

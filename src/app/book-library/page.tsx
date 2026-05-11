@@ -1,0 +1,3 @@
+﻿import { PageHero } from "@/components/PageHero";
+import { BookCards, RecommendedLessonCards } from "@/components/BookCards";
+export default function BookLibraryPage() { return <><PageHero kicker="Book and tips library" title="IELTS lessons connected to weaknesses and practice." description="IELTS THÙY MINH manages books, chapters, lessons, tips, frameworks, grammar and vocabulary lessons, and strategy notes with review-first publishing." aside={<p>Student pages only show published content. New book content starts as draft_for_human_review.</p>} /><section className="card" style={{ marginBottom: 18 }}><h2>Recommended for you</h2><RecommendedLessonCards /></section><BookCards /></>; }

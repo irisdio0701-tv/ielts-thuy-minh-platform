@@ -1,0 +1,3 @@
+import type { Skill } from "@/modules/shared/types";
+const requiredBySkill: Record<Skill, string[]> = { reading: ["question_text", "correct_answer", "question_type"], listening: ["question_text", "correct_answer"], writing: ["prompt", "task_type"], speaking: ["topic"], vocab: ["term", "part_of_speech", "english_definition", "vietnamese_meaning", "example_sentence"] };
+export function validateImportRecord(skill: Skill, record: Record<string, unknown>) { const missing = requiredBySkill[skill].filter((field) => record[field] === undefined || record[field] === null || record[field] === ""); return { ok: missing.length === 0, missing, publicationStatus: "draft_for_human_review", reviewStatus: "draft_for_human_review" }; }

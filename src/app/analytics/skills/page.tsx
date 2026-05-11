@@ -1,0 +1,3 @@
+import { PageHero } from "@/components/PageHero";
+import { SkillTrendCards } from "@/components/AnalyticsCards";
+export default function SkillAnalyticsPage() { return <><PageHero kicker="Skill analytics" title="Band-style trend by skill." description="Rolling averages show whether Reading, Listening, Writing, and Speaking are moving up, flat, or need intervention." aside={<p>These are internal learning estimates, not official IELTS results.</p>} /><SkillTrendCards /></>; }

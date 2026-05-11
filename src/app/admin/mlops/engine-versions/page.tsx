@@ -1,0 +1,3 @@
+import { EngineVersionTable } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function EngineVersionsPage() { return <><PageHero kicker="Engine versions" title="Model, prompt, rubric, config, metrics, and rollback registry." description="Every scoring engine release must include release notes, evaluation metrics, active flag, config hash, and rollback version." aside={<p>Feature flag controls activation.</p>} /><EngineVersionTable /></>; }

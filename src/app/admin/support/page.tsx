@@ -1,0 +1,3 @@
+import { CrmTimelinePanel, SupportTicketsTable } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function AdminSupportPage() { return <><PageHero kicker="Support ops" title="Support tickets, assignments, replies, and escalation." description="Admin support can triage tickets, link submissions or questions, and keep a communication audit trail." aside={<p>Teacher access should be limited to assigned students.</p>} /><SupportTicketsTable /><section className="card"><h2>CRM timeline</h2><CrmTimelinePanel /></section></>; }

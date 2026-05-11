@@ -1,0 +1,3 @@
+import { ContentQaDimensionsPanel } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function ExplanationQualityPage() { return <><PageHero kicker="Explanation quality" title="Clear, evidence-supported feedback students can learn from." description="Review explanation accuracy, evidence support, paraphrase maps, distractor logic, grammar naturalness, and learning value." aside={<p>Good explanations are part of product quality, not decoration.</p>} /><ContentQaDimensionsPanel /></>; }

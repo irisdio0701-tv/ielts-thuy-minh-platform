@@ -1,0 +1,3 @@
+import { ContentQaPanel } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function ContentReviewQueuePage() { return <><PageHero kicker="Review queue" title="Draft, editor review, teacher review, and revision workflow." description="Reviewers can approve, reject, or request revision. Student pages remain protected until published status is reached." aside={<p>No auto-publish in Stage 14.</p>} /><ContentQaPanel /></>; }

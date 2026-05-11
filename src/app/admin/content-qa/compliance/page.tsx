@@ -1,0 +1,3 @@
+import { ContentQaDimensionsPanel, ContentQaPanel } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function CompliancePage() { return <><PageHero kicker="Compliance" title="Copyright, trademark-safe wording, and publish approval." description="Use IELTS-style practice and Estimated IELTS-style Band wording. Do not imply certification, guarantee, or endorsement." aside={<p>Compliance status blocks publishing when failed.</p>} /><ContentQaDimensionsPanel /><ContentQaPanel /></>; }

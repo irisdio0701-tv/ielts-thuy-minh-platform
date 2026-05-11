@@ -1,0 +1,2 @@
+import { PageHero } from "@/components/PageHero";
+export default function OfflinePage() { return <PageHero kicker="Offline-safe mode" title="You are offline, but your draft work is safe." description="You can read cached public lesson shell content and keep writing drafts locally. Final scoring, uploads, account access, private audio, and teacher review need a secure backend connection." aside={<p>Reconnect, then retry upload or submit from the app.</p>} />; }

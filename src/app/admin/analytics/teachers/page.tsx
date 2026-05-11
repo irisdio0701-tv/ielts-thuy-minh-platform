@@ -1,0 +1,3 @@
+import { PageHero } from "@/components/PageHero";
+import { TeacherAnalyticsPanel } from "@/components/AnalyticsCards";
+export default function AdminTeacherAnalyticsPage() { return <><PageHero kicker="Teacher analytics" title="Teacher workload and feedback throughput." description="Admin can monitor review backlog, completed feedback, average review time, and calibration risk to keep human review quality stable." aside={<p>Connects to Stage 8 review queue metrics.</p>} /><TeacherAnalyticsPanel /></>; }

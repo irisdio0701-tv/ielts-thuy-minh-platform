@@ -1,0 +1,3 @@
+import { NotificationCenterPanel } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function NotificationsPage() { return <><PageHero kicker="Stage 16 notifications" title="Your notifications, reminders, feedback updates, and account notices." description="Student notification center supports in-app and email-ready messages with filters, unread state, and action buttons." aside={<p>Account safety notifications remain always on.</p>} /><NotificationCenterPanel /></>; }

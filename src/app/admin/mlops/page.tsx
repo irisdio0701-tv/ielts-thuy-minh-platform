@@ -1,0 +1,3 @@
+import { EngineVersionTable, MlopsDatasetTable } from "@/components/OpsCards";
+import { PageHero } from "@/components/PageHero";
+export default function MlopsPage() { return <><PageHero kicker="Stage 15 MLOps" title="Dataset registry, labels, exports, and evaluation readiness." description="MLOps keeps synthetic weak labels separate from teacher-reviewed and gold labels, with anonymised exports and scoring-engine version governance." aside={<p>No model training is run inside the app.</p>} /><section className="card"><h2>Dataset registry</h2><MlopsDatasetTable /></section><section className="card"><h2>Engine versions</h2><EngineVersionTable /></section></>; }

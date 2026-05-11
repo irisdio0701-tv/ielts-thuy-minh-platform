@@ -1,0 +1,1001 @@
+prompt_id,number,domain,mode,task,title,word_count
+IMA-CODEX-0001,1,Platform Architecture,Build,module boundaries,Build module boundaries — Platform Architecture,1634
+IMA-CODEX-0002,2,Platform Architecture,Audit,module boundaries,Audit module boundaries — Platform Architecture,1633
+IMA-CODEX-0003,3,Platform Architecture,Optimize,module boundaries,Optimize module boundaries — Platform Architecture,1631
+IMA-CODEX-0004,4,Platform Architecture,Test,module boundaries,Test module boundaries — Platform Architecture,1633
+IMA-CODEX-0005,5,Platform Architecture,Build,service layer,Build service layer — Platform Architecture,1634
+IMA-CODEX-0006,6,Platform Architecture,Audit,service layer,Audit service layer — Platform Architecture,1633
+IMA-CODEX-0007,7,Platform Architecture,Optimize,service layer,Optimize service layer — Platform Architecture,1631
+IMA-CODEX-0008,8,Platform Architecture,Test,service layer,Test service layer — Platform Architecture,1633
+IMA-CODEX-0009,9,Platform Architecture,Build,route ownership,Build route ownership — Platform Architecture,1634
+IMA-CODEX-0010,10,Platform Architecture,Audit,route ownership,Audit route ownership — Platform Architecture,1633
+IMA-CODEX-0011,11,Platform Architecture,Optimize,route ownership,Optimize route ownership — Platform Architecture,1631
+IMA-CODEX-0012,12,Platform Architecture,Test,route ownership,Test route ownership — Platform Architecture,1633
+IMA-CODEX-0013,13,Platform Architecture,Build,feature flags,Build feature flags — Platform Architecture,1634
+IMA-CODEX-0014,14,Platform Architecture,Audit,feature flags,Audit feature flags — Platform Architecture,1633
+IMA-CODEX-0015,15,Platform Architecture,Optimize,feature flags,Optimize feature flags — Platform Architecture,1631
+IMA-CODEX-0016,16,Platform Architecture,Test,feature flags,Test feature flags — Platform Architecture,1633
+IMA-CODEX-0017,17,Platform Architecture,Build,developer documentation,Build developer documentation — Platform Architecture,1634
+IMA-CODEX-0018,18,Platform Architecture,Audit,developer documentation,Audit developer documentation — Platform Architecture,1633
+IMA-CODEX-0019,19,Platform Architecture,Optimize,developer documentation,Optimize developer documentation — Platform Architecture,1631
+IMA-CODEX-0020,20,Platform Architecture,Test,developer documentation,Test developer documentation — Platform Architecture,1633
+IMA-CODEX-0021,21,Platform Architecture,Build,cross-module contracts,Build cross-module contracts — Platform Architecture,1634
+IMA-CODEX-0022,22,Platform Architecture,Audit,cross-module contracts,Audit cross-module contracts — Platform Architecture,1633
+IMA-CODEX-0023,23,Platform Architecture,Optimize,cross-module contracts,Optimize cross-module contracts — Platform Architecture,1631
+IMA-CODEX-0024,24,Platform Architecture,Test,cross-module contracts,Test cross-module contracts — Platform Architecture,1633
+IMA-CODEX-0025,25,Platform Architecture,Build,dependency cleanup,Build dependency cleanup — Platform Architecture,1634
+IMA-CODEX-0026,26,Platform Architecture,Audit,dependency cleanup,Audit dependency cleanup — Platform Architecture,1633
+IMA-CODEX-0027,27,Platform Architecture,Optimize,dependency cleanup,Optimize dependency cleanup — Platform Architecture,1631
+IMA-CODEX-0028,28,Platform Architecture,Test,dependency cleanup,Test dependency cleanup — Platform Architecture,1633
+IMA-CODEX-0029,29,Platform Architecture,Build,error strategy,Build error strategy — Platform Architecture,1634
+IMA-CODEX-0030,30,Platform Architecture,Audit,error strategy,Audit error strategy — Platform Architecture,1633
+IMA-CODEX-0031,31,Platform Architecture,Optimize,error strategy,Optimize error strategy — Platform Architecture,1631
+IMA-CODEX-0032,32,Platform Architecture,Test,error strategy,Test error strategy — Platform Architecture,1633
+IMA-CODEX-0033,33,Platform Architecture,Build,logging strategy,Build logging strategy — Platform Architecture,1634
+IMA-CODEX-0034,34,Platform Architecture,Audit,logging strategy,Audit logging strategy — Platform Architecture,1633
+IMA-CODEX-0035,35,Platform Architecture,Optimize,logging strategy,Optimize logging strategy — Platform Architecture,1631
+IMA-CODEX-0036,36,Platform Architecture,Test,logging strategy,Test logging strategy — Platform Architecture,1633
+IMA-CODEX-0037,37,Platform Architecture,Build,configuration registry,Build configuration registry — Platform Architecture,1634
+IMA-CODEX-0038,38,Platform Architecture,Audit,configuration registry,Audit configuration registry — Platform Architecture,1633
+IMA-CODEX-0039,39,Platform Architecture,Optimize,configuration registry,Optimize configuration registry — Platform Architecture,1631
+IMA-CODEX-0040,40,Platform Architecture,Test,configuration registry,Test configuration registry — Platform Architecture,1633
+IMA-CODEX-0041,41,Platform Architecture,Build,typed interfaces,Build typed interfaces — Platform Architecture,1634
+IMA-CODEX-0042,42,Platform Architecture,Audit,typed interfaces,Audit typed interfaces — Platform Architecture,1633
+IMA-CODEX-0043,43,Platform Architecture,Optimize,typed interfaces,Optimize typed interfaces — Platform Architecture,1631
+IMA-CODEX-0044,44,Platform Architecture,Test,typed interfaces,Test typed interfaces — Platform Architecture,1633
+IMA-CODEX-0045,45,Platform Architecture,Build,shared utilities,Build shared utilities — Platform Architecture,1634
+IMA-CODEX-0046,46,Platform Architecture,Audit,shared utilities,Audit shared utilities — Platform Architecture,1633
+IMA-CODEX-0047,47,Platform Architecture,Optimize,shared utilities,Optimize shared utilities — Platform Architecture,1631
+IMA-CODEX-0048,48,Platform Architecture,Test,shared utilities,Test shared utilities — Platform Architecture,1633
+IMA-CODEX-0049,49,Platform Architecture,Build,repository pattern,Build repository pattern — Platform Architecture,1634
+IMA-CODEX-0050,50,Platform Architecture,Audit,repository pattern,Audit repository pattern — Platform Architecture,1633
+IMA-CODEX-0051,51,Platform Architecture,Optimize,repository pattern,Optimize repository pattern — Platform Architecture,1631
+IMA-CODEX-0052,52,Platform Architecture,Test,repository pattern,Test repository pattern — Platform Architecture,1633
+IMA-CODEX-0053,53,Platform Architecture,Build,domain services,Build domain services — Platform Architecture,1634
+IMA-CODEX-0054,54,Platform Architecture,Audit,domain services,Audit domain services — Platform Architecture,1633
+IMA-CODEX-0055,55,Platform Architecture,Optimize,domain services,Optimize domain services — Platform Architecture,1631
+IMA-CODEX-0056,56,Platform Architecture,Test,domain services,Test domain services — Platform Architecture,1633
+IMA-CODEX-0057,57,Platform Architecture,Build,monorepo structure,Build monorepo structure — Platform Architecture,1634
+IMA-CODEX-0058,58,Platform Architecture,Audit,monorepo structure,Audit monorepo structure — Platform Architecture,1633
+IMA-CODEX-0059,59,Platform Architecture,Optimize,monorepo structure,Optimize monorepo structure — Platform Architecture,1631
+IMA-CODEX-0060,60,Platform Architecture,Test,monorepo structure,Test monorepo structure — Platform Architecture,1633
+IMA-CODEX-0061,61,Platform Architecture,Build,environment separation,Build environment separation — Platform Architecture,1634
+IMA-CODEX-0062,62,Platform Architecture,Audit,environment separation,Audit environment separation — Platform Architecture,1633
+IMA-CODEX-0063,63,Platform Architecture,Optimize,environment separation,Optimize environment separation — Platform Architecture,1631
+IMA-CODEX-0064,64,Platform Architecture,Test,environment separation,Test environment separation — Platform Architecture,1633
+IMA-CODEX-0065,65,Platform Architecture,Build,naming standard,Build naming standard — Platform Architecture,1634
+IMA-CODEX-0066,66,Platform Architecture,Audit,naming standard,Audit naming standard — Platform Architecture,1633
+IMA-CODEX-0067,67,Platform Architecture,Optimize,naming standard,Optimize naming standard — Platform Architecture,1631
+IMA-CODEX-0068,68,Platform Architecture,Test,naming standard,Test naming standard — Platform Architecture,1633
+IMA-CODEX-0069,69,Platform Architecture,Build,state management,Build state management — Platform Architecture,1634
+IMA-CODEX-0070,70,Platform Architecture,Audit,state management,Audit state management — Platform Architecture,1633
+IMA-CODEX-0071,71,Platform Architecture,Optimize,state management,Optimize state management — Platform Architecture,1631
+IMA-CODEX-0072,72,Platform Architecture,Test,state management,Test state management — Platform Architecture,1633
+IMA-CODEX-0073,73,Platform Architecture,Build,ADR records,Build ADR records — Platform Architecture,1634
+IMA-CODEX-0074,74,Platform Architecture,Audit,ADR records,Audit ADR records — Platform Architecture,1633
+IMA-CODEX-0075,75,Platform Architecture,Optimize,ADR records,Optimize ADR records — Platform Architecture,1631
+IMA-CODEX-0076,76,Platform Architecture,Test,ADR records,Test ADR records — Platform Architecture,1633
+IMA-CODEX-0077,77,Platform Architecture,Build,integration map,Build integration map — Platform Architecture,1634
+IMA-CODEX-0078,78,Platform Architecture,Audit,integration map,Audit integration map — Platform Architecture,1633
+IMA-CODEX-0079,79,Platform Architecture,Optimize,integration map,Optimize integration map — Platform Architecture,1631
+IMA-CODEX-0080,80,Platform Architecture,Test,integration map,Test integration map — Platform Architecture,1633
+IMA-CODEX-0081,81,IELTS MINH ANH Brand and UI,Build,ocean-blue theme,Build ocean-blue theme — IELTS MINH ANH Brand and UI,1650
+IMA-CODEX-0082,82,IELTS MINH ANH Brand and UI,Audit,ocean-blue theme,Audit ocean-blue theme — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0083,83,IELTS MINH ANH Brand and UI,Optimize,ocean-blue theme,Optimize ocean-blue theme — IELTS MINH ANH Brand and UI,1647
+IMA-CODEX-0084,84,IELTS MINH ANH Brand and UI,Test,ocean-blue theme,Test ocean-blue theme — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0085,85,IELTS MINH ANH Brand and UI,Build,soft-yellow accents,Build soft-yellow accents — IELTS MINH ANH Brand and UI,1650
+IMA-CODEX-0086,86,IELTS MINH ANH Brand and UI,Audit,soft-yellow accents,Audit soft-yellow accents — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0087,87,IELTS MINH ANH Brand and UI,Optimize,soft-yellow accents,Optimize soft-yellow accents — IELTS MINH ANH Brand and UI,1647
+IMA-CODEX-0088,88,IELTS MINH ANH Brand and UI,Test,soft-yellow accents,Test soft-yellow accents — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0089,89,IELTS MINH ANH Brand and UI,Build,3D hero section,Build 3D hero section — IELTS MINH ANH Brand and UI,1654
+IMA-CODEX-0090,90,IELTS MINH ANH Brand and UI,Audit,3D hero section,Audit 3D hero section — IELTS MINH ANH Brand and UI,1653
+IMA-CODEX-0091,91,IELTS MINH ANH Brand and UI,Optimize,3D hero section,Optimize 3D hero section — IELTS MINH ANH Brand and UI,1651
+IMA-CODEX-0092,92,IELTS MINH ANH Brand and UI,Test,3D hero section,Test 3D hero section — IELTS MINH ANH Brand and UI,1653
+IMA-CODEX-0093,93,IELTS MINH ANH Brand and UI,Build,design tokens,Build design tokens — IELTS MINH ANH Brand and UI,1650
+IMA-CODEX-0094,94,IELTS MINH ANH Brand and UI,Audit,design tokens,Audit design tokens — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0095,95,IELTS MINH ANH Brand and UI,Optimize,design tokens,Optimize design tokens — IELTS MINH ANH Brand and UI,1647
+IMA-CODEX-0096,96,IELTS MINH ANH Brand and UI,Test,design tokens,Test design tokens — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0097,97,IELTS MINH ANH Brand and UI,Build,component library,Build component library — IELTS MINH ANH Brand and UI,1650
+IMA-CODEX-0098,98,IELTS MINH ANH Brand and UI,Audit,component library,Audit component library — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0099,99,IELTS MINH ANH Brand and UI,Optimize,component library,Optimize component library — IELTS MINH ANH Brand and UI,1647
+IMA-CODEX-0100,100,IELTS MINH ANH Brand and UI,Test,component library,Test component library — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0101,101,IELTS MINH ANH Brand and UI,Build,landing page,Build landing page — IELTS MINH ANH Brand and UI,1650
+IMA-CODEX-0102,102,IELTS MINH ANH Brand and UI,Audit,landing page,Audit landing page — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0103,103,IELTS MINH ANH Brand and UI,Optimize,landing page,Optimize landing page — IELTS MINH ANH Brand and UI,1647
+IMA-CODEX-0104,104,IELTS MINH ANH Brand and UI,Test,landing page,Test landing page — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0105,105,IELTS MINH ANH Brand and UI,Build,auth pages,Build auth pages — IELTS MINH ANH Brand and UI,1650
+IMA-CODEX-0106,106,IELTS MINH ANH Brand and UI,Audit,auth pages,Audit auth pages — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0107,107,IELTS MINH ANH Brand and UI,Optimize,auth pages,Optimize auth pages — IELTS MINH ANH Brand and UI,1647
+IMA-CODEX-0108,108,IELTS MINH ANH Brand and UI,Test,auth pages,Test auth pages — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0109,109,IELTS MINH ANH Brand and UI,Build,dashboard visual language,Build dashboard visual language — IELTS MINH ANH Brand and UI,1654
+IMA-CODEX-0110,110,IELTS MINH ANH Brand and UI,Audit,dashboard visual language,Audit dashboard visual language — IELTS MINH ANH Brand and UI,1653
+IMA-CODEX-0111,111,IELTS MINH ANH Brand and UI,Optimize,dashboard visual language,Optimize dashboard visual language — IELTS MINH ANH Brand and UI,1651
+IMA-CODEX-0112,112,IELTS MINH ANH Brand and UI,Test,dashboard visual language,Test dashboard visual language — IELTS MINH ANH Brand and UI,1653
+IMA-CODEX-0113,113,IELTS MINH ANH Brand and UI,Build,student navigation,Build student navigation — IELTS MINH ANH Brand and UI,1650
+IMA-CODEX-0114,114,IELTS MINH ANH Brand and UI,Audit,student navigation,Audit student navigation — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0115,115,IELTS MINH ANH Brand and UI,Optimize,student navigation,Optimize student navigation — IELTS MINH ANH Brand and UI,1647
+IMA-CODEX-0116,116,IELTS MINH ANH Brand and UI,Test,student navigation,Test student navigation — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0117,117,IELTS MINH ANH Brand and UI,Build,teacher navigation,Build teacher navigation — IELTS MINH ANH Brand and UI,1650
+IMA-CODEX-0118,118,IELTS MINH ANH Brand and UI,Audit,teacher navigation,Audit teacher navigation — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0119,119,IELTS MINH ANH Brand and UI,Optimize,teacher navigation,Optimize teacher navigation — IELTS MINH ANH Brand and UI,1647
+IMA-CODEX-0120,120,IELTS MINH ANH Brand and UI,Test,teacher navigation,Test teacher navigation — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0121,121,IELTS MINH ANH Brand and UI,Build,admin interface,Build admin interface — IELTS MINH ANH Brand and UI,1650
+IMA-CODEX-0122,122,IELTS MINH ANH Brand and UI,Audit,admin interface,Audit admin interface — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0123,123,IELTS MINH ANH Brand and UI,Optimize,admin interface,Optimize admin interface — IELTS MINH ANH Brand and UI,1647
+IMA-CODEX-0124,124,IELTS MINH ANH Brand and UI,Test,admin interface,Test admin interface — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0125,125,IELTS MINH ANH Brand and UI,Build,mobile layout,Build mobile layout — IELTS MINH ANH Brand and UI,1650
+IMA-CODEX-0126,126,IELTS MINH ANH Brand and UI,Audit,mobile layout,Audit mobile layout — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0127,127,IELTS MINH ANH Brand and UI,Optimize,mobile layout,Optimize mobile layout — IELTS MINH ANH Brand and UI,1647
+IMA-CODEX-0128,128,IELTS MINH ANH Brand and UI,Test,mobile layout,Test mobile layout — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0129,129,IELTS MINH ANH Brand and UI,Build,loading states,Build loading states — IELTS MINH ANH Brand and UI,1650
+IMA-CODEX-0130,130,IELTS MINH ANH Brand and UI,Audit,loading states,Audit loading states — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0131,131,IELTS MINH ANH Brand and UI,Optimize,loading states,Optimize loading states — IELTS MINH ANH Brand and UI,1647
+IMA-CODEX-0132,132,IELTS MINH ANH Brand and UI,Test,loading states,Test loading states — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0133,133,IELTS MINH ANH Brand and UI,Build,empty states,Build empty states — IELTS MINH ANH Brand and UI,1650
+IMA-CODEX-0134,134,IELTS MINH ANH Brand and UI,Audit,empty states,Audit empty states — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0135,135,IELTS MINH ANH Brand and UI,Optimize,empty states,Optimize empty states — IELTS MINH ANH Brand and UI,1647
+IMA-CODEX-0136,136,IELTS MINH ANH Brand and UI,Test,empty states,Test empty states — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0137,137,IELTS MINH ANH Brand and UI,Build,error states,Build error states — IELTS MINH ANH Brand and UI,1650
+IMA-CODEX-0138,138,IELTS MINH ANH Brand and UI,Audit,error states,Audit error states — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0139,139,IELTS MINH ANH Brand and UI,Optimize,error states,Optimize error states — IELTS MINH ANH Brand and UI,1647
+IMA-CODEX-0140,140,IELTS MINH ANH Brand and UI,Test,error states,Test error states — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0141,141,IELTS MINH ANH Brand and UI,Build,animations,Build animations — IELTS MINH ANH Brand and UI,1646
+IMA-CODEX-0142,142,IELTS MINH ANH Brand and UI,Audit,animations,Audit animations — IELTS MINH ANH Brand and UI,1645
+IMA-CODEX-0143,143,IELTS MINH ANH Brand and UI,Optimize,animations,Optimize animations — IELTS MINH ANH Brand and UI,1643
+IMA-CODEX-0144,144,IELTS MINH ANH Brand and UI,Test,animations,Test animations — IELTS MINH ANH Brand and UI,1645
+IMA-CODEX-0145,145,IELTS MINH ANH Brand and UI,Build,visual QA,Build visual QA — IELTS MINH ANH Brand and UI,1650
+IMA-CODEX-0146,146,IELTS MINH ANH Brand and UI,Audit,visual QA,Audit visual QA — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0147,147,IELTS MINH ANH Brand and UI,Optimize,visual QA,Optimize visual QA — IELTS MINH ANH Brand and UI,1647
+IMA-CODEX-0148,148,IELTS MINH ANH Brand and UI,Test,visual QA,Test visual QA — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0149,149,IELTS MINH ANH Brand and UI,Build,favicon metadata,Build favicon metadata — IELTS MINH ANH Brand and UI,1650
+IMA-CODEX-0150,150,IELTS MINH ANH Brand and UI,Audit,favicon metadata,Audit favicon metadata — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0151,151,IELTS MINH ANH Brand and UI,Optimize,favicon metadata,Optimize favicon metadata — IELTS MINH ANH Brand and UI,1647
+IMA-CODEX-0152,152,IELTS MINH ANH Brand and UI,Test,favicon metadata,Test favicon metadata — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0153,153,IELTS MINH ANH Brand and UI,Build,email branding,Build email branding — IELTS MINH ANH Brand and UI,1650
+IMA-CODEX-0154,154,IELTS MINH ANH Brand and UI,Audit,email branding,Audit email branding — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0155,155,IELTS MINH ANH Brand and UI,Optimize,email branding,Optimize email branding — IELTS MINH ANH Brand and UI,1647
+IMA-CODEX-0156,156,IELTS MINH ANH Brand and UI,Test,email branding,Test email branding — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0157,157,IELTS MINH ANH Brand and UI,Build,report branding,Build report branding — IELTS MINH ANH Brand and UI,1650
+IMA-CODEX-0158,158,IELTS MINH ANH Brand and UI,Audit,report branding,Audit report branding — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0159,159,IELTS MINH ANH Brand and UI,Optimize,report branding,Optimize report branding — IELTS MINH ANH Brand and UI,1647
+IMA-CODEX-0160,160,IELTS MINH ANH Brand and UI,Test,report branding,Test report branding — IELTS MINH ANH Brand and UI,1649
+IMA-CODEX-0161,161,Authentication and RBAC,Build,login flow,Build login flow — Authentication and RBAC,1638
+IMA-CODEX-0162,162,Authentication and RBAC,Audit,login flow,Audit login flow — Authentication and RBAC,1637
+IMA-CODEX-0163,163,Authentication and RBAC,Optimize,login flow,Optimize login flow — Authentication and RBAC,1635
+IMA-CODEX-0164,164,Authentication and RBAC,Test,login flow,Test login flow — Authentication and RBAC,1637
+IMA-CODEX-0165,165,Authentication and RBAC,Build,registration flow,Build registration flow — Authentication and RBAC,1638
+IMA-CODEX-0166,166,Authentication and RBAC,Audit,registration flow,Audit registration flow — Authentication and RBAC,1637
+IMA-CODEX-0167,167,Authentication and RBAC,Optimize,registration flow,Optimize registration flow — Authentication and RBAC,1635
+IMA-CODEX-0168,168,Authentication and RBAC,Test,registration flow,Test registration flow — Authentication and RBAC,1637
+IMA-CODEX-0169,169,Authentication and RBAC,Build,password reset,Build password reset — Authentication and RBAC,1638
+IMA-CODEX-0170,170,Authentication and RBAC,Audit,password reset,Audit password reset — Authentication and RBAC,1637
+IMA-CODEX-0171,171,Authentication and RBAC,Optimize,password reset,Optimize password reset — Authentication and RBAC,1635
+IMA-CODEX-0172,172,Authentication and RBAC,Test,password reset,Test password reset — Authentication and RBAC,1637
+IMA-CODEX-0173,173,Authentication and RBAC,Build,session handling,Build session handling — Authentication and RBAC,1638
+IMA-CODEX-0174,174,Authentication and RBAC,Audit,session handling,Audit session handling — Authentication and RBAC,1637
+IMA-CODEX-0175,175,Authentication and RBAC,Optimize,session handling,Optimize session handling — Authentication and RBAC,1635
+IMA-CODEX-0176,176,Authentication and RBAC,Test,session handling,Test session handling — Authentication and RBAC,1637
+IMA-CODEX-0177,177,Authentication and RBAC,Build,role definitions,Build role definitions — Authentication and RBAC,1638
+IMA-CODEX-0178,178,Authentication and RBAC,Audit,role definitions,Audit role definitions — Authentication and RBAC,1637
+IMA-CODEX-0179,179,Authentication and RBAC,Optimize,role definitions,Optimize role definitions — Authentication and RBAC,1635
+IMA-CODEX-0180,180,Authentication and RBAC,Test,role definitions,Test role definitions — Authentication and RBAC,1637
+IMA-CODEX-0181,181,Authentication and RBAC,Build,permission middleware,Build permission middleware — Authentication and RBAC,1638
+IMA-CODEX-0182,182,Authentication and RBAC,Audit,permission middleware,Audit permission middleware — Authentication and RBAC,1637
+IMA-CODEX-0183,183,Authentication and RBAC,Optimize,permission middleware,Optimize permission middleware — Authentication and RBAC,1635
+IMA-CODEX-0184,184,Authentication and RBAC,Test,permission middleware,Test permission middleware — Authentication and RBAC,1637
+IMA-CODEX-0185,185,Authentication and RBAC,Build,student ownership guard,Build student ownership guard — Authentication and RBAC,1642
+IMA-CODEX-0186,186,Authentication and RBAC,Audit,student ownership guard,Audit student ownership guard — Authentication and RBAC,1641
+IMA-CODEX-0187,187,Authentication and RBAC,Optimize,student ownership guard,Optimize student ownership guard — Authentication and RBAC,1639
+IMA-CODEX-0188,188,Authentication and RBAC,Test,student ownership guard,Test student ownership guard — Authentication and RBAC,1641
+IMA-CODEX-0189,189,Authentication and RBAC,Build,teacher assignment guard,Build teacher assignment guard — Authentication and RBAC,1642
+IMA-CODEX-0190,190,Authentication and RBAC,Audit,teacher assignment guard,Audit teacher assignment guard — Authentication and RBAC,1641
+IMA-CODEX-0191,191,Authentication and RBAC,Optimize,teacher assignment guard,Optimize teacher assignment guard — Authentication and RBAC,1639
+IMA-CODEX-0192,192,Authentication and RBAC,Test,teacher assignment guard,Test teacher assignment guard — Authentication and RBAC,1641
+IMA-CODEX-0193,193,Authentication and RBAC,Build,admin route protection,Build admin route protection — Authentication and RBAC,1642
+IMA-CODEX-0194,194,Authentication and RBAC,Audit,admin route protection,Audit admin route protection — Authentication and RBAC,1641
+IMA-CODEX-0195,195,Authentication and RBAC,Optimize,admin route protection,Optimize admin route protection — Authentication and RBAC,1639
+IMA-CODEX-0196,196,Authentication and RBAC,Test,admin route protection,Test admin route protection — Authentication and RBAC,1641
+IMA-CODEX-0197,197,Authentication and RBAC,Build,super admin safeguards,Build super admin safeguards — Authentication and RBAC,1642
+IMA-CODEX-0198,198,Authentication and RBAC,Audit,super admin safeguards,Audit super admin safeguards — Authentication and RBAC,1641
+IMA-CODEX-0199,199,Authentication and RBAC,Optimize,super admin safeguards,Optimize super admin safeguards — Authentication and RBAC,1639
+IMA-CODEX-0200,200,Authentication and RBAC,Test,super admin safeguards,Test super admin safeguards — Authentication and RBAC,1641
+IMA-CODEX-0201,201,Authentication and RBAC,Build,audit log for role changes,Build audit log for role changes — Authentication and RBAC,1650
+IMA-CODEX-0202,202,Authentication and RBAC,Audit,audit log for role changes,Audit audit log for role changes — Authentication and RBAC,1649
+IMA-CODEX-0203,203,Authentication and RBAC,Optimize,audit log for role changes,Optimize audit log for role changes — Authentication and RBAC,1647
+IMA-CODEX-0204,204,Authentication and RBAC,Test,audit log for role changes,Test audit log for role changes — Authentication and RBAC,1649
+IMA-CODEX-0205,205,Authentication and RBAC,Build,email verification,Build email verification — Authentication and RBAC,1638
+IMA-CODEX-0206,206,Authentication and RBAC,Audit,email verification,Audit email verification — Authentication and RBAC,1637
+IMA-CODEX-0207,207,Authentication and RBAC,Optimize,email verification,Optimize email verification — Authentication and RBAC,1635
+IMA-CODEX-0208,208,Authentication and RBAC,Test,email verification,Test email verification — Authentication and RBAC,1637
+IMA-CODEX-0209,209,Authentication and RBAC,Build,account suspension,Build account suspension — Authentication and RBAC,1638
+IMA-CODEX-0210,210,Authentication and RBAC,Audit,account suspension,Audit account suspension — Authentication and RBAC,1637
+IMA-CODEX-0211,211,Authentication and RBAC,Optimize,account suspension,Optimize account suspension — Authentication and RBAC,1635
+IMA-CODEX-0212,212,Authentication and RBAC,Test,account suspension,Test account suspension — Authentication and RBAC,1637
+IMA-CODEX-0213,213,Authentication and RBAC,Build,profile settings,Build profile settings — Authentication and RBAC,1638
+IMA-CODEX-0214,214,Authentication and RBAC,Audit,profile settings,Audit profile settings — Authentication and RBAC,1637
+IMA-CODEX-0215,215,Authentication and RBAC,Optimize,profile settings,Optimize profile settings — Authentication and RBAC,1635
+IMA-CODEX-0216,216,Authentication and RBAC,Test,profile settings,Test profile settings — Authentication and RBAC,1637
+IMA-CODEX-0217,217,Authentication and RBAC,Build,secure cookies,Build secure cookies — Authentication and RBAC,1638
+IMA-CODEX-0218,218,Authentication and RBAC,Audit,secure cookies,Audit secure cookies — Authentication and RBAC,1637
+IMA-CODEX-0219,219,Authentication and RBAC,Optimize,secure cookies,Optimize secure cookies — Authentication and RBAC,1635
+IMA-CODEX-0220,220,Authentication and RBAC,Test,secure cookies,Test secure cookies — Authentication and RBAC,1637
+IMA-CODEX-0221,221,Authentication and RBAC,Build,rate limiting,Build rate limiting — Authentication and RBAC,1638
+IMA-CODEX-0222,222,Authentication and RBAC,Audit,rate limiting,Audit rate limiting — Authentication and RBAC,1637
+IMA-CODEX-0223,223,Authentication and RBAC,Optimize,rate limiting,Optimize rate limiting — Authentication and RBAC,1635
+IMA-CODEX-0224,224,Authentication and RBAC,Test,rate limiting,Test rate limiting — Authentication and RBAC,1637
+IMA-CODEX-0225,225,Authentication and RBAC,Build,seed users,Build seed users — Authentication and RBAC,1638
+IMA-CODEX-0226,226,Authentication and RBAC,Audit,seed users,Audit seed users — Authentication and RBAC,1637
+IMA-CODEX-0227,227,Authentication and RBAC,Optimize,seed users,Optimize seed users — Authentication and RBAC,1635
+IMA-CODEX-0228,228,Authentication and RBAC,Test,seed users,Test seed users — Authentication and RBAC,1637
+IMA-CODEX-0229,229,Authentication and RBAC,Build,RBAC tests,Build RBAC tests — Authentication and RBAC,1638
+IMA-CODEX-0230,230,Authentication and RBAC,Audit,RBAC tests,Audit RBAC tests — Authentication and RBAC,1637
+IMA-CODEX-0231,231,Authentication and RBAC,Optimize,RBAC tests,Optimize RBAC tests — Authentication and RBAC,1635
+IMA-CODEX-0232,232,Authentication and RBAC,Test,RBAC tests,Test RBAC tests — Authentication and RBAC,1637
+IMA-CODEX-0233,233,Authentication and RBAC,Build,admin user management,Build admin user management — Authentication and RBAC,1642
+IMA-CODEX-0234,234,Authentication and RBAC,Audit,admin user management,Audit admin user management — Authentication and RBAC,1641
+IMA-CODEX-0235,235,Authentication and RBAC,Optimize,admin user management,Optimize admin user management — Authentication and RBAC,1639
+IMA-CODEX-0236,236,Authentication and RBAC,Test,admin user management,Test admin user management — Authentication and RBAC,1641
+IMA-CODEX-0237,237,Authentication and RBAC,Build,security review,Build security review — Authentication and RBAC,1638
+IMA-CODEX-0238,238,Authentication and RBAC,Audit,security review,Audit security review — Authentication and RBAC,1637
+IMA-CODEX-0239,239,Authentication and RBAC,Optimize,security review,Optimize security review — Authentication and RBAC,1635
+IMA-CODEX-0240,240,Authentication and RBAC,Test,security review,Test security review — Authentication and RBAC,1637
+IMA-CODEX-0241,241,Database and Storage,Build,schema consolidation,Build schema consolidation — Database and Storage,1638
+IMA-CODEX-0242,242,Database and Storage,Audit,schema consolidation,Audit schema consolidation — Database and Storage,1637
+IMA-CODEX-0243,243,Database and Storage,Optimize,schema consolidation,Optimize schema consolidation — Database and Storage,1635
+IMA-CODEX-0244,244,Database and Storage,Test,schema consolidation,Test schema consolidation — Database and Storage,1637
+IMA-CODEX-0245,245,Database and Storage,Build,migration safety,Build migration safety — Database and Storage,1638
+IMA-CODEX-0246,246,Database and Storage,Audit,migration safety,Audit migration safety — Database and Storage,1637
+IMA-CODEX-0247,247,Database and Storage,Optimize,migration safety,Optimize migration safety — Database and Storage,1635
+IMA-CODEX-0248,248,Database and Storage,Test,migration safety,Test migration safety — Database and Storage,1637
+IMA-CODEX-0249,249,Database and Storage,Build,content tables,Build content tables — Database and Storage,1638
+IMA-CODEX-0250,250,Database and Storage,Audit,content tables,Audit content tables — Database and Storage,1637
+IMA-CODEX-0251,251,Database and Storage,Optimize,content tables,Optimize content tables — Database and Storage,1635
+IMA-CODEX-0252,252,Database and Storage,Test,content tables,Test content tables — Database and Storage,1637
+IMA-CODEX-0253,253,Database and Storage,Build,attempt tables,Build attempt tables — Database and Storage,1638
+IMA-CODEX-0254,254,Database and Storage,Audit,attempt tables,Audit attempt tables — Database and Storage,1637
+IMA-CODEX-0255,255,Database and Storage,Optimize,attempt tables,Optimize attempt tables — Database and Storage,1635
+IMA-CODEX-0256,256,Database and Storage,Test,attempt tables,Test attempt tables — Database and Storage,1637
+IMA-CODEX-0257,257,Database and Storage,Build,submission tables,Build submission tables — Database and Storage,1638
+IMA-CODEX-0258,258,Database and Storage,Audit,submission tables,Audit submission tables — Database and Storage,1637
+IMA-CODEX-0259,259,Database and Storage,Optimize,submission tables,Optimize submission tables — Database and Storage,1635
+IMA-CODEX-0260,260,Database and Storage,Test,submission tables,Test submission tables — Database and Storage,1637
+IMA-CODEX-0261,261,Database and Storage,Build,audit tables,Build audit tables — Database and Storage,1638
+IMA-CODEX-0262,262,Database and Storage,Audit,audit tables,Audit audit tables — Database and Storage,1637
+IMA-CODEX-0263,263,Database and Storage,Optimize,audit tables,Optimize audit tables — Database and Storage,1635
+IMA-CODEX-0264,264,Database and Storage,Test,audit tables,Test audit tables — Database and Storage,1637
+IMA-CODEX-0265,265,Database and Storage,Build,import jobs,Build import jobs — Database and Storage,1638
+IMA-CODEX-0266,266,Database and Storage,Audit,import jobs,Audit import jobs — Database and Storage,1637
+IMA-CODEX-0267,267,Database and Storage,Optimize,import jobs,Optimize import jobs — Database and Storage,1635
+IMA-CODEX-0268,268,Database and Storage,Test,import jobs,Test import jobs — Database and Storage,1637
+IMA-CODEX-0269,269,Database and Storage,Build,storage buckets,Build storage buckets — Database and Storage,1638
+IMA-CODEX-0270,270,Database and Storage,Audit,storage buckets,Audit storage buckets — Database and Storage,1637
+IMA-CODEX-0271,271,Database and Storage,Optimize,storage buckets,Optimize storage buckets — Database and Storage,1635
+IMA-CODEX-0272,272,Database and Storage,Test,storage buckets,Test storage buckets — Database and Storage,1637
+IMA-CODEX-0273,273,Database and Storage,Build,private file policy,Build private file policy — Database and Storage,1642
+IMA-CODEX-0274,274,Database and Storage,Audit,private file policy,Audit private file policy — Database and Storage,1641
+IMA-CODEX-0275,275,Database and Storage,Optimize,private file policy,Optimize private file policy — Database and Storage,1639
+IMA-CODEX-0276,276,Database and Storage,Test,private file policy,Test private file policy — Database and Storage,1641
+IMA-CODEX-0277,277,Database and Storage,Build,signed URLs,Build signed URLs — Database and Storage,1638
+IMA-CODEX-0278,278,Database and Storage,Audit,signed URLs,Audit signed URLs — Database and Storage,1637
+IMA-CODEX-0279,279,Database and Storage,Optimize,signed URLs,Optimize signed URLs — Database and Storage,1635
+IMA-CODEX-0280,280,Database and Storage,Test,signed URLs,Test signed URLs — Database and Storage,1637
+IMA-CODEX-0281,281,Database and Storage,Build,backup strategy,Build backup strategy — Database and Storage,1638
+IMA-CODEX-0282,282,Database and Storage,Audit,backup strategy,Audit backup strategy — Database and Storage,1637
+IMA-CODEX-0283,283,Database and Storage,Optimize,backup strategy,Optimize backup strategy — Database and Storage,1635
+IMA-CODEX-0284,284,Database and Storage,Test,backup strategy,Test backup strategy — Database and Storage,1637
+IMA-CODEX-0285,285,Database and Storage,Build,restore testing,Build restore testing — Database and Storage,1638
+IMA-CODEX-0286,286,Database and Storage,Audit,restore testing,Audit restore testing — Database and Storage,1637
+IMA-CODEX-0287,287,Database and Storage,Optimize,restore testing,Optimize restore testing — Database and Storage,1635
+IMA-CODEX-0288,288,Database and Storage,Test,restore testing,Test restore testing — Database and Storage,1637
+IMA-CODEX-0289,289,Database and Storage,Build,index review,Build index review — Database and Storage,1638
+IMA-CODEX-0290,290,Database and Storage,Audit,index review,Audit index review — Database and Storage,1637
+IMA-CODEX-0291,291,Database and Storage,Optimize,index review,Optimize index review — Database and Storage,1635
+IMA-CODEX-0292,292,Database and Storage,Test,index review,Test index review — Database and Storage,1637
+IMA-CODEX-0293,293,Database and Storage,Build,foreign key integrity,Build foreign key integrity — Database and Storage,1642
+IMA-CODEX-0294,294,Database and Storage,Audit,foreign key integrity,Audit foreign key integrity — Database and Storage,1641
+IMA-CODEX-0295,295,Database and Storage,Optimize,foreign key integrity,Optimize foreign key integrity — Database and Storage,1639
+IMA-CODEX-0296,296,Database and Storage,Test,foreign key integrity,Test foreign key integrity — Database and Storage,1641
+IMA-CODEX-0297,297,Database and Storage,Build,archiving,Build archiving — Database and Storage,1634
+IMA-CODEX-0298,298,Database and Storage,Audit,archiving,Audit archiving — Database and Storage,1633
+IMA-CODEX-0299,299,Database and Storage,Optimize,archiving,Optimize archiving — Database and Storage,1631
+IMA-CODEX-0300,300,Database and Storage,Test,archiving,Test archiving — Database and Storage,1633
+IMA-CODEX-0301,301,Database and Storage,Build,soft deletes,Build soft deletes — Database and Storage,1638
+IMA-CODEX-0302,302,Database and Storage,Audit,soft deletes,Audit soft deletes — Database and Storage,1637
+IMA-CODEX-0303,303,Database and Storage,Optimize,soft deletes,Optimize soft deletes — Database and Storage,1635
+IMA-CODEX-0304,304,Database and Storage,Test,soft deletes,Test soft deletes — Database and Storage,1637
+IMA-CODEX-0305,305,Database and Storage,Build,large dataset partitioning,Build large dataset partitioning — Database and Storage,1642
+IMA-CODEX-0306,306,Database and Storage,Audit,large dataset partitioning,Audit large dataset partitioning — Database and Storage,1641
+IMA-CODEX-0307,307,Database and Storage,Optimize,large dataset partitioning,Optimize large dataset partitioning — Database and Storage,1639
+IMA-CODEX-0308,308,Database and Storage,Test,large dataset partitioning,Test large dataset partitioning — Database and Storage,1641
+IMA-CODEX-0309,309,Database and Storage,Build,storage cost estimates,Build storage cost estimates — Database and Storage,1642
+IMA-CODEX-0310,310,Database and Storage,Audit,storage cost estimates,Audit storage cost estimates — Database and Storage,1641
+IMA-CODEX-0311,311,Database and Storage,Optimize,storage cost estimates,Optimize storage cost estimates — Database and Storage,1639
+IMA-CODEX-0312,312,Database and Storage,Test,storage cost estimates,Test storage cost estimates — Database and Storage,1641
+IMA-CODEX-0313,313,Database and Storage,Build,data repair scripts,Build data repair scripts — Database and Storage,1642
+IMA-CODEX-0314,314,Database and Storage,Audit,data repair scripts,Audit data repair scripts — Database and Storage,1641
+IMA-CODEX-0315,315,Database and Storage,Optimize,data repair scripts,Optimize data repair scripts — Database and Storage,1639
+IMA-CODEX-0316,316,Database and Storage,Test,data repair scripts,Test data repair scripts — Database and Storage,1641
+IMA-CODEX-0317,317,Database and Storage,Build,data integrity dashboard,Build data integrity dashboard — Database and Storage,1642
+IMA-CODEX-0318,318,Database and Storage,Audit,data integrity dashboard,Audit data integrity dashboard — Database and Storage,1641
+IMA-CODEX-0319,319,Database and Storage,Optimize,data integrity dashboard,Optimize data integrity dashboard — Database and Storage,1639
+IMA-CODEX-0320,320,Database and Storage,Test,data integrity dashboard,Test data integrity dashboard — Database and Storage,1641
+IMA-CODEX-0321,321,Import and Publish Workflow,Build,JSONL importer,Build JSONL importer — Import and Publish Workflow,1642
+IMA-CODEX-0322,322,Import and Publish Workflow,Audit,JSONL importer,Audit JSONL importer — Import and Publish Workflow,1641
+IMA-CODEX-0323,323,Import and Publish Workflow,Optimize,JSONL importer,Optimize JSONL importer — Import and Publish Workflow,1639
+IMA-CODEX-0324,324,Import and Publish Workflow,Test,JSONL importer,Test JSONL importer — Import and Publish Workflow,1641
+IMA-CODEX-0325,325,Import and Publish Workflow,Build,JSONL.GZ streaming,Build JSONL.GZ streaming — Import and Publish Workflow,1646
+IMA-CODEX-0326,326,Import and Publish Workflow,Audit,JSONL.GZ streaming,Audit JSONL.GZ streaming — Import and Publish Workflow,1645
+IMA-CODEX-0327,327,Import and Publish Workflow,Optimize,JSONL.GZ streaming,Optimize JSONL.GZ streaming — Import and Publish Workflow,1643
+IMA-CODEX-0328,328,Import and Publish Workflow,Test,JSONL.GZ streaming,Test JSONL.GZ streaming — Import and Publish Workflow,1645
+IMA-CODEX-0329,329,Import and Publish Workflow,Build,import checkpoints,Build import checkpoints — Import and Publish Workflow,1642
+IMA-CODEX-0330,330,Import and Publish Workflow,Audit,import checkpoints,Audit import checkpoints — Import and Publish Workflow,1641
+IMA-CODEX-0331,331,Import and Publish Workflow,Optimize,import checkpoints,Optimize import checkpoints — Import and Publish Workflow,1639
+IMA-CODEX-0332,332,Import and Publish Workflow,Test,import checkpoints,Test import checkpoints — Import and Publish Workflow,1641
+IMA-CODEX-0333,333,Import and Publish Workflow,Build,validation before import,Build validation before import — Import and Publish Workflow,1646
+IMA-CODEX-0334,334,Import and Publish Workflow,Audit,validation before import,Audit validation before import — Import and Publish Workflow,1645
+IMA-CODEX-0335,335,Import and Publish Workflow,Optimize,validation before import,Optimize validation before import — Import and Publish Workflow,1643
+IMA-CODEX-0336,336,Import and Publish Workflow,Test,validation before import,Test validation before import — Import and Publish Workflow,1645
+IMA-CODEX-0337,337,Import and Publish Workflow,Build,draft status,Build draft status — Import and Publish Workflow,1642
+IMA-CODEX-0338,338,Import and Publish Workflow,Audit,draft status,Audit draft status — Import and Publish Workflow,1641
+IMA-CODEX-0339,339,Import and Publish Workflow,Optimize,draft status,Optimize draft status — Import and Publish Workflow,1639
+IMA-CODEX-0340,340,Import and Publish Workflow,Test,draft status,Test draft status — Import and Publish Workflow,1641
+IMA-CODEX-0341,341,Import and Publish Workflow,Build,admin preview,Build admin preview — Import and Publish Workflow,1642
+IMA-CODEX-0342,342,Import and Publish Workflow,Audit,admin preview,Audit admin preview — Import and Publish Workflow,1641
+IMA-CODEX-0343,343,Import and Publish Workflow,Optimize,admin preview,Optimize admin preview — Import and Publish Workflow,1639
+IMA-CODEX-0344,344,Import and Publish Workflow,Test,admin preview,Test admin preview — Import and Publish Workflow,1641
+IMA-CODEX-0345,345,Import and Publish Workflow,Build,bulk publish,Build bulk publish — Import and Publish Workflow,1642
+IMA-CODEX-0346,346,Import and Publish Workflow,Audit,bulk publish,Audit bulk publish — Import and Publish Workflow,1641
+IMA-CODEX-0347,347,Import and Publish Workflow,Optimize,bulk publish,Optimize bulk publish — Import and Publish Workflow,1639
+IMA-CODEX-0348,348,Import and Publish Workflow,Test,bulk publish,Test bulk publish — Import and Publish Workflow,1641
+IMA-CODEX-0349,349,Import and Publish Workflow,Build,publish gate,Build publish gate — Import and Publish Workflow,1642
+IMA-CODEX-0350,350,Import and Publish Workflow,Audit,publish gate,Audit publish gate — Import and Publish Workflow,1641
+IMA-CODEX-0351,351,Import and Publish Workflow,Optimize,publish gate,Optimize publish gate — Import and Publish Workflow,1639
+IMA-CODEX-0352,352,Import and Publish Workflow,Test,publish gate,Test publish gate — Import and Publish Workflow,1641
+IMA-CODEX-0353,353,Import and Publish Workflow,Build,unpublish,Build unpublish — Import and Publish Workflow,1638
+IMA-CODEX-0354,354,Import and Publish Workflow,Audit,unpublish,Audit unpublish — Import and Publish Workflow,1637
+IMA-CODEX-0355,355,Import and Publish Workflow,Optimize,unpublish,Optimize unpublish — Import and Publish Workflow,1635
+IMA-CODEX-0356,356,Import and Publish Workflow,Test,unpublish,Test unpublish — Import and Publish Workflow,1637
+IMA-CODEX-0357,357,Import and Publish Workflow,Build,archive,Build archive — Import and Publish Workflow,1638
+IMA-CODEX-0358,358,Import and Publish Workflow,Audit,archive,Audit archive — Import and Publish Workflow,1637
+IMA-CODEX-0359,359,Import and Publish Workflow,Optimize,archive,Optimize archive — Import and Publish Workflow,1635
+IMA-CODEX-0360,360,Import and Publish Workflow,Test,archive,Test archive — Import and Publish Workflow,1637
+IMA-CODEX-0361,361,Import and Publish Workflow,Build,needs revision,Build needs revision — Import and Publish Workflow,1642
+IMA-CODEX-0362,362,Import and Publish Workflow,Audit,needs revision,Audit needs revision — Import and Publish Workflow,1641
+IMA-CODEX-0363,363,Import and Publish Workflow,Optimize,needs revision,Optimize needs revision — Import and Publish Workflow,1639
+IMA-CODEX-0364,364,Import and Publish Workflow,Test,needs revision,Test needs revision — Import and Publish Workflow,1641
+IMA-CODEX-0365,365,Import and Publish Workflow,Build,audit logs,Build audit logs — Import and Publish Workflow,1642
+IMA-CODEX-0366,366,Import and Publish Workflow,Audit,audit logs,Audit audit logs — Import and Publish Workflow,1641
+IMA-CODEX-0367,367,Import and Publish Workflow,Optimize,audit logs,Optimize audit logs — Import and Publish Workflow,1639
+IMA-CODEX-0368,368,Import and Publish Workflow,Test,audit logs,Test audit logs — Import and Publish Workflow,1641
+IMA-CODEX-0369,369,Import and Publish Workflow,Build,error reports,Build error reports — Import and Publish Workflow,1642
+IMA-CODEX-0370,370,Import and Publish Workflow,Audit,error reports,Audit error reports — Import and Publish Workflow,1641
+IMA-CODEX-0371,371,Import and Publish Workflow,Optimize,error reports,Optimize error reports — Import and Publish Workflow,1639
+IMA-CODEX-0372,372,Import and Publish Workflow,Test,error reports,Test error reports — Import and Publish Workflow,1641
+IMA-CODEX-0373,373,Import and Publish Workflow,Build,duplicate detection,Build duplicate detection — Import and Publish Workflow,1642
+IMA-CODEX-0374,374,Import and Publish Workflow,Audit,duplicate detection,Audit duplicate detection — Import and Publish Workflow,1641
+IMA-CODEX-0375,375,Import and Publish Workflow,Optimize,duplicate detection,Optimize duplicate detection — Import and Publish Workflow,1639
+IMA-CODEX-0376,376,Import and Publish Workflow,Test,duplicate detection,Test duplicate detection — Import and Publish Workflow,1641
+IMA-CODEX-0377,377,Import and Publish Workflow,Build,answer key checks,Build answer key checks — Import and Publish Workflow,1646
+IMA-CODEX-0378,378,Import and Publish Workflow,Audit,answer key checks,Audit answer key checks — Import and Publish Workflow,1645
+IMA-CODEX-0379,379,Import and Publish Workflow,Optimize,answer key checks,Optimize answer key checks — Import and Publish Workflow,1643
+IMA-CODEX-0380,380,Import and Publish Workflow,Test,answer key checks,Test answer key checks — Import and Publish Workflow,1645
+IMA-CODEX-0381,381,Import and Publish Workflow,Build,audio manifest import,Build audio manifest import — Import and Publish Workflow,1647
+IMA-CODEX-0382,382,Import and Publish Workflow,Audit,audio manifest import,Audit audio manifest import — Import and Publish Workflow,1646
+IMA-CODEX-0383,383,Import and Publish Workflow,Optimize,audio manifest import,Optimize audio manifest import — Import and Publish Workflow,1644
+IMA-CODEX-0384,384,Import and Publish Workflow,Test,audio manifest import,Test audio manifest import — Import and Publish Workflow,1646
+IMA-CODEX-0385,385,Import and Publish Workflow,Build,book content import,Build book content import — Import and Publish Workflow,1646
+IMA-CODEX-0386,386,Import and Publish Workflow,Audit,book content import,Audit book content import — Import and Publish Workflow,1645
+IMA-CODEX-0387,387,Import and Publish Workflow,Optimize,book content import,Optimize book content import — Import and Publish Workflow,1643
+IMA-CODEX-0388,388,Import and Publish Workflow,Test,book content import,Test book content import — Import and Publish Workflow,1645
+IMA-CODEX-0389,389,Import and Publish Workflow,Build,vocab import,Build vocab import — Import and Publish Workflow,1639
+IMA-CODEX-0390,390,Import and Publish Workflow,Audit,vocab import,Audit vocab import — Import and Publish Workflow,1638
+IMA-CODEX-0391,391,Import and Publish Workflow,Optimize,vocab import,Optimize vocab import — Import and Publish Workflow,1636
+IMA-CODEX-0392,392,Import and Publish Workflow,Test,vocab import,Test vocab import — Import and Publish Workflow,1638
+IMA-CODEX-0393,393,Import and Publish Workflow,Build,progress monitor,Build progress monitor — Import and Publish Workflow,1642
+IMA-CODEX-0394,394,Import and Publish Workflow,Audit,progress monitor,Audit progress monitor — Import and Publish Workflow,1641
+IMA-CODEX-0395,395,Import and Publish Workflow,Optimize,progress monitor,Optimize progress monitor — Import and Publish Workflow,1639
+IMA-CODEX-0396,396,Import and Publish Workflow,Test,progress monitor,Test progress monitor — Import and Publish Workflow,1641
+IMA-CODEX-0397,397,Import and Publish Workflow,Build,rollback import,Build rollback import — Import and Publish Workflow,1642
+IMA-CODEX-0398,398,Import and Publish Workflow,Audit,rollback import,Audit rollback import — Import and Publish Workflow,1641
+IMA-CODEX-0399,399,Import and Publish Workflow,Optimize,rollback import,Optimize rollback import — Import and Publish Workflow,1639
+IMA-CODEX-0400,400,Import and Publish Workflow,Test,rollback import,Test rollback import — Import and Publish Workflow,1641
+IMA-CODEX-0401,401,Reading Scoring,Build,answer normalisation,Build answer normalisation — Reading Scoring,1633
+IMA-CODEX-0402,402,Reading Scoring,Audit,answer normalisation,Audit answer normalisation — Reading Scoring,1632
+IMA-CODEX-0403,403,Reading Scoring,Optimize,answer normalisation,Optimize answer normalisation — Reading Scoring,1630
+IMA-CODEX-0404,404,Reading Scoring,Test,answer normalisation,Test answer normalisation — Reading Scoring,1632
+IMA-CODEX-0405,405,Reading Scoring,Build,word limit rules,Build word limit rules — Reading Scoring,1637
+IMA-CODEX-0406,406,Reading Scoring,Audit,word limit rules,Audit word limit rules — Reading Scoring,1636
+IMA-CODEX-0407,407,Reading Scoring,Optimize,word limit rules,Optimize word limit rules — Reading Scoring,1634
+IMA-CODEX-0408,408,Reading Scoring,Test,word limit rules,Test word limit rules — Reading Scoring,1636
+IMA-CODEX-0409,409,Reading Scoring,Build,T/F/NG logic,Build T/F/NG logic — Reading Scoring,1641
+IMA-CODEX-0410,410,Reading Scoring,Audit,T/F/NG logic,Audit T/F/NG logic — Reading Scoring,1640
+IMA-CODEX-0411,411,Reading Scoring,Optimize,T/F/NG logic,Optimize T/F/NG logic — Reading Scoring,1638
+IMA-CODEX-0412,412,Reading Scoring,Test,T/F/NG logic,Test T/F/NG logic — Reading Scoring,1640
+IMA-CODEX-0413,413,Reading Scoring,Build,Y/N/NG logic,Build Y/N/NG logic — Reading Scoring,1641
+IMA-CODEX-0414,414,Reading Scoring,Audit,Y/N/NG logic,Audit Y/N/NG logic — Reading Scoring,1640
+IMA-CODEX-0415,415,Reading Scoring,Optimize,Y/N/NG logic,Optimize Y/N/NG logic — Reading Scoring,1638
+IMA-CODEX-0416,416,Reading Scoring,Test,Y/N/NG logic,Test Y/N/NG logic — Reading Scoring,1640
+IMA-CODEX-0417,417,Reading Scoring,Build,multiple choice audit,Build multiple choice audit — Reading Scoring,1637
+IMA-CODEX-0418,418,Reading Scoring,Audit,multiple choice audit,Audit multiple choice audit — Reading Scoring,1636
+IMA-CODEX-0419,419,Reading Scoring,Optimize,multiple choice audit,Optimize multiple choice audit — Reading Scoring,1634
+IMA-CODEX-0420,420,Reading Scoring,Test,multiple choice audit,Test multiple choice audit — Reading Scoring,1636
+IMA-CODEX-0421,421,Reading Scoring,Build,matching headings,Build matching headings — Reading Scoring,1633
+IMA-CODEX-0422,422,Reading Scoring,Audit,matching headings,Audit matching headings — Reading Scoring,1632
+IMA-CODEX-0423,423,Reading Scoring,Optimize,matching headings,Optimize matching headings — Reading Scoring,1630
+IMA-CODEX-0424,424,Reading Scoring,Test,matching headings,Test matching headings — Reading Scoring,1632
+IMA-CODEX-0425,425,Reading Scoring,Build,matching information,Build matching information — Reading Scoring,1633
+IMA-CODEX-0426,426,Reading Scoring,Audit,matching information,Audit matching information — Reading Scoring,1632
+IMA-CODEX-0427,427,Reading Scoring,Optimize,matching information,Optimize matching information — Reading Scoring,1630
+IMA-CODEX-0428,428,Reading Scoring,Test,matching information,Test matching information — Reading Scoring,1632
+IMA-CODEX-0429,429,Reading Scoring,Build,sentence completion,Build sentence completion — Reading Scoring,1633
+IMA-CODEX-0430,430,Reading Scoring,Audit,sentence completion,Audit sentence completion — Reading Scoring,1632
+IMA-CODEX-0431,431,Reading Scoring,Optimize,sentence completion,Optimize sentence completion — Reading Scoring,1630
+IMA-CODEX-0432,432,Reading Scoring,Test,sentence completion,Test sentence completion — Reading Scoring,1632
+IMA-CODEX-0433,433,Reading Scoring,Build,summary completion,Build summary completion — Reading Scoring,1633
+IMA-CODEX-0434,434,Reading Scoring,Audit,summary completion,Audit summary completion — Reading Scoring,1632
+IMA-CODEX-0435,435,Reading Scoring,Optimize,summary completion,Optimize summary completion — Reading Scoring,1630
+IMA-CODEX-0436,436,Reading Scoring,Test,summary completion,Test summary completion — Reading Scoring,1632
+IMA-CODEX-0437,437,Reading Scoring,Build,table completion,Build table completion — Reading Scoring,1633
+IMA-CODEX-0438,438,Reading Scoring,Audit,table completion,Audit table completion — Reading Scoring,1632
+IMA-CODEX-0439,439,Reading Scoring,Optimize,table completion,Optimize table completion — Reading Scoring,1630
+IMA-CODEX-0440,440,Reading Scoring,Test,table completion,Test table completion — Reading Scoring,1632
+IMA-CODEX-0441,441,Reading Scoring,Build,evidence highlight,Build evidence highlight — Reading Scoring,1633
+IMA-CODEX-0442,442,Reading Scoring,Audit,evidence highlight,Audit evidence highlight — Reading Scoring,1632
+IMA-CODEX-0443,443,Reading Scoring,Optimize,evidence highlight,Optimize evidence highlight — Reading Scoring,1630
+IMA-CODEX-0444,444,Reading Scoring,Test,evidence highlight,Test evidence highlight — Reading Scoring,1632
+IMA-CODEX-0445,445,Reading Scoring,Build,paraphrase map,Build paraphrase map — Reading Scoring,1633
+IMA-CODEX-0446,446,Reading Scoring,Audit,paraphrase map,Audit paraphrase map — Reading Scoring,1632
+IMA-CODEX-0447,447,Reading Scoring,Optimize,paraphrase map,Optimize paraphrase map — Reading Scoring,1630
+IMA-CODEX-0448,448,Reading Scoring,Test,paraphrase map,Test paraphrase map — Reading Scoring,1632
+IMA-CODEX-0449,449,Reading Scoring,Build,distractor explanation,Build distractor explanation — Reading Scoring,1633
+IMA-CODEX-0450,450,Reading Scoring,Audit,distractor explanation,Audit distractor explanation — Reading Scoring,1632
+IMA-CODEX-0451,451,Reading Scoring,Optimize,distractor explanation,Optimize distractor explanation — Reading Scoring,1630
+IMA-CODEX-0452,452,Reading Scoring,Test,distractor explanation,Test distractor explanation — Reading Scoring,1632
+IMA-CODEX-0453,453,Reading Scoring,Build,difficulty calibration,Build difficulty calibration — Reading Scoring,1633
+IMA-CODEX-0454,454,Reading Scoring,Audit,difficulty calibration,Audit difficulty calibration — Reading Scoring,1632
+IMA-CODEX-0455,455,Reading Scoring,Optimize,difficulty calibration,Optimize difficulty calibration — Reading Scoring,1630
+IMA-CODEX-0456,456,Reading Scoring,Test,difficulty calibration,Test difficulty calibration — Reading Scoring,1632
+IMA-CODEX-0457,457,Reading Scoring,Build,question timing,Build question timing — Reading Scoring,1633
+IMA-CODEX-0458,458,Reading Scoring,Audit,question timing,Audit question timing — Reading Scoring,1632
+IMA-CODEX-0459,459,Reading Scoring,Optimize,question timing,Optimize question timing — Reading Scoring,1630
+IMA-CODEX-0460,460,Reading Scoring,Test,question timing,Test question timing — Reading Scoring,1632
+IMA-CODEX-0461,461,Reading Scoring,Build,review card,Build review card — Reading Scoring,1633
+IMA-CODEX-0462,462,Reading Scoring,Audit,review card,Audit review card — Reading Scoring,1632
+IMA-CODEX-0463,463,Reading Scoring,Optimize,review card,Optimize review card — Reading Scoring,1630
+IMA-CODEX-0464,464,Reading Scoring,Test,review card,Test review card — Reading Scoring,1632
+IMA-CODEX-0465,465,Reading Scoring,Build,mistake tags,Build mistake tags — Reading Scoring,1633
+IMA-CODEX-0466,466,Reading Scoring,Audit,mistake tags,Audit mistake tags — Reading Scoring,1632
+IMA-CODEX-0467,467,Reading Scoring,Optimize,mistake tags,Optimize mistake tags — Reading Scoring,1630
+IMA-CODEX-0468,468,Reading Scoring,Test,mistake tags,Test mistake tags — Reading Scoring,1632
+IMA-CODEX-0469,469,Reading Scoring,Build,band conversion,Build band conversion — Reading Scoring,1633
+IMA-CODEX-0470,470,Reading Scoring,Audit,band conversion,Audit band conversion — Reading Scoring,1632
+IMA-CODEX-0471,471,Reading Scoring,Optimize,band conversion,Optimize band conversion — Reading Scoring,1630
+IMA-CODEX-0472,472,Reading Scoring,Test,band conversion,Test band conversion — Reading Scoring,1632
+IMA-CODEX-0473,473,Reading Scoring,Build,regression tests,Build regression tests — Reading Scoring,1633
+IMA-CODEX-0474,474,Reading Scoring,Audit,regression tests,Audit regression tests — Reading Scoring,1632
+IMA-CODEX-0475,475,Reading Scoring,Optimize,regression tests,Optimize regression tests — Reading Scoring,1630
+IMA-CODEX-0476,476,Reading Scoring,Test,regression tests,Test regression tests — Reading Scoring,1632
+IMA-CODEX-0477,477,Reading Scoring,Build,teacher audit,Build teacher audit — Reading Scoring,1633
+IMA-CODEX-0478,478,Reading Scoring,Audit,teacher audit,Audit teacher audit — Reading Scoring,1632
+IMA-CODEX-0479,479,Reading Scoring,Optimize,teacher audit,Optimize teacher audit — Reading Scoring,1630
+IMA-CODEX-0480,480,Reading Scoring,Test,teacher audit,Test teacher audit — Reading Scoring,1632
+IMA-CODEX-0481,481,Listening Scoring,Build,audio answer matching,Build audio answer matching — Listening Scoring,1639
+IMA-CODEX-0482,482,Listening Scoring,Audit,audio answer matching,Audit audio answer matching — Listening Scoring,1638
+IMA-CODEX-0483,483,Listening Scoring,Optimize,audio answer matching,Optimize audio answer matching — Listening Scoring,1636
+IMA-CODEX-0484,484,Listening Scoring,Test,audio answer matching,Test audio answer matching — Listening Scoring,1638
+IMA-CODEX-0485,485,Listening Scoring,Build,spelling policy,Build spelling policy — Listening Scoring,1635
+IMA-CODEX-0486,486,Listening Scoring,Audit,spelling policy,Audit spelling policy — Listening Scoring,1634
+IMA-CODEX-0487,487,Listening Scoring,Optimize,spelling policy,Optimize spelling policy — Listening Scoring,1632
+IMA-CODEX-0488,488,Listening Scoring,Test,spelling policy,Test spelling policy — Listening Scoring,1634
+IMA-CODEX-0489,489,Listening Scoring,Build,plural singular,Build plural singular — Listening Scoring,1635
+IMA-CODEX-0490,490,Listening Scoring,Audit,plural singular,Audit plural singular — Listening Scoring,1634
+IMA-CODEX-0491,491,Listening Scoring,Optimize,plural singular,Optimize plural singular — Listening Scoring,1632
+IMA-CODEX-0492,492,Listening Scoring,Test,plural singular,Test plural singular — Listening Scoring,1634
+IMA-CODEX-0493,493,Listening Scoring,Build,number/date rules,Build number/date rules — Listening Scoring,1639
+IMA-CODEX-0494,494,Listening Scoring,Audit,number/date rules,Audit number/date rules — Listening Scoring,1638
+IMA-CODEX-0495,495,Listening Scoring,Optimize,number/date rules,Optimize number/date rules — Listening Scoring,1636
+IMA-CODEX-0496,496,Listening Scoring,Test,number/date rules,Test number/date rules — Listening Scoring,1638
+IMA-CODEX-0497,497,Listening Scoring,Build,name rules,Build name rules — Listening Scoring,1635
+IMA-CODEX-0498,498,Listening Scoring,Audit,name rules,Audit name rules — Listening Scoring,1634
+IMA-CODEX-0499,499,Listening Scoring,Optimize,name rules,Optimize name rules — Listening Scoring,1632
+IMA-CODEX-0500,500,Listening Scoring,Test,name rules,Test name rules — Listening Scoring,1634
+IMA-CODEX-0501,501,Listening Scoring,Build,unit rules,Build unit rules — Listening Scoring,1635
+IMA-CODEX-0502,502,Listening Scoring,Audit,unit rules,Audit unit rules — Listening Scoring,1634
+IMA-CODEX-0503,503,Listening Scoring,Optimize,unit rules,Optimize unit rules — Listening Scoring,1632
+IMA-CODEX-0504,504,Listening Scoring,Test,unit rules,Test unit rules — Listening Scoring,1634
+IMA-CODEX-0505,505,Listening Scoring,Build,transcript highlight,Build transcript highlight — Listening Scoring,1635
+IMA-CODEX-0506,506,Listening Scoring,Audit,transcript highlight,Audit transcript highlight — Listening Scoring,1634
+IMA-CODEX-0507,507,Listening Scoring,Optimize,transcript highlight,Optimize transcript highlight — Listening Scoring,1632
+IMA-CODEX-0508,508,Listening Scoring,Test,transcript highlight,Test transcript highlight — Listening Scoring,1634
+IMA-CODEX-0509,509,Listening Scoring,Build,timestamp evidence,Build timestamp evidence — Listening Scoring,1635
+IMA-CODEX-0510,510,Listening Scoring,Audit,timestamp evidence,Audit timestamp evidence — Listening Scoring,1634
+IMA-CODEX-0511,511,Listening Scoring,Optimize,timestamp evidence,Optimize timestamp evidence — Listening Scoring,1632
+IMA-CODEX-0512,512,Listening Scoring,Test,timestamp evidence,Test timestamp evidence — Listening Scoring,1634
+IMA-CODEX-0513,513,Listening Scoring,Build,distractor mapping,Build distractor mapping — Listening Scoring,1635
+IMA-CODEX-0514,514,Listening Scoring,Audit,distractor mapping,Audit distractor mapping — Listening Scoring,1634
+IMA-CODEX-0515,515,Listening Scoring,Optimize,distractor mapping,Optimize distractor mapping — Listening Scoring,1632
+IMA-CODEX-0516,516,Listening Scoring,Test,distractor mapping,Test distractor mapping — Listening Scoring,1634
+IMA-CODEX-0517,517,Listening Scoring,Build,speaker correction,Build speaker correction — Listening Scoring,1635
+IMA-CODEX-0518,518,Listening Scoring,Audit,speaker correction,Audit speaker correction — Listening Scoring,1634
+IMA-CODEX-0519,519,Listening Scoring,Optimize,speaker correction,Optimize speaker correction — Listening Scoring,1632
+IMA-CODEX-0520,520,Listening Scoring,Test,speaker correction,Test speaker correction — Listening Scoring,1634
+IMA-CODEX-0521,521,Listening Scoring,Build,map questions,Build map questions — Listening Scoring,1635
+IMA-CODEX-0522,522,Listening Scoring,Audit,map questions,Audit map questions — Listening Scoring,1634
+IMA-CODEX-0523,523,Listening Scoring,Optimize,map questions,Optimize map questions — Listening Scoring,1632
+IMA-CODEX-0524,524,Listening Scoring,Test,map questions,Test map questions — Listening Scoring,1634
+IMA-CODEX-0525,525,Listening Scoring,Build,form completion,Build form completion — Listening Scoring,1635
+IMA-CODEX-0526,526,Listening Scoring,Audit,form completion,Audit form completion — Listening Scoring,1634
+IMA-CODEX-0527,527,Listening Scoring,Optimize,form completion,Optimize form completion — Listening Scoring,1632
+IMA-CODEX-0528,528,Listening Scoring,Test,form completion,Test form completion — Listening Scoring,1634
+IMA-CODEX-0529,529,Listening Scoring,Build,note completion,Build note completion — Listening Scoring,1635
+IMA-CODEX-0530,530,Listening Scoring,Audit,note completion,Audit note completion — Listening Scoring,1634
+IMA-CODEX-0531,531,Listening Scoring,Optimize,note completion,Optimize note completion — Listening Scoring,1632
+IMA-CODEX-0532,532,Listening Scoring,Test,note completion,Test note completion — Listening Scoring,1634
+IMA-CODEX-0533,533,Listening Scoring,Build,table completion,Build table completion — Listening Scoring,1635
+IMA-CODEX-0534,534,Listening Scoring,Audit,table completion,Audit table completion — Listening Scoring,1634
+IMA-CODEX-0535,535,Listening Scoring,Optimize,table completion,Optimize table completion — Listening Scoring,1632
+IMA-CODEX-0536,536,Listening Scoring,Test,table completion,Test table completion — Listening Scoring,1634
+IMA-CODEX-0537,537,Listening Scoring,Build,replay segment,Build replay segment — Listening Scoring,1635
+IMA-CODEX-0538,538,Listening Scoring,Audit,replay segment,Audit replay segment — Listening Scoring,1634
+IMA-CODEX-0539,539,Listening Scoring,Optimize,replay segment,Optimize replay segment — Listening Scoring,1632
+IMA-CODEX-0540,540,Listening Scoring,Test,replay segment,Test replay segment — Listening Scoring,1634
+IMA-CODEX-0541,541,Listening Scoring,Build,vocab cards,Build vocab cards — Listening Scoring,1635
+IMA-CODEX-0542,542,Listening Scoring,Audit,vocab cards,Audit vocab cards — Listening Scoring,1634
+IMA-CODEX-0543,543,Listening Scoring,Optimize,vocab cards,Optimize vocab cards — Listening Scoring,1632
+IMA-CODEX-0544,544,Listening Scoring,Test,vocab cards,Test vocab cards — Listening Scoring,1634
+IMA-CODEX-0545,545,Listening Scoring,Build,pronunciation cards,Build pronunciation cards — Listening Scoring,1635
+IMA-CODEX-0546,546,Listening Scoring,Audit,pronunciation cards,Audit pronunciation cards — Listening Scoring,1634
+IMA-CODEX-0547,547,Listening Scoring,Optimize,pronunciation cards,Optimize pronunciation cards — Listening Scoring,1632
+IMA-CODEX-0548,548,Listening Scoring,Test,pronunciation cards,Test pronunciation cards — Listening Scoring,1634
+IMA-CODEX-0549,549,Listening Scoring,Build,audio QA,Build audio QA — Listening Scoring,1635
+IMA-CODEX-0550,550,Listening Scoring,Audit,audio QA,Audit audio QA — Listening Scoring,1634
+IMA-CODEX-0551,551,Listening Scoring,Optimize,audio QA,Optimize audio QA — Listening Scoring,1632
+IMA-CODEX-0552,552,Listening Scoring,Test,audio QA,Test audio QA — Listening Scoring,1634
+IMA-CODEX-0553,553,Listening Scoring,Build,band conversion,Build band conversion — Listening Scoring,1635
+IMA-CODEX-0554,554,Listening Scoring,Audit,band conversion,Audit band conversion — Listening Scoring,1634
+IMA-CODEX-0555,555,Listening Scoring,Optimize,band conversion,Optimize band conversion — Listening Scoring,1632
+IMA-CODEX-0556,556,Listening Scoring,Test,band conversion,Test band conversion — Listening Scoring,1634
+IMA-CODEX-0557,557,Listening Scoring,Build,listening regression tests,Build listening regression tests — Listening Scoring,1639
+IMA-CODEX-0558,558,Listening Scoring,Audit,listening regression tests,Audit listening regression tests — Listening Scoring,1638
+IMA-CODEX-0559,559,Listening Scoring,Optimize,listening regression tests,Optimize listening regression tests — Listening Scoring,1636
+IMA-CODEX-0560,560,Listening Scoring,Test,listening regression tests,Test listening regression tests — Listening Scoring,1638
+IMA-CODEX-0561,561,Writing Scoring,Build,Task 2 response,Build Task 2 response — Writing Scoring,1639
+IMA-CODEX-0562,562,Writing Scoring,Audit,Task 2 response,Audit Task 2 response — Writing Scoring,1638
+IMA-CODEX-0563,563,Writing Scoring,Optimize,Task 2 response,Optimize Task 2 response — Writing Scoring,1636
+IMA-CODEX-0564,564,Writing Scoring,Test,Task 2 response,Test Task 2 response — Writing Scoring,1638
+IMA-CODEX-0565,565,Writing Scoring,Build,Task 1 achievement,Build Task 1 achievement — Writing Scoring,1639
+IMA-CODEX-0566,566,Writing Scoring,Audit,Task 1 achievement,Audit Task 1 achievement — Writing Scoring,1638
+IMA-CODEX-0567,567,Writing Scoring,Optimize,Task 1 achievement,Optimize Task 1 achievement — Writing Scoring,1636
+IMA-CODEX-0568,568,Writing Scoring,Test,Task 1 achievement,Test Task 1 achievement — Writing Scoring,1638
+IMA-CODEX-0569,569,Writing Scoring,Build,GT letter tone,Build GT letter tone — Writing Scoring,1639
+IMA-CODEX-0570,570,Writing Scoring,Audit,GT letter tone,Audit GT letter tone — Writing Scoring,1638
+IMA-CODEX-0571,571,Writing Scoring,Optimize,GT letter tone,Optimize GT letter tone — Writing Scoring,1636
+IMA-CODEX-0572,572,Writing Scoring,Test,GT letter tone,Test GT letter tone — Writing Scoring,1638
+IMA-CODEX-0573,573,Writing Scoring,Build,coherence cohesion,Build coherence cohesion — Writing Scoring,1635
+IMA-CODEX-0574,574,Writing Scoring,Audit,coherence cohesion,Audit coherence cohesion — Writing Scoring,1634
+IMA-CODEX-0575,575,Writing Scoring,Optimize,coherence cohesion,Optimize coherence cohesion — Writing Scoring,1632
+IMA-CODEX-0576,576,Writing Scoring,Test,coherence cohesion,Test coherence cohesion — Writing Scoring,1634
+IMA-CODEX-0577,577,Writing Scoring,Build,lexical resource,Build lexical resource — Writing Scoring,1635
+IMA-CODEX-0578,578,Writing Scoring,Audit,lexical resource,Audit lexical resource — Writing Scoring,1634
+IMA-CODEX-0579,579,Writing Scoring,Optimize,lexical resource,Optimize lexical resource — Writing Scoring,1632
+IMA-CODEX-0580,580,Writing Scoring,Test,lexical resource,Test lexical resource — Writing Scoring,1634
+IMA-CODEX-0581,581,Writing Scoring,Build,grammar range accuracy,Build grammar range accuracy — Writing Scoring,1639
+IMA-CODEX-0582,582,Writing Scoring,Audit,grammar range accuracy,Audit grammar range accuracy — Writing Scoring,1638
+IMA-CODEX-0583,583,Writing Scoring,Optimize,grammar range accuracy,Optimize grammar range accuracy — Writing Scoring,1636
+IMA-CODEX-0584,584,Writing Scoring,Test,grammar range accuracy,Test grammar range accuracy — Writing Scoring,1638
+IMA-CODEX-0585,585,Writing Scoring,Build,off-topic detector,Build off-topic detector — Writing Scoring,1635
+IMA-CODEX-0586,586,Writing Scoring,Audit,off-topic detector,Audit off-topic detector — Writing Scoring,1634
+IMA-CODEX-0587,587,Writing Scoring,Optimize,off-topic detector,Optimize off-topic detector — Writing Scoring,1632
+IMA-CODEX-0588,588,Writing Scoring,Test,off-topic detector,Test off-topic detector — Writing Scoring,1634
+IMA-CODEX-0589,589,Writing Scoring,Build,idea development,Build idea development — Writing Scoring,1635
+IMA-CODEX-0590,590,Writing Scoring,Audit,idea development,Audit idea development — Writing Scoring,1634
+IMA-CODEX-0591,591,Writing Scoring,Optimize,idea development,Optimize idea development — Writing Scoring,1632
+IMA-CODEX-0592,592,Writing Scoring,Test,idea development,Test idea development — Writing Scoring,1634
+IMA-CODEX-0593,593,Writing Scoring,Build,paragraph logic,Build paragraph logic — Writing Scoring,1635
+IMA-CODEX-0594,594,Writing Scoring,Audit,paragraph logic,Audit paragraph logic — Writing Scoring,1634
+IMA-CODEX-0595,595,Writing Scoring,Optimize,paragraph logic,Optimize paragraph logic — Writing Scoring,1632
+IMA-CODEX-0596,596,Writing Scoring,Test,paragraph logic,Test paragraph logic — Writing Scoring,1634
+IMA-CODEX-0597,597,Writing Scoring,Build,word-level annotations,Build word-level annotations — Writing Scoring,1635
+IMA-CODEX-0598,598,Writing Scoring,Audit,word-level annotations,Audit word-level annotations — Writing Scoring,1634
+IMA-CODEX-0599,599,Writing Scoring,Optimize,word-level annotations,Optimize word-level annotations — Writing Scoring,1632
+IMA-CODEX-0600,600,Writing Scoring,Test,word-level annotations,Test word-level annotations — Writing Scoring,1634
+IMA-CODEX-0601,601,Writing Scoring,Build,sentence rewrites,Build sentence rewrites — Writing Scoring,1635
+IMA-CODEX-0602,602,Writing Scoring,Audit,sentence rewrites,Audit sentence rewrites — Writing Scoring,1634
+IMA-CODEX-0603,603,Writing Scoring,Optimize,sentence rewrites,Optimize sentence rewrites — Writing Scoring,1632
+IMA-CODEX-0604,604,Writing Scoring,Test,sentence rewrites,Test sentence rewrites — Writing Scoring,1634
+IMA-CODEX-0605,605,Writing Scoring,Build,band upgrade plan,Build band upgrade plan — Writing Scoring,1639
+IMA-CODEX-0606,606,Writing Scoring,Audit,band upgrade plan,Audit band upgrade plan — Writing Scoring,1638
+IMA-CODEX-0607,607,Writing Scoring,Optimize,band upgrade plan,Optimize band upgrade plan — Writing Scoring,1636
+IMA-CODEX-0608,608,Writing Scoring,Test,band upgrade plan,Test band upgrade plan — Writing Scoring,1638
+IMA-CODEX-0609,609,Writing Scoring,Build,model answer comparison,Build model answer comparison — Writing Scoring,1639
+IMA-CODEX-0610,610,Writing Scoring,Audit,model answer comparison,Audit model answer comparison — Writing Scoring,1638
+IMA-CODEX-0611,611,Writing Scoring,Optimize,model answer comparison,Optimize model answer comparison — Writing Scoring,1636
+IMA-CODEX-0612,612,Writing Scoring,Test,model answer comparison,Test model answer comparison — Writing Scoring,1638
+IMA-CODEX-0613,613,Writing Scoring,Build,template risk,Build template risk — Writing Scoring,1635
+IMA-CODEX-0614,614,Writing Scoring,Audit,template risk,Audit template risk — Writing Scoring,1634
+IMA-CODEX-0615,615,Writing Scoring,Optimize,template risk,Optimize template risk — Writing Scoring,1632
+IMA-CODEX-0616,616,Writing Scoring,Test,template risk,Test template risk — Writing Scoring,1634
+IMA-CODEX-0617,617,Writing Scoring,Build,prompt-copy detection,Build prompt-copy detection — Writing Scoring,1635
+IMA-CODEX-0618,618,Writing Scoring,Audit,prompt-copy detection,Audit prompt-copy detection — Writing Scoring,1634
+IMA-CODEX-0619,619,Writing Scoring,Optimize,prompt-copy detection,Optimize prompt-copy detection — Writing Scoring,1632
+IMA-CODEX-0620,620,Writing Scoring,Test,prompt-copy detection,Test prompt-copy detection — Writing Scoring,1634
+IMA-CODEX-0621,621,Writing Scoring,Build,teacher review,Build teacher review — Writing Scoring,1635
+IMA-CODEX-0622,622,Writing Scoring,Audit,teacher review,Audit teacher review — Writing Scoring,1634
+IMA-CODEX-0623,623,Writing Scoring,Optimize,teacher review,Optimize teacher review — Writing Scoring,1632
+IMA-CODEX-0624,624,Writing Scoring,Test,teacher review,Test teacher review — Writing Scoring,1634
+IMA-CODEX-0625,625,Writing Scoring,Build,criterion calibration,Build criterion calibration — Writing Scoring,1635
+IMA-CODEX-0626,626,Writing Scoring,Audit,criterion calibration,Audit criterion calibration — Writing Scoring,1634
+IMA-CODEX-0627,627,Writing Scoring,Optimize,criterion calibration,Optimize criterion calibration — Writing Scoring,1632
+IMA-CODEX-0628,628,Writing Scoring,Test,criterion calibration,Test criterion calibration — Writing Scoring,1634
+IMA-CODEX-0629,629,Writing Scoring,Build,confidence scoring,Build confidence scoring — Writing Scoring,1635
+IMA-CODEX-0630,630,Writing Scoring,Audit,confidence scoring,Audit confidence scoring — Writing Scoring,1634
+IMA-CODEX-0631,631,Writing Scoring,Optimize,confidence scoring,Optimize confidence scoring — Writing Scoring,1632
+IMA-CODEX-0632,632,Writing Scoring,Test,confidence scoring,Test confidence scoring — Writing Scoring,1634
+IMA-CODEX-0633,633,Writing Scoring,Build,rubric versioning,Build rubric versioning — Writing Scoring,1635
+IMA-CODEX-0634,634,Writing Scoring,Audit,rubric versioning,Audit rubric versioning — Writing Scoring,1634
+IMA-CODEX-0635,635,Writing Scoring,Optimize,rubric versioning,Optimize rubric versioning — Writing Scoring,1632
+IMA-CODEX-0636,636,Writing Scoring,Test,rubric versioning,Test rubric versioning — Writing Scoring,1634
+IMA-CODEX-0637,637,Writing Scoring,Build,writing tests,Build writing tests — Writing Scoring,1635
+IMA-CODEX-0638,638,Writing Scoring,Audit,writing tests,Audit writing tests — Writing Scoring,1634
+IMA-CODEX-0639,639,Writing Scoring,Optimize,writing tests,Optimize writing tests — Writing Scoring,1632
+IMA-CODEX-0640,640,Writing Scoring,Test,writing tests,Test writing tests — Writing Scoring,1634
+IMA-CODEX-0641,641,Speaking Scoring,Build,fluency metrics,Build fluency metrics — Speaking Scoring,1633
+IMA-CODEX-0642,642,Speaking Scoring,Audit,fluency metrics,Audit fluency metrics — Speaking Scoring,1632
+IMA-CODEX-0643,643,Speaking Scoring,Optimize,fluency metrics,Optimize fluency metrics — Speaking Scoring,1630
+IMA-CODEX-0644,644,Speaking Scoring,Test,fluency metrics,Test fluency metrics — Speaking Scoring,1632
+IMA-CODEX-0645,645,Speaking Scoring,Build,coherence analysis,Build coherence analysis — Speaking Scoring,1633
+IMA-CODEX-0646,646,Speaking Scoring,Audit,coherence analysis,Audit coherence analysis — Speaking Scoring,1632
+IMA-CODEX-0647,647,Speaking Scoring,Optimize,coherence analysis,Optimize coherence analysis — Speaking Scoring,1630
+IMA-CODEX-0648,648,Speaking Scoring,Test,coherence analysis,Test coherence analysis — Speaking Scoring,1632
+IMA-CODEX-0649,649,Speaking Scoring,Build,lexical range,Build lexical range — Speaking Scoring,1633
+IMA-CODEX-0650,650,Speaking Scoring,Audit,lexical range,Audit lexical range — Speaking Scoring,1632
+IMA-CODEX-0651,651,Speaking Scoring,Optimize,lexical range,Optimize lexical range — Speaking Scoring,1630
+IMA-CODEX-0652,652,Speaking Scoring,Test,lexical range,Test lexical range — Speaking Scoring,1632
+IMA-CODEX-0653,653,Speaking Scoring,Build,grammar control,Build grammar control — Speaking Scoring,1633
+IMA-CODEX-0654,654,Speaking Scoring,Audit,grammar control,Audit grammar control — Speaking Scoring,1632
+IMA-CODEX-0655,655,Speaking Scoring,Optimize,grammar control,Optimize grammar control — Speaking Scoring,1630
+IMA-CODEX-0656,656,Speaking Scoring,Test,grammar control,Test grammar control — Speaking Scoring,1632
+IMA-CODEX-0657,657,Speaking Scoring,Build,pronunciation score,Build pronunciation score — Speaking Scoring,1633
+IMA-CODEX-0658,658,Speaking Scoring,Audit,pronunciation score,Audit pronunciation score — Speaking Scoring,1632
+IMA-CODEX-0659,659,Speaking Scoring,Optimize,pronunciation score,Optimize pronunciation score — Speaking Scoring,1630
+IMA-CODEX-0660,660,Speaking Scoring,Test,pronunciation score,Test pronunciation score — Speaking Scoring,1632
+IMA-CODEX-0661,661,Speaking Scoring,Build,audio quality confidence,Build audio quality confidence — Speaking Scoring,1639
+IMA-CODEX-0662,662,Speaking Scoring,Audit,audio quality confidence,Audit audio quality confidence — Speaking Scoring,1638
+IMA-CODEX-0663,663,Speaking Scoring,Optimize,audio quality confidence,Optimize audio quality confidence — Speaking Scoring,1636
+IMA-CODEX-0664,664,Speaking Scoring,Test,audio quality confidence,Test audio quality confidence — Speaking Scoring,1638
+IMA-CODEX-0665,665,Speaking Scoring,Build,pause/filler map,Build pause/filler map — Speaking Scoring,1637
+IMA-CODEX-0666,666,Speaking Scoring,Audit,pause/filler map,Audit pause/filler map — Speaking Scoring,1636
+IMA-CODEX-0667,667,Speaking Scoring,Optimize,pause/filler map,Optimize pause/filler map — Speaking Scoring,1634
+IMA-CODEX-0668,668,Speaking Scoring,Test,pause/filler map,Test pause/filler map — Speaking Scoring,1636
+IMA-CODEX-0669,669,Speaking Scoring,Build,Part 1 relevance,Build Part 1 relevance — Speaking Scoring,1637
+IMA-CODEX-0670,670,Speaking Scoring,Audit,Part 1 relevance,Audit Part 1 relevance — Speaking Scoring,1636
+IMA-CODEX-0671,671,Speaking Scoring,Optimize,Part 1 relevance,Optimize Part 1 relevance — Speaking Scoring,1634
+IMA-CODEX-0672,672,Speaking Scoring,Test,Part 1 relevance,Test Part 1 relevance — Speaking Scoring,1636
+IMA-CODEX-0673,673,Speaking Scoring,Build,Part 2 cue coverage,Build Part 2 cue coverage — Speaking Scoring,1641
+IMA-CODEX-0674,674,Speaking Scoring,Audit,Part 2 cue coverage,Audit Part 2 cue coverage — Speaking Scoring,1640
+IMA-CODEX-0675,675,Speaking Scoring,Optimize,Part 2 cue coverage,Optimize Part 2 cue coverage — Speaking Scoring,1638
+IMA-CODEX-0676,676,Speaking Scoring,Test,Part 2 cue coverage,Test Part 2 cue coverage — Speaking Scoring,1640
+IMA-CODEX-0677,677,Speaking Scoring,Build,Part 3 depth,Build Part 3 depth — Speaking Scoring,1637
+IMA-CODEX-0678,678,Speaking Scoring,Audit,Part 3 depth,Audit Part 3 depth — Speaking Scoring,1636
+IMA-CODEX-0679,679,Speaking Scoring,Optimize,Part 3 depth,Optimize Part 3 depth — Speaking Scoring,1634
+IMA-CODEX-0680,680,Speaking Scoring,Test,Part 3 depth,Test Part 3 depth — Speaking Scoring,1636
+IMA-CODEX-0681,681,Speaking Scoring,Build,transcript confidence,Build transcript confidence — Speaking Scoring,1633
+IMA-CODEX-0682,682,Speaking Scoring,Audit,transcript confidence,Audit transcript confidence — Speaking Scoring,1632
+IMA-CODEX-0683,683,Speaking Scoring,Optimize,transcript confidence,Optimize transcript confidence — Speaking Scoring,1630
+IMA-CODEX-0684,684,Speaking Scoring,Test,transcript confidence,Test transcript confidence — Speaking Scoring,1632
+IMA-CODEX-0685,685,Speaking Scoring,Build,word timestamps,Build word timestamps — Speaking Scoring,1633
+IMA-CODEX-0686,686,Speaking Scoring,Audit,word timestamps,Audit word timestamps — Speaking Scoring,1632
+IMA-CODEX-0687,687,Speaking Scoring,Optimize,word timestamps,Optimize word timestamps — Speaking Scoring,1630
+IMA-CODEX-0688,688,Speaking Scoring,Test,word timestamps,Test word timestamps — Speaking Scoring,1632
+IMA-CODEX-0689,689,Speaking Scoring,Build,pronunciation cards,Build pronunciation cards — Speaking Scoring,1633
+IMA-CODEX-0690,690,Speaking Scoring,Audit,pronunciation cards,Audit pronunciation cards — Speaking Scoring,1632
+IMA-CODEX-0691,691,Speaking Scoring,Optimize,pronunciation cards,Optimize pronunciation cards — Speaking Scoring,1630
+IMA-CODEX-0692,692,Speaking Scoring,Test,pronunciation cards,Test pronunciation cards — Speaking Scoring,1632
+IMA-CODEX-0693,693,Speaking Scoring,Build,model answer comparison,Build model answer comparison — Speaking Scoring,1637
+IMA-CODEX-0694,694,Speaking Scoring,Audit,model answer comparison,Audit model answer comparison — Speaking Scoring,1636
+IMA-CODEX-0695,695,Speaking Scoring,Optimize,model answer comparison,Optimize model answer comparison — Speaking Scoring,1634
+IMA-CODEX-0696,696,Speaking Scoring,Test,model answer comparison,Test model answer comparison — Speaking Scoring,1636
+IMA-CODEX-0697,697,Speaking Scoring,Build,teacher review,Build teacher review — Speaking Scoring,1633
+IMA-CODEX-0698,698,Speaking Scoring,Audit,teacher review,Audit teacher review — Speaking Scoring,1632
+IMA-CODEX-0699,699,Speaking Scoring,Optimize,teacher review,Optimize teacher review — Speaking Scoring,1630
+IMA-CODEX-0700,700,Speaking Scoring,Test,teacher review,Test teacher review — Speaking Scoring,1632
+IMA-CODEX-0701,701,Speaking Scoring,Build,criterion calibration,Build criterion calibration — Speaking Scoring,1633
+IMA-CODEX-0702,702,Speaking Scoring,Audit,criterion calibration,Audit criterion calibration — Speaking Scoring,1632
+IMA-CODEX-0703,703,Speaking Scoring,Optimize,criterion calibration,Optimize criterion calibration — Speaking Scoring,1630
+IMA-CODEX-0704,704,Speaking Scoring,Test,criterion calibration,Test criterion calibration — Speaking Scoring,1632
+IMA-CODEX-0705,705,Speaking Scoring,Build,engine versioning,Build engine versioning — Speaking Scoring,1633
+IMA-CODEX-0706,706,Speaking Scoring,Audit,engine versioning,Audit engine versioning — Speaking Scoring,1632
+IMA-CODEX-0707,707,Speaking Scoring,Optimize,engine versioning,Optimize engine versioning — Speaking Scoring,1630
+IMA-CODEX-0708,708,Speaking Scoring,Test,engine versioning,Test engine versioning — Speaking Scoring,1632
+IMA-CODEX-0709,709,Speaking Scoring,Build,speaking tests,Build speaking tests — Speaking Scoring,1633
+IMA-CODEX-0710,710,Speaking Scoring,Audit,speaking tests,Audit speaking tests — Speaking Scoring,1632
+IMA-CODEX-0711,711,Speaking Scoring,Optimize,speaking tests,Optimize speaking tests — Speaking Scoring,1630
+IMA-CODEX-0712,712,Speaking Scoring,Test,speaking tests,Test speaking tests — Speaking Scoring,1632
+IMA-CODEX-0713,713,Speaking Scoring,Build,signed audio access,Build signed audio access — Speaking Scoring,1639
+IMA-CODEX-0714,714,Speaking Scoring,Audit,signed audio access,Audit signed audio access — Speaking Scoring,1638
+IMA-CODEX-0715,715,Speaking Scoring,Optimize,signed audio access,Optimize signed audio access — Speaking Scoring,1636
+IMA-CODEX-0716,716,Speaking Scoring,Test,signed audio access,Test signed audio access — Speaking Scoring,1638
+IMA-CODEX-0717,717,Speaking Scoring,Build,feedback release,Build feedback release — Speaking Scoring,1633
+IMA-CODEX-0718,718,Speaking Scoring,Audit,feedback release,Audit feedback release — Speaking Scoring,1632
+IMA-CODEX-0719,719,Speaking Scoring,Optimize,feedback release,Optimize feedback release — Speaking Scoring,1630
+IMA-CODEX-0720,720,Speaking Scoring,Test,feedback release,Test feedback release — Speaking Scoring,1632
+IMA-CODEX-0721,721,Audio Rendering,Build,TTS rendering,Build TTS rendering — Audio Rendering,1635
+IMA-CODEX-0722,722,Audio Rendering,Audit,TTS rendering,Audit TTS rendering — Audio Rendering,1634
+IMA-CODEX-0723,723,Audio Rendering,Optimize,TTS rendering,Optimize TTS rendering — Audio Rendering,1632
+IMA-CODEX-0724,724,Audio Rendering,Test,TTS rendering,Test TTS rendering — Audio Rendering,1634
+IMA-CODEX-0725,725,Audio Rendering,Build,voice profiles,Build voice profiles — Audio Rendering,1635
+IMA-CODEX-0726,726,Audio Rendering,Audit,voice profiles,Audit voice profiles — Audio Rendering,1634
+IMA-CODEX-0727,727,Audio Rendering,Optimize,voice profiles,Optimize voice profiles — Audio Rendering,1632
+IMA-CODEX-0728,728,Audio Rendering,Test,voice profiles,Test voice profiles — Audio Rendering,1634
+IMA-CODEX-0729,729,Audio Rendering,Build,accent variation,Build accent variation — Audio Rendering,1635
+IMA-CODEX-0730,730,Audio Rendering,Audit,accent variation,Audit accent variation — Audio Rendering,1634
+IMA-CODEX-0731,731,Audio Rendering,Optimize,accent variation,Optimize accent variation — Audio Rendering,1632
+IMA-CODEX-0732,732,Audio Rendering,Test,accent variation,Test accent variation — Audio Rendering,1634
+IMA-CODEX-0733,733,Audio Rendering,Build,speed variation,Build speed variation — Audio Rendering,1635
+IMA-CODEX-0734,734,Audio Rendering,Audit,speed variation,Audit speed variation — Audio Rendering,1634
+IMA-CODEX-0735,735,Audio Rendering,Optimize,speed variation,Optimize speed variation — Audio Rendering,1632
+IMA-CODEX-0736,736,Audio Rendering,Test,speed variation,Test speed variation — Audio Rendering,1634
+IMA-CODEX-0737,737,Audio Rendering,Build,listening sections,Build listening sections — Audio Rendering,1635
+IMA-CODEX-0738,738,Audio Rendering,Audit,listening sections,Audit listening sections — Audio Rendering,1634
+IMA-CODEX-0739,739,Audio Rendering,Optimize,listening sections,Optimize listening sections — Audio Rendering,1632
+IMA-CODEX-0740,740,Audio Rendering,Test,listening sections,Test listening sections — Audio Rendering,1634
+IMA-CODEX-0741,741,Audio Rendering,Build,question clips,Build question clips — Audio Rendering,1635
+IMA-CODEX-0742,742,Audio Rendering,Audit,question clips,Audit question clips — Audio Rendering,1634
+IMA-CODEX-0743,743,Audio Rendering,Optimize,question clips,Optimize question clips — Audio Rendering,1632
+IMA-CODEX-0744,744,Audio Rendering,Test,question clips,Test question clips — Audio Rendering,1634
+IMA-CODEX-0745,745,Audio Rendering,Build,answer audio,Build answer audio — Audio Rendering,1635
+IMA-CODEX-0746,746,Audio Rendering,Audit,answer audio,Audit answer audio — Audio Rendering,1634
+IMA-CODEX-0747,747,Audio Rendering,Optimize,answer audio,Optimize answer audio — Audio Rendering,1632
+IMA-CODEX-0748,748,Audio Rendering,Test,answer audio,Test answer audio — Audio Rendering,1634
+IMA-CODEX-0749,749,Audio Rendering,Build,explanation audio,Build explanation audio — Audio Rendering,1635
+IMA-CODEX-0750,750,Audio Rendering,Audit,explanation audio,Audit explanation audio — Audio Rendering,1634
+IMA-CODEX-0751,751,Audio Rendering,Optimize,explanation audio,Optimize explanation audio — Audio Rendering,1632
+IMA-CODEX-0752,752,Audio Rendering,Test,explanation audio,Test explanation audio — Audio Rendering,1634
+IMA-CODEX-0753,753,Audio Rendering,Build,vocab pronunciation,Build vocab pronunciation — Audio Rendering,1635
+IMA-CODEX-0754,754,Audio Rendering,Audit,vocab pronunciation,Audit vocab pronunciation — Audio Rendering,1634
+IMA-CODEX-0755,755,Audio Rendering,Optimize,vocab pronunciation,Optimize vocab pronunciation — Audio Rendering,1632
+IMA-CODEX-0756,756,Audio Rendering,Test,vocab pronunciation,Test vocab pronunciation — Audio Rendering,1634
+IMA-CODEX-0757,757,Audio Rendering,Build,speaking prompts,Build speaking prompts — Audio Rendering,1635
+IMA-CODEX-0758,758,Audio Rendering,Audit,speaking prompts,Audit speaking prompts — Audio Rendering,1634
+IMA-CODEX-0759,759,Audio Rendering,Optimize,speaking prompts,Optimize speaking prompts — Audio Rendering,1632
+IMA-CODEX-0760,760,Audio Rendering,Test,speaking prompts,Test speaking prompts — Audio Rendering,1634
+IMA-CODEX-0761,761,Audio Rendering,Build,writing prompt audio,Build writing prompt audio — Audio Rendering,1639
+IMA-CODEX-0762,762,Audio Rendering,Audit,writing prompt audio,Audit writing prompt audio — Audio Rendering,1638
+IMA-CODEX-0763,763,Audio Rendering,Optimize,writing prompt audio,Optimize writing prompt audio — Audio Rendering,1636
+IMA-CODEX-0764,764,Audio Rendering,Test,writing prompt audio,Test writing prompt audio — Audio Rendering,1638
+IMA-CODEX-0765,765,Audio Rendering,Build,reading passage audio,Build reading passage audio — Audio Rendering,1639
+IMA-CODEX-0766,766,Audio Rendering,Audit,reading passage audio,Audit reading passage audio — Audio Rendering,1638
+IMA-CODEX-0767,767,Audio Rendering,Optimize,reading passage audio,Optimize reading passage audio — Audio Rendering,1636
+IMA-CODEX-0768,768,Audio Rendering,Test,reading passage audio,Test reading passage audio — Audio Rendering,1638
+IMA-CODEX-0769,769,Audio Rendering,Build,timestamp alignment,Build timestamp alignment — Audio Rendering,1635
+IMA-CODEX-0770,770,Audio Rendering,Audit,timestamp alignment,Audit timestamp alignment — Audio Rendering,1634
+IMA-CODEX-0771,771,Audio Rendering,Optimize,timestamp alignment,Optimize timestamp alignment — Audio Rendering,1632
+IMA-CODEX-0772,772,Audio Rendering,Test,timestamp alignment,Test timestamp alignment — Audio Rendering,1634
+IMA-CODEX-0773,773,Audio Rendering,Build,audio manifest,Build audio manifest — Audio Rendering,1635
+IMA-CODEX-0774,774,Audio Rendering,Audit,audio manifest,Audit audio manifest — Audio Rendering,1634
+IMA-CODEX-0775,775,Audio Rendering,Optimize,audio manifest,Optimize audio manifest — Audio Rendering,1632
+IMA-CODEX-0776,776,Audio Rendering,Test,audio manifest,Test audio manifest — Audio Rendering,1634
+IMA-CODEX-0777,777,Audio Rendering,Build,storage paths,Build storage paths — Audio Rendering,1635
+IMA-CODEX-0778,778,Audio Rendering,Audit,storage paths,Audit storage paths — Audio Rendering,1634
+IMA-CODEX-0779,779,Audio Rendering,Optimize,storage paths,Optimize storage paths — Audio Rendering,1632
+IMA-CODEX-0780,780,Audio Rendering,Test,storage paths,Test storage paths — Audio Rendering,1634
+IMA-CODEX-0781,781,Audio Rendering,Build,compression,Build compression — Audio Rendering,1631
+IMA-CODEX-0782,782,Audio Rendering,Audit,compression,Audit compression — Audio Rendering,1630
+IMA-CODEX-0783,783,Audio Rendering,Optimize,compression,Optimize compression — Audio Rendering,1628
+IMA-CODEX-0784,784,Audio Rendering,Test,compression,Test compression — Audio Rendering,1630
+IMA-CODEX-0785,785,Audio Rendering,Build,render queue,Build render queue — Audio Rendering,1635
+IMA-CODEX-0786,786,Audio Rendering,Audit,render queue,Audit render queue — Audio Rendering,1634
+IMA-CODEX-0787,787,Audio Rendering,Optimize,render queue,Optimize render queue — Audio Rendering,1632
+IMA-CODEX-0788,788,Audio Rendering,Test,render queue,Test render queue — Audio Rendering,1634
+IMA-CODEX-0789,789,Audio Rendering,Build,QA dashboard,Build QA dashboard — Audio Rendering,1635
+IMA-CODEX-0790,790,Audio Rendering,Audit,QA dashboard,Audit QA dashboard — Audio Rendering,1634
+IMA-CODEX-0791,791,Audio Rendering,Optimize,QA dashboard,Optimize QA dashboard — Audio Rendering,1632
+IMA-CODEX-0792,792,Audio Rendering,Test,QA dashboard,Test QA dashboard — Audio Rendering,1634
+IMA-CODEX-0793,793,Audio Rendering,Build,human voice replacement,Build human voice replacement — Audio Rendering,1639
+IMA-CODEX-0794,794,Audio Rendering,Audit,human voice replacement,Audit human voice replacement — Audio Rendering,1638
+IMA-CODEX-0795,795,Audio Rendering,Optimize,human voice replacement,Optimize human voice replacement — Audio Rendering,1636
+IMA-CODEX-0796,796,Audio Rendering,Test,human voice replacement,Test human voice replacement — Audio Rendering,1638
+IMA-CODEX-0797,797,Audio Rendering,Build,publish gate,Build publish gate — Audio Rendering,1635
+IMA-CODEX-0798,798,Audio Rendering,Audit,publish gate,Audit publish gate — Audio Rendering,1634
+IMA-CODEX-0799,799,Audio Rendering,Optimize,publish gate,Optimize publish gate — Audio Rendering,1632
+IMA-CODEX-0800,800,Audio Rendering,Test,publish gate,Test publish gate — Audio Rendering,1634
+IMA-CODEX-0801,801,Vocabulary System,Build,vocab seed import,Build vocab seed import — Vocabulary System,1635
+IMA-CODEX-0802,802,Vocabulary System,Audit,vocab seed import,Audit vocab seed import — Vocabulary System,1634
+IMA-CODEX-0803,803,Vocabulary System,Optimize,vocab seed import,Optimize vocab seed import — Vocabulary System,1632
+IMA-CODEX-0804,804,Vocabulary System,Test,vocab seed import,Test vocab seed import — Vocabulary System,1634
+IMA-CODEX-0805,805,Vocabulary System,Build,part of speech,Build part of speech — Vocabulary System,1635
+IMA-CODEX-0806,806,Vocabulary System,Audit,part of speech,Audit part of speech — Vocabulary System,1634
+IMA-CODEX-0807,807,Vocabulary System,Optimize,part of speech,Optimize part of speech — Vocabulary System,1632
+IMA-CODEX-0808,808,Vocabulary System,Test,part of speech,Test part of speech — Vocabulary System,1634
+IMA-CODEX-0809,809,Vocabulary System,Build,Vietnamese meaning,Build Vietnamese meaning — Vocabulary System,1631
+IMA-CODEX-0810,810,Vocabulary System,Audit,Vietnamese meaning,Audit Vietnamese meaning — Vocabulary System,1630
+IMA-CODEX-0811,811,Vocabulary System,Optimize,Vietnamese meaning,Optimize Vietnamese meaning — Vocabulary System,1628
+IMA-CODEX-0812,812,Vocabulary System,Test,Vietnamese meaning,Test Vietnamese meaning — Vocabulary System,1630
+IMA-CODEX-0813,813,Vocabulary System,Build,English definition,Build English definition — Vocabulary System,1631
+IMA-CODEX-0814,814,Vocabulary System,Audit,English definition,Audit English definition — Vocabulary System,1630
+IMA-CODEX-0815,815,Vocabulary System,Optimize,English definition,Optimize English definition — Vocabulary System,1628
+IMA-CODEX-0816,816,Vocabulary System,Test,English definition,Test English definition — Vocabulary System,1630
+IMA-CODEX-0817,817,Vocabulary System,Build,IPA stress,Build IPA stress — Vocabulary System,1631
+IMA-CODEX-0818,818,Vocabulary System,Audit,IPA stress,Audit IPA stress — Vocabulary System,1630
+IMA-CODEX-0819,819,Vocabulary System,Optimize,IPA stress,Optimize IPA stress — Vocabulary System,1628
+IMA-CODEX-0820,820,Vocabulary System,Test,IPA stress,Test IPA stress — Vocabulary System,1630
+IMA-CODEX-0821,821,Vocabulary System,Build,collocations,Build collocations — Vocabulary System,1627
+IMA-CODEX-0822,822,Vocabulary System,Audit,collocations,Audit collocations — Vocabulary System,1626
+IMA-CODEX-0823,823,Vocabulary System,Optimize,collocations,Optimize collocations — Vocabulary System,1624
+IMA-CODEX-0824,824,Vocabulary System,Test,collocations,Test collocations — Vocabulary System,1626
+IMA-CODEX-0825,825,Vocabulary System,Build,synonyms antonyms,Build synonyms antonyms — Vocabulary System,1631
+IMA-CODEX-0826,826,Vocabulary System,Audit,synonyms antonyms,Audit synonyms antonyms — Vocabulary System,1630
+IMA-CODEX-0827,827,Vocabulary System,Optimize,synonyms antonyms,Optimize synonyms antonyms — Vocabulary System,1628
+IMA-CODEX-0828,828,Vocabulary System,Test,synonyms antonyms,Test synonyms antonyms — Vocabulary System,1630
+IMA-CODEX-0829,829,Vocabulary System,Build,word family,Build word family — Vocabulary System,1631
+IMA-CODEX-0830,830,Vocabulary System,Audit,word family,Audit word family — Vocabulary System,1630
+IMA-CODEX-0831,831,Vocabulary System,Optimize,word family,Optimize word family — Vocabulary System,1628
+IMA-CODEX-0832,832,Vocabulary System,Test,word family,Test word family — Vocabulary System,1630
+IMA-CODEX-0833,833,Vocabulary System,Build,topic clusters,Build topic clusters — Vocabulary System,1631
+IMA-CODEX-0834,834,Vocabulary System,Audit,topic clusters,Audit topic clusters — Vocabulary System,1630
+IMA-CODEX-0835,835,Vocabulary System,Optimize,topic clusters,Optimize topic clusters — Vocabulary System,1628
+IMA-CODEX-0836,836,Vocabulary System,Test,topic clusters,Test topic clusters — Vocabulary System,1630
+IMA-CODEX-0837,837,Vocabulary System,Build,SRS review,Build SRS review — Vocabulary System,1631
+IMA-CODEX-0838,838,Vocabulary System,Audit,SRS review,Audit SRS review — Vocabulary System,1630
+IMA-CODEX-0839,839,Vocabulary System,Optimize,SRS review,Optimize SRS review — Vocabulary System,1628
+IMA-CODEX-0840,840,Vocabulary System,Test,SRS review,Test SRS review — Vocabulary System,1630
+IMA-CODEX-0841,841,Vocabulary System,Build,vocab games,Build vocab games — Vocabulary System,1631
+IMA-CODEX-0842,842,Vocabulary System,Audit,vocab games,Audit vocab games — Vocabulary System,1630
+IMA-CODEX-0843,843,Vocabulary System,Optimize,vocab games,Optimize vocab games — Vocabulary System,1628
+IMA-CODEX-0844,844,Vocabulary System,Test,vocab games,Test vocab games — Vocabulary System,1630
+IMA-CODEX-0845,845,Vocabulary System,Build,active vocabulary,Build active vocabulary — Vocabulary System,1631
+IMA-CODEX-0846,846,Vocabulary System,Audit,active vocabulary,Audit active vocabulary — Vocabulary System,1630
+IMA-CODEX-0847,847,Vocabulary System,Optimize,active vocabulary,Optimize active vocabulary — Vocabulary System,1628
+IMA-CODEX-0848,848,Vocabulary System,Test,active vocabulary,Test active vocabulary — Vocabulary System,1630
+IMA-CODEX-0849,849,Vocabulary System,Build,writing usage,Build writing usage — Vocabulary System,1631
+IMA-CODEX-0850,850,Vocabulary System,Audit,writing usage,Audit writing usage — Vocabulary System,1630
+IMA-CODEX-0851,851,Vocabulary System,Optimize,writing usage,Optimize writing usage — Vocabulary System,1628
+IMA-CODEX-0852,852,Vocabulary System,Test,writing usage,Test writing usage — Vocabulary System,1630
+IMA-CODEX-0853,853,Vocabulary System,Build,speaking usage,Build speaking usage — Vocabulary System,1631
+IMA-CODEX-0854,854,Vocabulary System,Audit,speaking usage,Audit speaking usage — Vocabulary System,1630
+IMA-CODEX-0855,855,Vocabulary System,Optimize,speaking usage,Optimize speaking usage — Vocabulary System,1628
+IMA-CODEX-0856,856,Vocabulary System,Test,speaking usage,Test speaking usage — Vocabulary System,1630
+IMA-CODEX-0857,857,Vocabulary System,Build,mistake tracking,Build mistake tracking — Vocabulary System,1631
+IMA-CODEX-0858,858,Vocabulary System,Audit,mistake tracking,Audit mistake tracking — Vocabulary System,1630
+IMA-CODEX-0859,859,Vocabulary System,Optimize,mistake tracking,Optimize mistake tracking — Vocabulary System,1628
+IMA-CODEX-0860,860,Vocabulary System,Test,mistake tracking,Test mistake tracking — Vocabulary System,1630
+IMA-CODEX-0861,861,Vocabulary System,Build,knowledge graph,Build knowledge graph — Vocabulary System,1631
+IMA-CODEX-0862,862,Vocabulary System,Audit,knowledge graph,Audit knowledge graph — Vocabulary System,1630
+IMA-CODEX-0863,863,Vocabulary System,Optimize,knowledge graph,Optimize knowledge graph — Vocabulary System,1628
+IMA-CODEX-0864,864,Vocabulary System,Test,knowledge graph,Test knowledge graph — Vocabulary System,1630
+IMA-CODEX-0865,865,Vocabulary System,Build,recommendation,Build recommendation — Vocabulary System,1627
+IMA-CODEX-0866,866,Vocabulary System,Audit,recommendation,Audit recommendation — Vocabulary System,1626
+IMA-CODEX-0867,867,Vocabulary System,Optimize,recommendation,Optimize recommendation — Vocabulary System,1624
+IMA-CODEX-0868,868,Vocabulary System,Test,recommendation,Test recommendation — Vocabulary System,1626
+IMA-CODEX-0869,869,Vocabulary System,Build,audio pronunciation,Build audio pronunciation — Vocabulary System,1635
+IMA-CODEX-0870,870,Vocabulary System,Audit,audio pronunciation,Audit audio pronunciation — Vocabulary System,1634
+IMA-CODEX-0871,871,Vocabulary System,Optimize,audio pronunciation,Optimize audio pronunciation — Vocabulary System,1632
+IMA-CODEX-0872,872,Vocabulary System,Test,audio pronunciation,Test audio pronunciation — Vocabulary System,1634
+IMA-CODEX-0873,873,Vocabulary System,Build,vocab analytics,Build vocab analytics — Vocabulary System,1631
+IMA-CODEX-0874,874,Vocabulary System,Audit,vocab analytics,Audit vocab analytics — Vocabulary System,1630
+IMA-CODEX-0875,875,Vocabulary System,Optimize,vocab analytics,Optimize vocab analytics — Vocabulary System,1628
+IMA-CODEX-0876,876,Vocabulary System,Test,vocab analytics,Test vocab analytics — Vocabulary System,1630
+IMA-CODEX-0877,877,Vocabulary System,Build,teacher review,Build teacher review — Vocabulary System,1631
+IMA-CODEX-0878,878,Vocabulary System,Audit,teacher review,Audit teacher review — Vocabulary System,1630
+IMA-CODEX-0879,879,Vocabulary System,Optimize,teacher review,Optimize teacher review — Vocabulary System,1628
+IMA-CODEX-0880,880,Vocabulary System,Test,teacher review,Test teacher review — Vocabulary System,1630
+IMA-CODEX-0881,881,Placement and Study Plan,Build,onboarding,Build onboarding — Placement and Study Plan,1638
+IMA-CODEX-0882,882,Placement and Study Plan,Audit,onboarding,Audit onboarding — Placement and Study Plan,1637
+IMA-CODEX-0883,883,Placement and Study Plan,Optimize,onboarding,Optimize onboarding — Placement and Study Plan,1635
+IMA-CODEX-0884,884,Placement and Study Plan,Test,onboarding,Test onboarding — Placement and Study Plan,1637
+IMA-CODEX-0885,885,Placement and Study Plan,Build,target band,Build target band — Placement and Study Plan,1642
+IMA-CODEX-0886,886,Placement and Study Plan,Audit,target band,Audit target band — Placement and Study Plan,1641
+IMA-CODEX-0887,887,Placement and Study Plan,Optimize,target band,Optimize target band — Placement and Study Plan,1639
+IMA-CODEX-0888,888,Placement and Study Plan,Test,target band,Test target band — Placement and Study Plan,1641
+IMA-CODEX-0889,889,Placement and Study Plan,Build,deadline,Build deadline — Placement and Study Plan,1638
+IMA-CODEX-0890,890,Placement and Study Plan,Audit,deadline,Audit deadline — Placement and Study Plan,1637
+IMA-CODEX-0891,891,Placement and Study Plan,Optimize,deadline,Optimize deadline — Placement and Study Plan,1635
+IMA-CODEX-0892,892,Placement and Study Plan,Test,deadline,Test deadline — Placement and Study Plan,1637
+IMA-CODEX-0893,893,Placement and Study Plan,Build,diagnostic mode,Build diagnostic mode — Placement and Study Plan,1642
+IMA-CODEX-0894,894,Placement and Study Plan,Audit,diagnostic mode,Audit diagnostic mode — Placement and Study Plan,1641
+IMA-CODEX-0895,895,Placement and Study Plan,Optimize,diagnostic mode,Optimize diagnostic mode — Placement and Study Plan,1639
+IMA-CODEX-0896,896,Placement and Study Plan,Test,diagnostic mode,Test diagnostic mode — Placement and Study Plan,1641
+IMA-CODEX-0897,897,Placement and Study Plan,Build,adaptive reading,Build adaptive reading — Placement and Study Plan,1642
+IMA-CODEX-0898,898,Placement and Study Plan,Audit,adaptive reading,Audit adaptive reading — Placement and Study Plan,1641
+IMA-CODEX-0899,899,Placement and Study Plan,Optimize,adaptive reading,Optimize adaptive reading — Placement and Study Plan,1639
+IMA-CODEX-0900,900,Placement and Study Plan,Test,adaptive reading,Test adaptive reading — Placement and Study Plan,1641
+IMA-CODEX-0901,901,Placement and Study Plan,Build,adaptive listening,Build adaptive listening — Placement and Study Plan,1642
+IMA-CODEX-0902,902,Placement and Study Plan,Audit,adaptive listening,Audit adaptive listening — Placement and Study Plan,1641
+IMA-CODEX-0903,903,Placement and Study Plan,Optimize,adaptive listening,Optimize adaptive listening — Placement and Study Plan,1639
+IMA-CODEX-0904,904,Placement and Study Plan,Test,adaptive listening,Test adaptive listening — Placement and Study Plan,1641
+IMA-CODEX-0905,905,Placement and Study Plan,Build,writing diagnostic,Build writing diagnostic — Placement and Study Plan,1642
+IMA-CODEX-0906,906,Placement and Study Plan,Audit,writing diagnostic,Audit writing diagnostic — Placement and Study Plan,1641
+IMA-CODEX-0907,907,Placement and Study Plan,Optimize,writing diagnostic,Optimize writing diagnostic — Placement and Study Plan,1639
+IMA-CODEX-0908,908,Placement and Study Plan,Test,writing diagnostic,Test writing diagnostic — Placement and Study Plan,1641
+IMA-CODEX-0909,909,Placement and Study Plan,Build,speaking diagnostic,Build speaking diagnostic — Placement and Study Plan,1642
+IMA-CODEX-0910,910,Placement and Study Plan,Audit,speaking diagnostic,Audit speaking diagnostic — Placement and Study Plan,1641
+IMA-CODEX-0911,911,Placement and Study Plan,Optimize,speaking diagnostic,Optimize speaking diagnostic — Placement and Study Plan,1639
+IMA-CODEX-0912,912,Placement and Study Plan,Test,speaking diagnostic,Test speaking diagnostic — Placement and Study Plan,1641
+IMA-CODEX-0913,913,Placement and Study Plan,Build,vocab grammar diagnostic,Build vocab grammar diagnostic — Placement and Study Plan,1643
+IMA-CODEX-0914,914,Placement and Study Plan,Audit,vocab grammar diagnostic,Audit vocab grammar diagnostic — Placement and Study Plan,1642
+IMA-CODEX-0915,915,Placement and Study Plan,Optimize,vocab grammar diagnostic,Optimize vocab grammar diagnostic — Placement and Study Plan,1640
+IMA-CODEX-0916,916,Placement and Study Plan,Test,vocab grammar diagnostic,Test vocab grammar diagnostic — Placement and Study Plan,1642
+IMA-CODEX-0917,917,Placement and Study Plan,Build,band diagnosis,Build band diagnosis — Placement and Study Plan,1642
+IMA-CODEX-0918,918,Placement and Study Plan,Audit,band diagnosis,Audit band diagnosis — Placement and Study Plan,1641
+IMA-CODEX-0919,919,Placement and Study Plan,Optimize,band diagnosis,Optimize band diagnosis — Placement and Study Plan,1639
+IMA-CODEX-0920,920,Placement and Study Plan,Test,band diagnosis,Test band diagnosis — Placement and Study Plan,1641
+IMA-CODEX-0921,921,Placement and Study Plan,Build,weakness tags,Build weakness tags — Placement and Study Plan,1642
+IMA-CODEX-0922,922,Placement and Study Plan,Audit,weakness tags,Audit weakness tags — Placement and Study Plan,1641
+IMA-CODEX-0923,923,Placement and Study Plan,Optimize,weakness tags,Optimize weakness tags — Placement and Study Plan,1639
+IMA-CODEX-0924,924,Placement and Study Plan,Test,weakness tags,Test weakness tags — Placement and Study Plan,1641
+IMA-CODEX-0925,925,Placement and Study Plan,Build,confidence level,Build confidence level — Placement and Study Plan,1642
+IMA-CODEX-0926,926,Placement and Study Plan,Audit,confidence level,Audit confidence level — Placement and Study Plan,1641
+IMA-CODEX-0927,927,Placement and Study Plan,Optimize,confidence level,Optimize confidence level — Placement and Study Plan,1639
+IMA-CODEX-0928,928,Placement and Study Plan,Test,confidence level,Test confidence level — Placement and Study Plan,1641
+IMA-CODEX-0929,929,Placement and Study Plan,Build,study plan,Build study plan — Placement and Study Plan,1642
+IMA-CODEX-0930,930,Placement and Study Plan,Audit,study plan,Audit study plan — Placement and Study Plan,1641
+IMA-CODEX-0931,931,Placement and Study Plan,Optimize,study plan,Optimize study plan — Placement and Study Plan,1639
+IMA-CODEX-0932,932,Placement and Study Plan,Test,study plan,Test study plan — Placement and Study Plan,1641
+IMA-CODEX-0933,933,Placement and Study Plan,Build,daily queue,Build daily queue — Placement and Study Plan,1642
+IMA-CODEX-0934,934,Placement and Study Plan,Audit,daily queue,Audit daily queue — Placement and Study Plan,1641
+IMA-CODEX-0935,935,Placement and Study Plan,Optimize,daily queue,Optimize daily queue — Placement and Study Plan,1639
+IMA-CODEX-0936,936,Placement and Study Plan,Test,daily queue,Test daily queue — Placement and Study Plan,1641
+IMA-CODEX-0937,937,Placement and Study Plan,Build,checkpoint tests,Build checkpoint tests — Placement and Study Plan,1642
+IMA-CODEX-0938,938,Placement and Study Plan,Audit,checkpoint tests,Audit checkpoint tests — Placement and Study Plan,1641
+IMA-CODEX-0939,939,Placement and Study Plan,Optimize,checkpoint tests,Optimize checkpoint tests — Placement and Study Plan,1639
+IMA-CODEX-0940,940,Placement and Study Plan,Test,checkpoint tests,Test checkpoint tests — Placement and Study Plan,1641
+IMA-CODEX-0941,941,Placement and Study Plan,Build,retest rules,Build retest rules — Placement and Study Plan,1642
+IMA-CODEX-0942,942,Placement and Study Plan,Audit,retest rules,Audit retest rules — Placement and Study Plan,1641
+IMA-CODEX-0943,943,Placement and Study Plan,Optimize,retest rules,Optimize retest rules — Placement and Study Plan,1639
+IMA-CODEX-0944,944,Placement and Study Plan,Test,retest rules,Test retest rules — Placement and Study Plan,1641
+IMA-CODEX-0945,945,Placement and Study Plan,Build,progress tracking,Build progress tracking — Placement and Study Plan,1642
+IMA-CODEX-0946,946,Placement and Study Plan,Audit,progress tracking,Audit progress tracking — Placement and Study Plan,1641
+IMA-CODEX-0947,947,Placement and Study Plan,Optimize,progress tracking,Optimize progress tracking — Placement and Study Plan,1639
+IMA-CODEX-0948,948,Placement and Study Plan,Test,progress tracking,Test progress tracking — Placement and Study Plan,1641
+IMA-CODEX-0949,949,Placement and Study Plan,Build,recommendation reason,Build recommendation reason — Placement and Study Plan,1642
+IMA-CODEX-0950,950,Placement and Study Plan,Audit,recommendation reason,Audit recommendation reason — Placement and Study Plan,1641
+IMA-CODEX-0951,951,Placement and Study Plan,Optimize,recommendation reason,Optimize recommendation reason — Placement and Study Plan,1639
+IMA-CODEX-0952,952,Placement and Study Plan,Test,recommendation reason,Test recommendation reason — Placement and Study Plan,1641
+IMA-CODEX-0953,953,Placement and Study Plan,Build,student UX,Build student UX — Placement and Study Plan,1642
+IMA-CODEX-0954,954,Placement and Study Plan,Audit,student UX,Audit student UX — Placement and Study Plan,1641
+IMA-CODEX-0955,955,Placement and Study Plan,Optimize,student UX,Optimize student UX — Placement and Study Plan,1639
+IMA-CODEX-0956,956,Placement and Study Plan,Test,student UX,Test student UX — Placement and Study Plan,1641
+IMA-CODEX-0957,957,Placement and Study Plan,Build,analytics update,Build analytics update — Placement and Study Plan,1642
+IMA-CODEX-0958,958,Placement and Study Plan,Audit,analytics update,Audit analytics update — Placement and Study Plan,1641
+IMA-CODEX-0959,959,Placement and Study Plan,Optimize,analytics update,Optimize analytics update — Placement and Study Plan,1639
+IMA-CODEX-0960,960,Placement and Study Plan,Test,analytics update,Test analytics update — Placement and Study Plan,1641
+IMA-CODEX-0961,961,Teacher Review and Calibration,Build,review queue,Build review queue — Teacher Review and Calibration,1642
+IMA-CODEX-0962,962,Teacher Review and Calibration,Audit,review queue,Audit review queue — Teacher Review and Calibration,1641
+IMA-CODEX-0963,963,Teacher Review and Calibration,Optimize,review queue,Optimize review queue — Teacher Review and Calibration,1639
+IMA-CODEX-0964,964,Teacher Review and Calibration,Test,review queue,Test review queue — Teacher Review and Calibration,1641
+IMA-CODEX-0965,965,Teacher Review and Calibration,Build,writing review,Build writing review — Teacher Review and Calibration,1642
+IMA-CODEX-0966,966,Teacher Review and Calibration,Audit,writing review,Audit writing review — Teacher Review and Calibration,1641
+IMA-CODEX-0967,967,Teacher Review and Calibration,Optimize,writing review,Optimize writing review — Teacher Review and Calibration,1639
+IMA-CODEX-0968,968,Teacher Review and Calibration,Test,writing review,Test writing review — Teacher Review and Calibration,1641
+IMA-CODEX-0969,969,Teacher Review and Calibration,Build,speaking review,Build speaking review — Teacher Review and Calibration,1642
+IMA-CODEX-0970,970,Teacher Review and Calibration,Audit,speaking review,Audit speaking review — Teacher Review and Calibration,1641
+IMA-CODEX-0971,971,Teacher Review and Calibration,Optimize,speaking review,Optimize speaking review — Teacher Review and Calibration,1639
+IMA-CODEX-0972,972,Teacher Review and Calibration,Test,speaking review,Test speaking review — Teacher Review and Calibration,1641
+IMA-CODEX-0973,973,Teacher Review and Calibration,Build,score override,Build score override — Teacher Review and Calibration,1642
+IMA-CODEX-0974,974,Teacher Review and Calibration,Audit,score override,Audit score override — Teacher Review and Calibration,1641
+IMA-CODEX-0975,975,Teacher Review and Calibration,Optimize,score override,Optimize score override — Teacher Review and Calibration,1639
+IMA-CODEX-0976,976,Teacher Review and Calibration,Test,score override,Test score override — Teacher Review and Calibration,1641
+IMA-CODEX-0977,977,Teacher Review and Calibration,Build,criterion feedback,Build criterion feedback — Teacher Review and Calibration,1642
+IMA-CODEX-0978,978,Teacher Review and Calibration,Audit,criterion feedback,Audit criterion feedback — Teacher Review and Calibration,1641
+IMA-CODEX-0979,979,Teacher Review and Calibration,Optimize,criterion feedback,Optimize criterion feedback — Teacher Review and Calibration,1639
+IMA-CODEX-0980,980,Teacher Review and Calibration,Test,criterion feedback,Test criterion feedback — Teacher Review and Calibration,1641
+IMA-CODEX-0981,981,Teacher Review and Calibration,Build,teacher notes,Build teacher notes — Teacher Review and Calibration,1642
+IMA-CODEX-0982,982,Teacher Review and Calibration,Audit,teacher notes,Audit teacher notes — Teacher Review and Calibration,1641
+IMA-CODEX-0983,983,Teacher Review and Calibration,Optimize,teacher notes,Optimize teacher notes — Teacher Review and Calibration,1639
+IMA-CODEX-0984,984,Teacher Review and Calibration,Test,teacher notes,Test teacher notes — Teacher Review and Calibration,1641
+IMA-CODEX-0985,985,Teacher Review and Calibration,Build,second review,Build second review — Teacher Review and Calibration,1642
+IMA-CODEX-0986,986,Teacher Review and Calibration,Audit,second review,Audit second review — Teacher Review and Calibration,1641
+IMA-CODEX-0987,987,Teacher Review and Calibration,Optimize,second review,Optimize second review — Teacher Review and Calibration,1639
+IMA-CODEX-0988,988,Teacher Review and Calibration,Test,second review,Test second review — Teacher Review and Calibration,1641
+IMA-CODEX-0989,989,Teacher Review and Calibration,Build,calibration difference,Build calibration difference — Teacher Review and Calibration,1642
+IMA-CODEX-0990,990,Teacher Review and Calibration,Audit,calibration difference,Audit calibration difference — Teacher Review and Calibration,1641
+IMA-CODEX-0991,991,Teacher Review and Calibration,Optimize,calibration difference,Optimize calibration difference — Teacher Review and Calibration,1639
+IMA-CODEX-0992,992,Teacher Review and Calibration,Test,calibration difference,Test calibration difference — Teacher Review and Calibration,1641
+IMA-CODEX-0993,993,Teacher Review and Calibration,Build,mismatch reason,Build mismatch reason — Teacher Review and Calibration,1642
+IMA-CODEX-0994,994,Teacher Review and Calibration,Audit,mismatch reason,Audit mismatch reason — Teacher Review and Calibration,1641
+IMA-CODEX-0995,995,Teacher Review and Calibration,Optimize,mismatch reason,Optimize mismatch reason — Teacher Review and Calibration,1639
+IMA-CODEX-0996,996,Teacher Review and Calibration,Test,mismatch reason,Test mismatch reason — Teacher Review and Calibration,1641
+IMA-CODEX-0997,997,Teacher Review and Calibration,Build,engine version,Build engine version — Teacher Review and Calibration,1642
+IMA-CODEX-0998,998,Teacher Review and Calibration,Audit,engine version,Audit engine version — Teacher Review and Calibration,1641
+IMA-CODEX-0999,999,Teacher Review and Calibration,Optimize,engine version,Optimize engine version — Teacher Review and Calibration,1639
+IMA-CODEX-1000,1000,Teacher Review and Calibration,Test,engine version,Test engine version — Teacher Review and Calibration,1641

@@ -1,0 +1,3 @@
+export type NormalizeOptions = { caseSensitive?: boolean; removeFinalFullStop?: boolean; normalizeHyphen?: boolean };
+export function normalizeAnswer(answer: string, options: NormalizeOptions = {}): string { let output = (answer ?? "").trim().replace(/\s+/g, " "); output = output.replace(/[“”]/g, "\"").replace(/[‘’]/g, "'"); if (options.normalizeHyphen !== false) output = output.replace(/[–—]/g, "-"); if (options.removeFinalFullStop !== false) output = output.replace(/\.$/, ""); if (!options.caseSensitive) output = output.toLowerCase(); return output; }
+export function countWords(answer: string): number { const cleaned = answer.trim().replace(/\s+/g, " "); return cleaned ? cleaned.split(" ").length : 0; }

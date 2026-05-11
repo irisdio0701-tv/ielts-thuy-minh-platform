@@ -1,0 +1,22 @@
+services:
+  ielts-platform:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    image: ielts-thuy-minh-dev:latest
+    container_name: ielts-thuy-minh-dev
+    working_dir: /app
+    ports:
+      - "3001:3000"
+    volumes:
+      - .:/app
+      - ielts_node_modules_debian:/app/node_modules
+    environment:
+      NODE_ENV: development
+      NEXT_DIST_DIR: .next-docker
+      NEXT_TELEMETRY_DISABLED: "1"
+      CHOKIDAR_USEPOLLING: "true"
+    restart: unless-stopped
+
+volumes:
+  ielts_node_modules_debian:

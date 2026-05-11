@@ -1,0 +1,4 @@
+export const academicReadingBandTable: Array<[number, number, number]> = [[39,40,9],[37,38,8.5],[35,36,8],[33,34,7.5],[30,32,7],[27,29,6.5],[23,26,6],[19,22,5.5],[15,18,5],[13,14,4.5],[10,12,4],[8,9,3.5],[6,7,3],[4,5,2.5],[0,3,2]];
+export const generalReadingBandTable: Array<[number, number, number]> = [[40,40,9],[39,39,8.5],[37,38,8],[36,36,7.5],[34,35,7],[32,33,6.5],[30,31,6],[27,29,5.5],[23,26,5],[19,22,4.5],[15,18,4],[12,14,3.5],[9,11,3],[6,8,2.5],[0,5,2]];
+export const listeningBandTable: Array<[number, number, number]> = [[39,40,9],[37,38,8.5],[35,36,8],[32,34,7.5],[30,31,7],[26,29,6.5],[23,25,6],[18,22,5.5],[16,17,5],[13,15,4.5],[11,12,4],[8,10,3.5],[6,7,3],[4,5,2.5],[0,3,2]];
+export function lookupBand(rawScore: number, table: Array<[number, number, number]>) { const row = table.find(([min, max]) => rawScore >= min && rawScore <= max); return row ? row[2] : 0; }

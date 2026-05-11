@@ -1,0 +1,3 @@
+import { AdvancedStageTable } from "@/components/AdvancedExpansionCards";
+import { PageHero } from "@/components/PageHero";
+export default function AdvancedStagesPage() { return <><PageHero kicker="Stages 21-50" title="Advanced stage acceptance and enablement gates." description="Every stage needs permissions, audit logs, tests, docs, and QA before being treated as production." aside={<p>Scores stay Estimated IELTS-style Band in every stage.</p>} /><AdvancedStageTable /></>; }

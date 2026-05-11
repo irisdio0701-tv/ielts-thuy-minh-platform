@@ -1,0 +1,5433 @@
+{
+  "generatedAt": "2026-05-08T02:12:27.117Z",
+  "auditedConcreteQuestions": 12000,
+  "readyConcreteQuestions": 9369,
+  "needsReviewConcreteQuestions": 0,
+  "blockedConcreteQuestions": 2631,
+  "issueCounts": {
+    "weak_listening_context": 2251,
+    "unverified_listening_audio": 2630,
+    "missing_listening_script": 2629,
+    "template_listening_script": 2629
+  },
+  "bySkill": {
+    "listening": {
+      "audited": 3000,
+      "ready": 369,
+      "needsReview": 0,
+      "blocked": 2631
+    },
+    "reading": {
+      "audited": 3000,
+      "ready": 3000,
+      "needsReview": 0,
+      "blocked": 0
+    },
+    "speaking": {
+      "audited": 3000,
+      "ready": 3000,
+      "needsReview": 0,
+      "blocked": 0
+    },
+    "writing": {
+      "audited": 3000,
+      "ready": 3000,
+      "needsReview": 0,
+      "blocked": 0
+    }
+  },
+  "sampleIssues": [
+    {
+      "questionId": "LISTENING_QA_HIGH_300069",
+      "skill": "listening",
+      "type": "classification",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300362",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300371",
+      "skill": "listening",
+      "type": "note_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300372",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300373",
+      "skill": "listening",
+      "type": "matching",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300374",
+      "skill": "listening",
+      "type": "map_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300375",
+      "skill": "listening",
+      "type": "table_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300376",
+      "skill": "listening",
+      "type": "sentence_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300377",
+      "skill": "listening",
+      "type": "short_answer",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300378",
+      "skill": "listening",
+      "type": "plan_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300379",
+      "skill": "listening",
+      "type": "classification",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300380",
+      "skill": "listening",
+      "type": "form_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300381",
+      "skill": "listening",
+      "type": "note_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300382",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300383",
+      "skill": "listening",
+      "type": "matching",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300384",
+      "skill": "listening",
+      "type": "map_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300385",
+      "skill": "listening",
+      "type": "table_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300386",
+      "skill": "listening",
+      "type": "sentence_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300387",
+      "skill": "listening",
+      "type": "short_answer",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300388",
+      "skill": "listening",
+      "type": "plan_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300389",
+      "skill": "listening",
+      "type": "classification",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300390",
+      "skill": "listening",
+      "type": "form_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300391",
+      "skill": "listening",
+      "type": "note_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300392",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300393",
+      "skill": "listening",
+      "type": "matching",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300394",
+      "skill": "listening",
+      "type": "map_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300395",
+      "skill": "listening",
+      "type": "table_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300396",
+      "skill": "listening",
+      "type": "sentence_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300397",
+      "skill": "listening",
+      "type": "short_answer",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300398",
+      "skill": "listening",
+      "type": "plan_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300399",
+      "skill": "listening",
+      "type": "classification",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300400",
+      "skill": "listening",
+      "type": "form_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300401",
+      "skill": "listening",
+      "type": "note_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300402",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300403",
+      "skill": "listening",
+      "type": "matching",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300404",
+      "skill": "listening",
+      "type": "map_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300405",
+      "skill": "listening",
+      "type": "table_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300406",
+      "skill": "listening",
+      "type": "sentence_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300407",
+      "skill": "listening",
+      "type": "short_answer",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300408",
+      "skill": "listening",
+      "type": "plan_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300409",
+      "skill": "listening",
+      "type": "classification",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300410",
+      "skill": "listening",
+      "type": "form_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300411",
+      "skill": "listening",
+      "type": "note_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300412",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300413",
+      "skill": "listening",
+      "type": "matching",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300414",
+      "skill": "listening",
+      "type": "map_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300415",
+      "skill": "listening",
+      "type": "table_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300416",
+      "skill": "listening",
+      "type": "sentence_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300417",
+      "skill": "listening",
+      "type": "short_answer",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300418",
+      "skill": "listening",
+      "type": "plan_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300419",
+      "skill": "listening",
+      "type": "classification",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300420",
+      "skill": "listening",
+      "type": "form_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300421",
+      "skill": "listening",
+      "type": "note_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300422",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300423",
+      "skill": "listening",
+      "type": "matching",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300424",
+      "skill": "listening",
+      "type": "map_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300425",
+      "skill": "listening",
+      "type": "table_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300426",
+      "skill": "listening",
+      "type": "sentence_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300427",
+      "skill": "listening",
+      "type": "short_answer",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300428",
+      "skill": "listening",
+      "type": "plan_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300429",
+      "skill": "listening",
+      "type": "classification",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300430",
+      "skill": "listening",
+      "type": "form_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300431",
+      "skill": "listening",
+      "type": "note_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300432",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300433",
+      "skill": "listening",
+      "type": "matching",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300434",
+      "skill": "listening",
+      "type": "map_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300435",
+      "skill": "listening",
+      "type": "table_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300436",
+      "skill": "listening",
+      "type": "sentence_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300437",
+      "skill": "listening",
+      "type": "short_answer",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300438",
+      "skill": "listening",
+      "type": "plan_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300439",
+      "skill": "listening",
+      "type": "classification",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300440",
+      "skill": "listening",
+      "type": "form_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300441",
+      "skill": "listening",
+      "type": "note_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300442",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300443",
+      "skill": "listening",
+      "type": "matching",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300444",
+      "skill": "listening",
+      "type": "map_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300445",
+      "skill": "listening",
+      "type": "table_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300446",
+      "skill": "listening",
+      "type": "sentence_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300447",
+      "skill": "listening",
+      "type": "short_answer",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300448",
+      "skill": "listening",
+      "type": "plan_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300449",
+      "skill": "listening",
+      "type": "classification",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300450",
+      "skill": "listening",
+      "type": "form_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300451",
+      "skill": "listening",
+      "type": "note_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300452",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300453",
+      "skill": "listening",
+      "type": "matching",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300454",
+      "skill": "listening",
+      "type": "map_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300455",
+      "skill": "listening",
+      "type": "table_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300456",
+      "skill": "listening",
+      "type": "sentence_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300457",
+      "skill": "listening",
+      "type": "short_answer",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300458",
+      "skill": "listening",
+      "type": "plan_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300459",
+      "skill": "listening",
+      "type": "classification",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300460",
+      "skill": "listening",
+      "type": "form_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300461",
+      "skill": "listening",
+      "type": "note_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300462",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300463",
+      "skill": "listening",
+      "type": "matching",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300464",
+      "skill": "listening",
+      "type": "map_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300465",
+      "skill": "listening",
+      "type": "table_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300466",
+      "skill": "listening",
+      "type": "sentence_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300467",
+      "skill": "listening",
+      "type": "short_answer",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300468",
+      "skill": "listening",
+      "type": "plan_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300469",
+      "skill": "listening",
+      "type": "classification",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300470",
+      "skill": "listening",
+      "type": "form_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300471",
+      "skill": "listening",
+      "type": "note_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300472",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300473",
+      "skill": "listening",
+      "type": "matching",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300474",
+      "skill": "listening",
+      "type": "map_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300475",
+      "skill": "listening",
+      "type": "table_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300476",
+      "skill": "listening",
+      "type": "sentence_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300477",
+      "skill": "listening",
+      "type": "short_answer",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300478",
+      "skill": "listening",
+      "type": "plan_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300479",
+      "skill": "listening",
+      "type": "classification",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300480",
+      "skill": "listening",
+      "type": "form_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300481",
+      "skill": "listening",
+      "type": "note_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300482",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300483",
+      "skill": "listening",
+      "type": "matching",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300484",
+      "skill": "listening",
+      "type": "map_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300485",
+      "skill": "listening",
+      "type": "table_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300486",
+      "skill": "listening",
+      "type": "sentence_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300487",
+      "skill": "listening",
+      "type": "short_answer",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300488",
+      "skill": "listening",
+      "type": "plan_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300489",
+      "skill": "listening",
+      "type": "classification",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300490",
+      "skill": "listening",
+      "type": "form_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300491",
+      "skill": "listening",
+      "type": "note_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300492",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300493",
+      "skill": "listening",
+      "type": "matching",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300494",
+      "skill": "listening",
+      "type": "map_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300495",
+      "skill": "listening",
+      "type": "table_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300496",
+      "skill": "listening",
+      "type": "sentence_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300497",
+      "skill": "listening",
+      "type": "short_answer",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300498",
+      "skill": "listening",
+      "type": "plan_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300499",
+      "skill": "listening",
+      "type": "classification",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300500",
+      "skill": "listening",
+      "type": "form_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300501",
+      "skill": "listening",
+      "type": "note_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300502",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300503",
+      "skill": "listening",
+      "type": "matching",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300504",
+      "skill": "listening",
+      "type": "map_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300505",
+      "skill": "listening",
+      "type": "table_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300506",
+      "skill": "listening",
+      "type": "sentence_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300507",
+      "skill": "listening",
+      "type": "short_answer",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300508",
+      "skill": "listening",
+      "type": "plan_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300509",
+      "skill": "listening",
+      "type": "classification",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300510",
+      "skill": "listening",
+      "type": "form_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300511",
+      "skill": "listening",
+      "type": "note_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300512",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300513",
+      "skill": "listening",
+      "type": "matching",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300514",
+      "skill": "listening",
+      "type": "map_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300515",
+      "skill": "listening",
+      "type": "table_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300516",
+      "skill": "listening",
+      "type": "sentence_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300517",
+      "skill": "listening",
+      "type": "short_answer",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300518",
+      "skill": "listening",
+      "type": "plan_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300519",
+      "skill": "listening",
+      "type": "classification",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300520",
+      "skill": "listening",
+      "type": "form_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300521",
+      "skill": "listening",
+      "type": "note_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300522",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300523",
+      "skill": "listening",
+      "type": "matching",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300524",
+      "skill": "listening",
+      "type": "map_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300525",
+      "skill": "listening",
+      "type": "table_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300526",
+      "skill": "listening",
+      "type": "sentence_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300527",
+      "skill": "listening",
+      "type": "short_answer",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300528",
+      "skill": "listening",
+      "type": "plan_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300529",
+      "skill": "listening",
+      "type": "classification",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300530",
+      "skill": "listening",
+      "type": "form_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300531",
+      "skill": "listening",
+      "type": "note_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300532",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300533",
+      "skill": "listening",
+      "type": "matching",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300534",
+      "skill": "listening",
+      "type": "map_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300535",
+      "skill": "listening",
+      "type": "table_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300536",
+      "skill": "listening",
+      "type": "sentence_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300537",
+      "skill": "listening",
+      "type": "short_answer",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300538",
+      "skill": "listening",
+      "type": "plan_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300539",
+      "skill": "listening",
+      "type": "classification",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300540",
+      "skill": "listening",
+      "type": "form_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300541",
+      "skill": "listening",
+      "type": "note_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300542",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300543",
+      "skill": "listening",
+      "type": "matching",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300544",
+      "skill": "listening",
+      "type": "map_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300545",
+      "skill": "listening",
+      "type": "table_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300546",
+      "skill": "listening",
+      "type": "sentence_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "weak_listening_context",
+          "severity": "error",
+          "message": "Listening script needs realistic speaker/context structure."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300547",
+      "skill": "listening",
+      "type": "short_answer",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300548",
+      "skill": "listening",
+      "type": "plan_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300549",
+      "skill": "listening",
+      "type": "classification",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300550",
+      "skill": "listening",
+      "type": "form_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300551",
+      "skill": "listening",
+      "type": "note_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300552",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300553",
+      "skill": "listening",
+      "type": "matching",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300554",
+      "skill": "listening",
+      "type": "map_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300555",
+      "skill": "listening",
+      "type": "table_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300556",
+      "skill": "listening",
+      "type": "sentence_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300557",
+      "skill": "listening",
+      "type": "short_answer",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300558",
+      "skill": "listening",
+      "type": "plan_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300559",
+      "skill": "listening",
+      "type": "classification",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300560",
+      "skill": "listening",
+      "type": "form_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300561",
+      "skill": "listening",
+      "type": "note_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300562",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300563",
+      "skill": "listening",
+      "type": "matching",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300564",
+      "skill": "listening",
+      "type": "map_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300565",
+      "skill": "listening",
+      "type": "table_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300566",
+      "skill": "listening",
+      "type": "sentence_completion",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300567",
+      "skill": "listening",
+      "type": "short_answer",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    },
+    {
+      "questionId": "LISTENING_QA_HIGH_300568",
+      "skill": "listening",
+      "type": "plan_labelling",
+      "status": "BLOCKED",
+      "issues": [
+        {
+          "code": "missing_listening_script",
+          "severity": "error",
+          "message": "Listening question needs a complete transcript/script."
+        },
+        {
+          "code": "template_listening_script",
+          "severity": "error",
+          "message": "Listening script is template-like and must be regenerated."
+        },
+        {
+          "code": "unverified_listening_audio",
+          "severity": "error",
+          "message": "Listening audio is not verified by content-quality QA."
+        }
+      ]
+    }
+  ],
+  "outputPath": "D:\\IELTS AI PLATFORM\\data\\question-bank\\question-completeness-qa-report.json",
+  "policy": "A question is production-ready only when prompt, answer key, explanation, score rule, and required passage/audio/rubric evidence are complete. Listening requires content-quality verified audio."
+}
